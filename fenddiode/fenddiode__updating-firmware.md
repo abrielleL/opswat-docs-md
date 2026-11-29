@@ -2,7 +2,7 @@
 
 # Updating Firmware
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 This section contains instructions for updating firmware on a Fend Diode.
 

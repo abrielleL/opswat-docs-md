@@ -2,7 +2,7 @@
 
 # Fend TCP/JSON Server Tool Examples
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The Fend TCP/JSON Server Tool is a lightweight TCP server designed to receive and log JSON TCP output from the diode. Use of the Fend TCP Server Tool is not required to use the diode’s TCP Client (JSON Protocol Conversion) output feature but may be helpful for testing or logging.
 

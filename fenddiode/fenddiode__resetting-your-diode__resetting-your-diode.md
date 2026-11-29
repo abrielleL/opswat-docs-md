@@ -2,7 +2,7 @@
 
 # Resetting Your Diode
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Fend diodes include a physical reset button that can be used to perform a power cycle (reset) or return to factory settings (restore). This button is located to the left of the input side power jack and requires a small pin or paperclip to press.
 

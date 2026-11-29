@@ -2,7 +2,7 @@
 
 # Ending a Configuration Session and Disconnecting from the Fend Diode
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Entering a configuration session disables all running applications on the diode (such as FTP, Modbus, TCP, UDP, etc.) When the configuration of the diode is complete, you must click “Save & Exit” (to keep your changes) or “Exit Without Save” (to discard your changes) in the upper right-hand corner of the configuration interface.
 

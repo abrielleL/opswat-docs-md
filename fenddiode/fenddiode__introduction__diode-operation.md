@@ -2,7 +2,7 @@
 
 # Diode Operation
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Fend Data Diodes have two distinct working modes, operational mode and configuration mode. The diode only operates in a single mode at any given time. When in operational mode, settings cannot be changed. When in configuration mode, no data will be transmitted, and protocol tasks will not run. These modes function as follows:
 

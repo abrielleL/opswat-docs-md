@@ -2,7 +2,7 @@
 
 # Appendix IV: List of Supported BACnet Commands
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [PDU Types](/docs/fenddiode/appendices/appendix-iv-list-of-supported-bacnet-commands#pdu-types)
 
 - complex-ack-pdu (3)

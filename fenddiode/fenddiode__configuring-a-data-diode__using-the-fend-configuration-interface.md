@@ -2,7 +2,7 @@
 
 # Using the Fend Configuration Interface
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The screenshot below shows the four main action areas of user interface:
 

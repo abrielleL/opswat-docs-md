@@ -2,7 +2,7 @@
 
 # Appendix III: List of Supported SFTP Commands
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 SFTP mode supports the following SFTP commands:
 

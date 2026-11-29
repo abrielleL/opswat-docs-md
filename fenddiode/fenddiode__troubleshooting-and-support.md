@@ -2,7 +2,7 @@
 
 # LED Status Indicator Lights
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Both the input and output sections of the diode are equipped with separate LED status indicator lights that can be used when troubleshooting a diode. The LED lights are located in four groups and have different purposes as follows:
 

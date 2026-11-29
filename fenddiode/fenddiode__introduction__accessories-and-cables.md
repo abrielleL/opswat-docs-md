@@ -2,7 +2,7 @@
 
 # Accessories and Cables
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Fend Data Diodes are shipped with various accessories, including optional DIN rail mounts and custom power cable connectors. This section provides an overview of these accessories
 

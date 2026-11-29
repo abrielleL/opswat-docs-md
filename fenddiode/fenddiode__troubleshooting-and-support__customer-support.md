@@ -2,7 +2,7 @@
 
 # Customer Support
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Need help? Please contact Fend support via any of the following channels:
 

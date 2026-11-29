@@ -3,7 +3,7 @@
 # Release Notes for v2.2.1
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
-## Date: 7 March, 2025
+## [Date: 7 March, 2025](/docs/filescan/release-notes/release-notes-v221#date-7-march-2025)
 
 Warning
 

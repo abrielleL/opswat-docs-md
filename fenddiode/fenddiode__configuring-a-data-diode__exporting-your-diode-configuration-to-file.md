@@ -2,7 +2,7 @@
 
 # Exporting Your Diode Configuration to File
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 To export a copy of the diode’s configuration, or to transfer the configuration onto another diode, click the Gear button. Select ‘Export Configuration’ to pull the current configuration from the diode and save it to a local file.
 

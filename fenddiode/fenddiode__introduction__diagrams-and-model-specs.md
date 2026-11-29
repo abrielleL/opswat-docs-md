@@ -2,7 +2,7 @@
 
 # Diagrams and Model Specs
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Spec-sheets for all each Fend Data Diode model can be found at the links below.
 

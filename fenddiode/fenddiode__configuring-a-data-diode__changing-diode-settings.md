@@ -2,7 +2,7 @@
 
 # Changing Diode Settings
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 **Diode settings are divided into two main sections: Input Side Settings and Output Side Settings.** The input side configuration section is further divided into two sections “Interface Settings”, which contains settings for the ethernet and serial connections, and “Protocol Settings”, which allows you to specify specifics about the operational protocol mode for the input side. Similarly, the output side configuration section contains the settings for the output side of the device and is also divided into two sections “Interface Settings”, which contains settings for the ethernet, serial, and cellular connections, and “Protocol Settings”, which allows you to set specifics about the operational protocol mode for the output side.
 

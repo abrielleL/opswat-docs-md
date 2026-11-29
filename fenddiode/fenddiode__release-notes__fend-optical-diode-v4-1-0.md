@@ -2,7 +2,7 @@
 
 # Fend Optical Diode v4.1.0
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Released: 05/28/2024
 
