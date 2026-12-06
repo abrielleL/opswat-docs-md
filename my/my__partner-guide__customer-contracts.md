@@ -10,14 +10,12 @@
 
 The **Customer Contracts** tab gives Partner organizations (Distributors and Resellers) a consolidated view of all contract details related to their assigned customers. You can instantly see contract data such as: **Associated Reseller** (if applicable)**, contract number and value, start/end dates, invoice numbers, and product lists with quantities**—directly in the Portal.
 
+![](https://uploads.developerhub.io/prod/JYvy/5gt83kmkufyvdpa9vruya5k3zez72wv89upiky6hr51bb6unndohdx5hmoexfizm.png)
+
 To access this page, navigate to **License Management >** **Customer Contracts.** You can only access this tab if the following conditions are met:
 
 - You must belong to a **Partner organization** with assigned customers.
 - You must have **View Only** or **Full Access** permission on the **License Management - Customer Organizations** role object. (Refer to [Roles](https://www.opswat.com/docs/my/partner-guide/partner-role-management#custom-roles) for details)
-
-![*Distributor view*](https://uploads.developerhub.io/prod/JYvy/1c48wlehb6h8buw4gwth2g3xawup7tdy49awbjrlebwrs86fdywgseac4lnu7cy5.png)
-
-![*Reseller view*](https://uploads.developerhub.io/prod/JYvy/8625pxxyt34gom0yoo4i9gxqtg1gyo4jqqwng4z7c5e95ceq26xbdgw82nfh91d8.png)
 
 The Customer Contracts tab presents a table with the following columns:
 
@@ -45,3 +43,7 @@ The table is sorted by default as follows:
 1. **Reseller** – A to Z
 2. **Customer** – A to Z
 3. **Start Date** – Newest first
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

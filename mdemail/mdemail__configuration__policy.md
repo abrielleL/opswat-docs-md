@@ -2,7 +2,7 @@
 
 # Policy
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The policy how emails are handled in Email Gateway Security can be configured by the rules under the **Security Rules** page.
 
@@ -100,6 +100,21 @@ Use sender's domain
 
 With the *Use sender's domain* option enabled, Email Gateway Security will automatically take the domain part from the SMTP sender email address (`MAIL FROM`) and use it as the *signer domain* in DKIM or ARC signatures.
 
+If [address rewrite](/docs/mdemail/configuration/address-rewrite) changes the sender address, Email Gateway Security uses the rewritten domain. Publish the DKIM key for that domain.
+
+Emails that are not signed
+
+Email Gateway Security does not add a DKIM or ARC signature to these emails:
+
+- Emails in *Inline monitoring mode*. In this deployment mode, the original emails are delivered without changes. For details see [Deployment mode](/docs/mdemail/configuration/settings#deployment-mode)
+- Quarantine forwards, forwards of blocked emails and external quarantine copies
+- S/MIME or PGP signed or encrypted emails, when *Do not modify S/MIME and PGP signed emails* is enabled. See *Signed email settings* in [Advanced](/docs/mdemail/configuration/policy#advanced)
+- Bypassed emails in the [Onsite Microsoft Exchange deployment](/docs/mdemail/integrations/onsite-microsoft-exchange-deployment)
+
+In the Microsoft Exchange deployment, Email Gateway Security signs the other emails before it gives them back to Exchange.
+
+Alert, notification and quarantine report emails have their own DKIM settings. For details see [Alert, notification and quarantine report emails](/docs/mdemail/configuration/alert--notification-and-quarantine-report-emails).
+
 ## [Priority](/docs/mdemail/configuration/policy#priority)
 
 Email Gateway Security supports the following three priority queues when processing emails:
@@ -152,6 +167,12 @@ Risk of blocking email flow
 Deleting all security rules from the system results all email messages being blocked.
 
 ## [Security rule configuration](/docs/mdemail/configuration/policy#security-rule-configuration)
+
+### [Rule name](/docs/mdemail/configuration/policy#rule-name)
+
+Enter the name of the security rule in *Rule name* on the **General** tab. The name can be 1–255 characters long, and it must contain at least one letter, digit or underscore.
+
+During the upgrade to version 6.4.3, longer rule names are shortened to 255 characters. If a shortened name is already used, a number in parentheses is added to its end, for example *Inbound rule (2)*.
 
 ### [Filtering](/docs/mdemail/configuration/policy#filtering)
 
@@ -430,6 +451,15 @@ If *Quarantine original email* is enabled, then the original copy of the email i
 - Delete blocked contents: the blocked contents (e.g. infected attachments) are removed from the email. The remaining is delivered.
 - Deliver blocked contents: the email is delivered containing the potentially malicious (infected) contents.
 
+Spam and phishing actions also apply
+
+If MetaDefender Core blocks a part of the email, and the email is also known or possible spam or phishing, the anti-phishing and anti-spam actions also apply. If the action is *Quarantine*, *Delete* or *Reject*, the whole email is blocked, also when *Handling of the email* is *Delete blocked contents* or *Deliver blocked contents*:
+
+- *Quarantine:* the email is put into the quarantine with its spam or phishing classification. A blocked notification is sent according to the *Anti-phishing and anti-spam* settings
+- *Delete* or *Reject:* the email is not delivered and not quarantined. No notification is sent
+
+**Email History** shows the email as blocked, with the malware and the spam or phishing classifications.
+
 Attachment removal
 
 For *Delete blocked contents* or *Deliver blocked contents* options Email Gateway Security provides customization to remove attachments.
@@ -511,6 +541,8 @@ For details see [Attachment password patterns](/docs/mdemail/configuration/setti
 In case password(s) cannot be located in the email body, a notification email can be sent (*Handling of the email* is set to *Block email*) or disclaimer can be added (*Handling of the email* is set to *Delete blocked contents*) to the email, allowing the recipient to provide the password and rescan the email.
 
 Sometimes it is the email body that contains the instructions how the password needs to be formulated. For this use-case Email Gateway Security can display the email body in the rescan page. To use this feature, enable the *Display email body on the rescan page* option.
+
+If a rescan on the public rescan page fails because a password is incorrect or missing, Email Gateway Security can show the recipient which password protected attachments it could not decrypt. To use this feature, enable the *Display failed encrypted files on public rescan page* option. This option is enabled by default. Administrators who rescan an email on the **Quarantine** page always see these files. For details see [Password protected attachments](/docs/mdemail/operating/password-protected-attachments#wrong-or-missing-passwords).
 
 Use the *Encrypted disclaimer* to customize the message added to the email requesting a rescan (not applicable when *Block Email* is selected as *Handling of the email* action)
 
@@ -674,9 +706,15 @@ The following actions are available:
 | Deliver | Receive the email, perform an IP reputation and/or content check, but even if it turns out to be a (potential) spam or phishing, deliver it (just like clean emails). The email will show up in **Audit > Email History** with the appropriate classifications added (for details see [Operating/Email History](/docs/mdemail/operating/email-history) and [Operating/Email classifications](/docs/mdemail/operating/email-classifications)). |
 | Add headers | If the known or potential *action* is set to *Deliver*, then headers can be added to the email for each case. These headers can indicate for example to the receiving side that a (potential) phishing has just been received. |
 
+Malware in the same email
+
+The *Quarantine*, *Delete* and *Reject* actions also apply when MetaDefender Core blocks a part of the same email. The whole email is then blocked, even if *Handling of the email* on the *Advanced Threat Prevention* tab is *Delete blocked contents* or *Deliver blocked contents*. For details see [Advanced Threat Prevention](/docs/mdemail/configuration/policy#advanced-threat-prevention).
+
 **Blocked notifications**
 
 It is possible to send the recipient a blocked notification when a spam and/or phishing email is put in quarantine. The options available for the notifications are identical as for Advanced Threat prevention (see above).
+
+To let recipients know about quarantined phishing or spam emails, enable these notifications. With *Delete* or *Reject*, recipients are not notified.
 
 **Disclaimers**
 
@@ -1003,6 +1041,15 @@ Risk of reverse NDR attack
 
 When *Retry and send NDR on failure* or *Fail immediately and send NDR* is configured for *Override SMTP results / SMTP permanent failure* and a non-delivery report email (NDR) is sent finally, there is a risk that Email Gateway Security will become the sender of [backscatters](https://en.wikipedia.org/wiki/Backscatter_(email)) or will be abused for reverse NDR attacks (when attackers intentionally cause huge amounts of backscatters to the victim to overload the victim's infrastructure). Victims of backscatters and reverse NDR attacks may have the sender server's IP listed by blocklisting services.
 
-***Anti-Spam processing failed***
+***Anti-Spam/Anti-Phishing processing failed***
 
-Email Gateway Security has a special option in case when the Anti-Spam processing fails. Setting the option to *Ignore* the anti-spam result is ignored and the email is processed as if the anti-spam check would have found the email clean.
+Email Gateway Security has a special option for the case when the anti-spam or the anti-phishing processing fails. The anti-spoofing checks (SPF, DKIM, DMARC and domain lookup) are a part of the anti-phishing processing. When an enabled anti-spoofing check ends with an error, for example because a DNS lookup fails or times out, this option decides what happens with the email.
+
+The options of *Anti-Spam/Anti-Phishing processing failed*:
+
+- *Fail immediately*: the email gets the *Failed* status
+- *Retry*: Email Gateway Security tries again with the retry settings under **Settings > General / Email**
+- *Block*: the email is blocked
+- *Ignore*: the anti-spam result is ignored, and the email is processed as if the anti-spam check had found the email clean. So an email whose anti-spoofing check ended with an error is delivered
+
+In new security rules, *Override error handling behavior* is on, and *Anti-Spam/Anti-Phishing processing failed* is set to *Retry*. Existing security rules keep their settings after an upgrade.

@@ -2,7 +2,7 @@
 
 # Version 4.0.0
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | **Version** | v4.0.0 |
 | --- | --- |

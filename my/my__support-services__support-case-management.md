@@ -59,7 +59,7 @@ Available toOrganization users with the **Support Service - Organization Cases**
 
 Contact your admin and ask them to grant  the appropriate **Support Service - Organization Cases** permission for your account. Access can be controlled through RBAC: **My Organization > Roles**
 
-![](https://uploads.developerhub.io/prod/JYvy/3ovizbes2qedreucbnywpppz3a4vxs4voqd45aer2fqhnbhmsxsabsc07w1q4htt.png)
+![](https://uploads.developerhub.io/prod/JYvy/qczrg5dbws7yw0sjpxjpcdasnnknyl152bacca0rqi9pfebpojr3szk72u0ly3b1.png)
 
 This tab displays all cases submitted by members of your organization. You can search, filter, export, and customize columns the same way as [My Cases](https://www.opswat.com/docs/my/support-services/support-case-management#my-cases)
 
@@ -77,7 +77,7 @@ This tab shows cases that partners have submitted on behalf of your organization
 
 Please refer to this guide: [Monitor Your Customer Cases](https://www.opswat.com/docs/my/partner-guide/support-for-partners#monitor-your-customer-cases)
 
-![](https://uploads.developerhub.io/prod/JYvy/9bh40nx4j7n2nx22jxhrz21hbyc88t4x030r6xj9coqxsxuio3twp6ev4nf1xpos.png)
+![](https://uploads.developerhub.io/prod/JYvy/stfycbkuiwyh184mvku8z4k63tm1k41zv373g1zdzxipwcmaoxoy8tcmpwfbihzv.png)
 
 ### False Detection Reports
 
@@ -98,7 +98,7 @@ You can:
 
 Available to: users with the Support Service - RMA Cases permission
 
-![](https://uploads.developerhub.io/prod/JYvy/o9y4kun3zf3tb3bk0fbggg7ugyc7wdq1ivk3qri8ce180spl3xspk0f0aonm2wcs.png)
+![](https://uploads.developerhub.io/prod/JYvy/eyoswjkd44jkjt33cfxvc0h2tt5aap8bp378ov52pkpxskmvmpoi6nqxtjltj663.png)
 
 When you [submit a RMA case](https://www.opswat.com/docs/my/support-services/hardware-rma-requests), the system automatically creates a support case here.
 
@@ -119,7 +119,7 @@ This tab brings every case you have access to into one searchable list, combinin
 
 Clicking any statistic on the Support dashboard (Open, Waiting on Me, Escalated, or Closed) opens this view filtered to those cases.
 
-![](https://uploads.developerhub.io/prod/JYvy/fxr4muh9l7il5fkpxhu5wpjiat42yt0bkq3mmaf9rlch5wpx03lyqu5nljd9q6yh.png)
+![](https://uploads.developerhub.io/prod/JYvy/fijpxjrfw9bbrrpxvzgrf3inhup814syuyw1knd2js0ej1lejqea7ogr6mwr63iw.png)
 
 You can:
 
@@ -131,8 +131,6 @@ You can:
 ## Case Details
 
 When you click on a Case Number from any case list, you'll be taken to the **Case Detail Page,** giving full visibility into your case and lets you take follow-up actions, like uploading files, leaving comments, or escalating the issue.
-
-![](https://uploads.developerhub.io/prod/JYvy/qtxd10ce6jxmerqyjm8r0mk2vv30qw3yqlmbc7k0wam5cfw20ffbmuye6l0d65h8.png)
 
 | Item | Description |
 | ---- | ---- |

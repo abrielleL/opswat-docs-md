@@ -2,23 +2,34 @@
 
 # License Reactivation
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 #### [Overview:](/docs/mddrive/knowledge-base/reactivate-license#overview)
 
-In some cases where there is update in MetaDefender Drive that requires reactivation like
+Reactivate the MetaDefender Drive when you:
 
-- Extend the expired license
-- New engine being added
-- Changing license tier
+- extend an expired license,
+- add a new engine,
+- change the license tier.
 
 #### [Reactivate with MetaDefender Drive:](/docs/mddrive/knowledge-base/reactivate-license#reactivate-with-metadefender-drive)
 
-1. Navigate to Settings --> Preferences --> License
-2. Click **Apply New License**
+1. Go to **Settings > Preferences > License**.
+2. Click **Apply New License**.
 
-3. Enter the new license key, then click **Activate**
+License page: Apply New License
+
+3. Enter the new license key, then click **Activate**.
+
+Enter the new license key
 
 #### [Reactivate with MetaDefender Drive Toolkit:](/docs/mddrive/knowledge-base/reactivate-license#reactivate-with-metadefender-drive-toolkit)
 
-1. Navigate to Activations
-2. Select the MetaDefender Drive that needs to be reactivated
-3. Enter the new license, click **Enter License**
+1. Go to **Activations**.
+2. Select the drive to reactivate.
+3. Enter the new license, then click **Enter License**.
+
+Toolkit Activations: Enter License
+
+#### [Renew an Expired License with MetaDefender Kiosk:](/docs/mddrive/knowledge-base/reactivate-license#renew-an-expired-license-with-metadefender-kiosk)
+
+Insert the drive into the Kiosk and enter the 32-character license key; the Kiosk renews it over its own internet connection. Steps: [Use MetaDefender Drive with MetaDefender Kiosk](/docs/mddrive/configuration/use-metadefender-drive-with-kiosk).

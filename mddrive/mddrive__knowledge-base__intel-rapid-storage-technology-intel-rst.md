@@ -2,25 +2,40 @@
 
 # Warning: Intel RST Enabled
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Issue](/docs/mddrive/knowledge-base/intel-rapid-storage-technology-intel-rst#issue)
 
-MetaDefender Drive boots the target device successfully but there is no disk found under **Disk Status and Remediation** page.
+MetaDefender Drive boots the device, but **Disk Status and Remediation** finds no disk.
+
+The **RAID/RST enabled** warning at startup, with the **Reboot** and **Ignore and Continue** buttons
+
+### [RAID/RST enabled warning](/docs/mddrive/knowledge-base/intel-rapid-storage-technology-intel-rst#raidrst-enabled-warning)
+
+From v4.4.12, the **RAID/RST enabled** warning opens at startup when storage is set to RAID (Intel RST or RAID On).
+
+- On RAID On, the Drive reads the local drives but scans much slower than in AHCI.
+- The warning lists the steps to switch SATA to AHCI. Its QR code opens **Solutions** below.
+- **Reboot**: restart and change the setting in the BIOS.
+- **Ignore and Continue**: keep going without changing it.
 
 ## [Cause](/docs/mddrive/knowledge-base/intel-rapid-storage-technology-intel-rst#cause)
 
-Some laptop and desktop devices come with Intel RST enabled by default. Intel RST prevents MetaDefender Drive from detecting and accessing storage partitions.
+Some devices ship with Intel RST on. Intel RST stops MetaDefender Drive from detecting and accessing the storage partitions.
 
 ## [Solutions](/docs/mddrive/knowledge-base/intel-rapid-storage-technology-intel-rst#solutions)
 
-- Go to your device's BIOS menu and find the SATA configuration section.
-- If you find the SATA Mode set to RAID or something like "RAID: ON" or "with RAID", switch it to AHCI.
-- Plug MetaDefender Drive and try to boot it again.
-- After using MetaDefender Drive and before booting Windows again, visit the BIOS menu again to revert the SATA configuration to its previous state.
+1. In the BIOS, open the SATA configuration.
+2. If SATA Mode is RAID ("RAID: ON", "with RAID"…), switch it to AHCI.
+3. Plug in MetaDefender Drive and boot it again.
+4. Before booting Windows again, set the SATA configuration back in the BIOS.
 
 Warning
 
 OPSWAT MetaDefender Drive doesn't alter your data.
 
-There is a chance that changing the storage configuration can corrupt your data and lead to an irrecoverable loss. If you break a RAID setup, your data may no longer be accessible. Likewise, if you change the controller type from RST to AHCI, Windows may no longer be able to boot.
+Changing the storage configuration can corrupt data beyond recovery:
 
-Please carefully follow the instruction here for your system's safety: <https://discourse.ubuntu.com/t/ubuntu-installation-on-computers-with-intel-r-rst-enabled/15347>
+- Breaking a RAID setup may make the data unreadable.
+- Changing RST to AHCI may stop Windows from booting.
+
+Follow these steps carefully: <https://discourse.ubuntu.com/t/ubuntu-installation-on-computers-with-intel-r-rst-enabled/15347>

@@ -2,34 +2,38 @@
 
 # Side-loading MetaDefender Drive Image and Engines for Drive Toolkit
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 #### [Overview:](/docs/mddrive/knowledge-base/side-loading-metadefender-drive-image-and-engines#overview)
 
-MetaDefender Drive image and engines have been downloaded and updated completely from a Toolkit that has internet access. There is the need to copy the image and engines from that online Toolkit to another Drive Toolkit running on an air-gapped workstation.
+Copy the MetaDefender Drive image and engines from a Toolkit with internet to a Toolkit on an air-gapped workstation.
 
 #### [MetaDefender Drive Image location:](/docs/mddrive/knowledge-base/side-loading-metadefender-drive-image-and-engines#metadefender-drive-image-location)
 
-- Navigate to the location where MetaDefender Drive Toolkit is extracted
-- Find the "*../../MetaDefenderDriveToolkit/current*" folder (1)
-- Make sure there are the following files
+In the Toolkit folder, open *../../MetaDefenderDriveToolkit/current* (1). It must hold:
 
-  - *release-note.html*
-  - *mdd-dd.yml*
-  - *mdd-pkg.dd*
-  - *partition-layout-info*
+- *release-note.html*
+- *mdd-dd.yml*
+- *mdd-pkg.dd*
+- *partition-layout-info*
+
+Image files in the current folder
 
 #### [MetaDefender Drive engines location:](/docs/mddrive/knowledge-base/side-loading-metadefender-drive-image-and-engines#metadefender-drive-engines-location)
 
-- Navigate to the location where MetaDefender Drive Toolkit is extracted
-- Find the "*../../MetaDefenderDriveToolkit/engines*" folder (1)
-- There are the engines definitions and databases (2) that will be used for Boot Scan session
+- *../../MetaDefenderDriveToolkit/engines* (1): engine definitions and databases (2) for the Boot Scan session.
 
-- Navigate to "*../../MetaDefenderDriveToolkit/win_defs*" folder (1)
-- There are databases for In-Session scan (2)
+Boot Scan engines in the engines folder
+
+- *../../MetaDefenderDriveToolkit/wins_defs* (1): databases and engine packages (2) for the In-Session scan.
+
+In-Session engines in the wins_defs folder
 
 #### [Side loading Image and Engines:](/docs/mddrive/knowledge-base/side-loading-metadefender-drive-image-and-engines#side-loading-image-and-engines)
 
-After finding the location of MetaDefender Drive Image and its engines, you can simply use an secure USB storage to copy them to the isolated MetaDefender Drive Toolkit, under the corresponding directories
+Copy the folders with a secure USB storage into the same folders of the air-gapped Toolkit:
 
-- *"../../MetaDefenderDriveToolkit/current":* this directory is for the Image
-- *"../../MetaDefenderDriveToolkit/engines":* this directory is for the Boot Scan engines
-- *"../../MetaDefenderDriveToolkit/win_defs":* this directory is for the In-Session engines
+| Folder | Holds |
+| --- | --- |
+| *../../MetaDefenderDriveToolkit/current* | Image |
+| *../../MetaDefenderDriveToolkit/engines* | Boot Scan engines |
+| *../../MetaDefenderDriveToolkit/win_defs* | In-Session engines |

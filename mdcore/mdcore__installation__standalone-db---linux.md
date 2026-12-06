@@ -81,20 +81,18 @@ Detailed information of dataset below will be used for testing:
 
 ## [Product Information](/docs/mdcore/installation/standalone-db---linux#product-information)
 
-Product versions:
-
-- MetaDefender Core version 5.23.0
+- MetaDefender Core version 5.24.0
 - Engines:
 
   - Metascan 5: Ahnlab, Bitdefender, ClamAV, ESET, K7
   - Metascan 10: Metascan 5 + Avira, Varist, IKARUS, Quick Heal, TACHYON
   - Metascan 20: Metascan 10 + Lionic, CMC, CrowdStrike Falcon ML, Aurora, Trellix, Xcitium, RocketCyber, Sophos, Webroot SMD, Xvirus Anti-Malware
-  - Deep CDR: 8.1.1
-  - Proactive DLP: 3.4.2
-  - Archive: 8.1.1
-  - File type analysis: 8.1.1
-  - File-based vulnerability assessment: 4.3.0.0
-  - Adaptive Sandbox: 3.3.0
+  - Deep CDR: 8.1.2
+  - Proactive DLP: 3.6.0
+  - Archive: 8.1.2
+  - File type analysis: 8.1.2
+  - File-based vulnerability assessment: 4.3.1
+  - Adaptive Sandbox: 3.3.1
 
 ## [MetaDefender Core settings](/docs/mdcore/installation/standalone-db---linux#metadefender-core-settings)
 

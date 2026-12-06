@@ -2,7 +2,7 @@
 
 # Failed to remote install OPSWAT Products
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | Term | Detail |
 | --- | --- |

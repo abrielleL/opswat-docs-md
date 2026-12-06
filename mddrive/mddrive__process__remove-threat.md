@@ -2,6 +2,8 @@
 
 # Remove Potential Threats
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 After the scan report has been generated, MetaDefender Drive's operators can sort and remove the data identified as potential threats from the target device.
 
 Use the filters to sort the files based on the type of the potential threat:

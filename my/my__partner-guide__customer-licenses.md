@@ -36,6 +36,8 @@ To access this page, navigate to **License Management > Customer Organizations.*
 
 ## View the Customers You Manage
 
+![](https://uploads.developerhub.io/prod/JYvy/me0j5ve3hkfob0v0hmmpvlopgbfy4neg4art0zle98bfrstbpop9ocfoo5yubbap.png)
+
 When you open **Customer Licenses**, the organization selector shows the customer organizations associated with your Partner Organization.
 
 This gives you a quick view of the customers you currently manage in My OPSWAT before you start reviewing individual licenses.
@@ -53,7 +55,7 @@ This selection controls which customers are included in the generated license re
 
 Select the customer organizations whose licenses you want to review.
 
-![](https://uploads.developerhub.io/prod/JYvy/36chwdzgf8p4fellxj9z8mlen2kmrp8q8o3lqr4h4b9i6jbhemaltehmcy6llk5z.png)
+![](https://uploads.developerhub.io/prod/JYvy/4wyxngwv4hp6og86nubxrb20lqn35r3ffgjhhd8h9squmf5chjrm8lg7kvlyme2x.png)
 
 The Customer Licenses page then provides a consolidated view of licenses associated with the selected organizations.
 
@@ -64,7 +66,7 @@ The Customer Licenses page then provides a consolidated view of licenses associa
 
 The statistical overview helps you quickly assess license health across the customers included in your report.
 
-![](https://uploads.developerhub.io/prod/JYvy/bhgoficvh0swozh41fcnzm1d7pm1mu49x6frp1fvn3n64s0es8qxivecx2yre5as.png)
+![](https://uploads.developerhub.io/prod/JYvy/87w8o528f04gfganeg06am4er8ndv2hfonwx3fu3936jh48nvmlmyi39ft9yhs3o.png)
 
 - Hover over pie chart for details
 - Click dashboard numbers or pie sections to filter data
@@ -72,7 +74,7 @@ The statistical overview helps you quickly assess license health across the cust
 
 ### View Customer License Details
 
-![](https://uploads.developerhub.io/prod/JYvy/220f2figi8r2zyfgkkoig451w2uzoaue3kjm14o00aayhvrlr1js4t9xykewf88d.png)
+![](https://uploads.developerhub.io/prod/JYvy/o8xxkai2abql94yniswwuseyi96mb9x0l703ec398w30x717fixvk0ct1k7x5ht7.png)
 
 Below the overview, the detailed license list shows the licenses associated with the selected customer organizations. License information can include the following fields.
 

@@ -2,7 +2,7 @@
 
 # Adding a MetaAccess NAC instance
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to add a MetaAccess NAC instance to OPSWAT Central Management.
 

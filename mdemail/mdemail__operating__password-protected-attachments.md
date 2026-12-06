@@ -2,6 +2,7 @@
 
 # Password protected attachments
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Problem](/docs/mdemail/operating/password-protected-attachments#problem)
 
 Communicating parties apply encryption to maintain the confidentiality of their communiqués.
@@ -90,6 +91,15 @@ The rescan will fail if
 
 - any of the passwords are incorrect, or
 - the password is missing for any of the nested attachments.
+### [Wrong or missing passwords](/docs/mdemail/operating/password-protected-attachments#wrong-or-missing-passwords)
+
+From version 6.4.3, when a rescan fails because a password is incorrect or missing, Email Gateway Security shows which password protected attachments it could not decrypt. The error message is *Failed to rescan email. The password was incorrect or missing for the following files:*, followed by the names of these files.
+
+- Administrators who rescan an email on the **Quarantine** page always see the list of files.
+- Recipients who rescan an email on the public rescan page see the list only if *Display failed encrypted files on public rescan page* is enabled in the security rule of the email. This option is enabled by default. If it is disabled, recipients see a general error message that does not name the files. For details see [Policy](/docs/mdemail/configuration/policy#advanced-threat-prevention).
+
+Enter the correct passwords for the listed files, and rescan the email again.
+
 ### [Supported file types](/docs/mdemail/operating/password-protected-attachments#supported-file-types)
 
 The following file types are supported:

@@ -9,6 +9,14 @@ View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect 
 | **Release date** | 6 Nov 2026 |
 | **Scope** | This release gives administrators safer and more flexible handling of blocked files, with the option to quarantine blocked files on the original media, granular control over which scan results trigger blocked-file actions, and an alert when users keep blocked files on their media. It extends remote management through My OPSWAT Central Management (CM10) with configuration backup and restore, remote reboot and shutdown, and per-Kiosk syslog settings, and adds hardware health checks with proactive alerts. The release also avoids duplicate remediated files when media is scanned again, improves Microsoft Entra ID sign-in under Conditional Access policies, adds file search when retrieving files, strengthens Kiosk UI protection against Windows accessibility tools, clearly reports sessions that lose their connection to MetaDefender Core, and includes fixes for single sign-on, display languages, email timestamps, and session cleanup. |
 
+| **Kiosk 4.8.7.1503** |  |
+| --- | --- |
+| **Release date** | 25 Nov 2026 |
+| **Enhancement** |  |
+| Security Enhancements | Nginx is upgraded to version 1.31.9 to remediate critical vulnerability when https is in used. |
+| **Bug Fixes** |  |
+| Enrollment to Central Management (CM10) fails through a proxy that requires authentication | Fixed an issue where Kiosk could not enroll to My OPSWAT Central Management (CM10) in the cloud through a proxy that requires a username and password |
+
 | **Kiosk 4.8.7.1102** |  |
 | --- | --- |
 | **Release date** | 6 Nov 2026 |

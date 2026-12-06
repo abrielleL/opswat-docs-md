@@ -2,6 +2,7 @@
 
 # Prerequisites
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Minimum hardware](/docs/mdemail/installation/prerequisites#minimum-hardware)
 
 Scalable Deployment
@@ -36,8 +37,8 @@ The following ports must be accessible for the product to work properly:
 | Inbound | Web Management Console and REST interface | 8058 |
 | Outbound | MetaDefender Core (in case of being integrated to MetaDefender Core; for details see [Server profiles](/docs/mdemail/configuration/server-profiles)) | 8008 |
 | Outbound | MetaDefender Managed File Transfer (optional; in case of being integrated to MetaDefender MFT; for details see [Server profiles](/docs/mdemail/configuration/server-profiles)) | 8010 |
-| Outbound | SMTP destinations | 25 or 487 |
-| Inbound / Outbound | Shared database for *Scalable Deployment* | 8060 |
+| Outbound | SMTP destinations | 25, 465 or 587 |
+| Inbound / Outbound | Shared database for *Scalable Deployment* | 5433 |
 | Outbound | Telemetry (optional; in case when telemetry to the OPSWAT collector is enabled; for details see [Telemetry](/docs/mdemail/configuration/telemetry)) | 4318 (HTTPS) or 4317 (gRPC) |
 
 Scalable Deployment
@@ -87,10 +88,9 @@ One of the following desktop browsers is required to use the Web Management Cons
 | **Name** | **Version** | **Notes** |
 | --- | --- | --- |
 | **Microsoft .NET Framework** | 4.5 or newer | Required |
-| **Microsoft .NET 10** | 10.0.9 | Required |
-| **PostgreSQL** | 14.11 or newer | Only applicable for deployments with *External database.* For details see [Installation](/docs/mdemail/installation/installation). |
-| **pgcrypto** | Must come with the external database | Only applicable for deployments with *External database.* For details see [Installation](/docs/mdemail/installation/installation). |
-| **pg_trgm** | Must come with the external database | Only applicable for deployments with *External database.* For details see [Installation](/docs/mdemail/installation/installation). |
+| **Microsoft .NET 10** | 10.0.15 | Required |
+| **PostgreSQL** | 18 (release 18.4 or newer) | Only applicable for deployments with *External database*. On systems that were upgraded from an earlier release, Email Gateway Security still works with the major version 14 until the database server is upgraded. But PostgreSQL 14 is not supported, because it has no vendor support any more. PostgreSQL 15, 16 and 17 are not supported. For details see [Installation](/docs/mdemail/installation/installation) and [Upgrade an external database to PostgreSQL 18](/docs/mdemail/installation/upgrade-an-external-database-to-postgresql-18). |
+| **pg_trgm** | Must come with the external database | Only applicable for deployments with *External database*. The installer checks the extension when you click *Test Connection*. If the database user cannot create it, the installer shows the SQL command that the database administrator must run as a superuser: `CREATE EXTENSION pg_trgm WITH SCHEMA pg_catalog;` For details see [Installation](/docs/mdemail/installation/installation). |
 
 ### [Local anti-virus](/docs/mdemail/installation/prerequisites#local-anti-virus)
 

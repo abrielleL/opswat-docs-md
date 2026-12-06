@@ -11,11 +11,11 @@ If you are a member of multiple organizations, by navigating to Your name in the
 - View the organization list you're belong to.
 - See the current Organization that the you're locating in.
 
-![](https://uploads.developerhub.io/prod/JYvy/9hpk1tfmhq0lh0g406djxsw007flzj0pu3m2bg7j59r7rui9exjqbtth4hdxggec.png)
+![](https://uploads.developerhub.io/prod/JYvy/13q0uk36l83ndpuodp6xqrzivzvz2e83cuz65ayksnsu9f04f9803432n4qozkp4.png)
 
 If a user registers an account and does not belong to any organization but wishes to use the Central Management component's functions, My OPSWAT will display a warning message to inform the user about certain limitations in this situation.
 
-![](https://uploads.developerhub.io/prod/JYvy/hqphmbx4nzyzuinw7wdld0u1y5unjdfa86tmv87efv0mfere4bvn80p6libo2feq.png)
+![](https://uploads.developerhub.io/prod/JYvy/em6yz9sn2z1f3a278hqcyxaafbmeap6uu2uq013ud5mpp4jcpxdr7v5tuwkymwwe.png)
 
 My OPSWAT will create a personal Organization for them to use the Central Management component functions. This organization serves the following purposes:
 
@@ -32,3 +32,7 @@ My OPSWAT will create a personal Organization for them to use the Central Manage
 > **Warning**
 >
 > Should not use a personal organization to manage products. Instead, please contact the OPSWAT Support team to create an organization that will enable you to manage licenses and products more effectively.
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

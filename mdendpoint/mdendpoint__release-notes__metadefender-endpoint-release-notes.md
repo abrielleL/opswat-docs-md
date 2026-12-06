@@ -4,8 +4,44 @@
 
 | Version | 2611 |
 | ---- | ---- |
+| **Release date** | November 26, 2026 |
+| **Scope/Release Summary** | This release introduces enhanced security and endpoint management capabilities across Windows, macOS & Linux.  Key highlights include: Backup and Restore feature for Windows endpoints, Endpoint Remote Wipe Capability, Extended Endpoint SDK feature support to macOS devices, and Improved Peripheral Media Protection Dashboard Filtering |
 | **Release date** | November 4, 2026 |
 | **Scope/Release Summary** | This release introduces enhanced security and endpoint management capabilities across Windows, macOS & Linux. Key highlights include: AI-Powered Malware Scan Threat Intelligence, Enhanced Application Control, Real-time Endpoint Performance Monitoring, Enhanced Application Control & Flexible Compliance Management |
+
+### MetaDefender Endpoint - Windows Persistent (7.6.2611.1352)
+
+**Release date:** November 26, 2026
+
+New Features
+
+- Introduced Backup and Restore, allowing admins to schedule full-image backups and restore endpoints to a known-good state from a single console
+- Admins can remotely wipe lost or stolen endpoints using custom script
+
+Enhancements
+
+- Enhanced Peripheral Media Protection dashboard filtering by device type, subtype, location, device, and user
+
+### MetaDefender Endpoint - MacOS Persistent (10.4.2611.332)
+
+**Release date:** November 26, 2026
+
+New Features
+
+- Admins can remotely wipe lost or stolen endpoints using custom script
+- Extended Endpoint SDK feature support to macOS devices
+
+### MetaDefender Endpoint - Linux
+
+**Deb: 15.4.2611 | RPM: 15.6.2611 | SDK: 4.3.5526.0**
+
+**Release date:** November 26, 2026
+
+New Features
+
+- Admins can remotely wipe lost or stolen endpoints using custom script
+
+---
 
 ### MetaDefender Endpoint - Windows Persistent (7.6.2611.1342)
 

@@ -2,19 +2,21 @@
 
 # Email classifications
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 To better reflect the risk level associated to a certain email and for easier understanding what potential risks an email carries, Email Gateway Security introduced classifications of emails.
 
 One-to-many
 
 A certain email may have multiple classifications.
 
-Classifications assigned to a certain email can be reviewed in the *Email details* view under **Audit > Email history** or **Quarantine**. For further details see [Operating/Email History](/docs/mdemail/operating/email-history) and [Operating/Quarantine](/docs/mdemail/operating/quarantine).
+Classifications assigned to a certain email can be reviewed in the *Email details* view under **Audit > Email history** or **Quarantine**. For further details see [Operating/Email History](/operating/email-history) and [Operating/Quarantine](/operating/quarantine).
 
-## [Negative classifications](/docs/mdemail/operating/email-classifications#negative-classifications)
+## Negative classifications
 
 Classifications in this group are negative in terms of that they indicate high risk or failure. They are marked with red color in the GUI.
 
-### [Emails with problems](/docs/mdemail/operating/email-classifications#emails-with-problems)
+### Emails with problems
 
 Most of he emails classified according to the classes below are blocked by default as they expose the organization to significant risk (the exceptions are marked below).
 
@@ -22,12 +24,12 @@ Most of he emails classified according to the classes below are blocked by defau
 | --- | --- |
 | Scan failure | Anti-malware scan of the *Advanced Threat Detection* capability failed. |
 | Malware detected | Malware threat was detected in the email by the *Advanced Threat Detection* capability. |
-| Phishing | The email was detected as known phishing (probability level 9) by the *Anti-phishing* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
-| Encrypted | The email contains one or more encrypted and/or password protected attachments. For details see [Operating/Password protected attachments](/docs/mdemail/operating/password-protected-attachments). |
+| Phishing | The email was detected as known phishing (probability level 9) by the *Anti-phishing* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
+| Encrypted | The email contains one or more encrypted and/or password protected attachments. For details see [Operating/Password protected attachments](/operating/password-protected-attachments). |
 | DLP violation | The email contents violate the Data Loss Prevention policy defined by the *Sensitive Data Loss Prevention* capability. For details see <https://www.opswat.com/docs/mdcore/proactive-dlp>. |
 | Blocked | Blocked for any other reason not mentioned above. |
 | Not scanned | The *Advanced Threat Detection* capability was configured to not scan this email. |
-| Bypassed | The email bypassed one or more processing steps according to the bypassing settings in [Policy](/docs/mdemail/configuration/policy). Bypassed emails are not blocked. |
+| Bypassed | The email bypassed one or more processing steps according to the bypassing settings in [Policy](/configuration/policy). Bypassed emails are not blocked. |
 | No license | The email was not processed as the product is not licensed or the number of recipients served exceeded the number of licensed recipients. Email of no license cases are not blocked. |
 | SPF Fail | The SPF verification failed. This email will also automatically be assigned the classification *Phishing*. |
 | SPF Soft fail | The SPF verification failed with a *Soft Fail* result. This email will also be assigned the classification *Potential phishing*. |
@@ -37,16 +39,16 @@ Most of he emails classified according to the classes below are blocked by defau
 | Suspicious behavior | The content of this email displays *Suspicious behavior* patterns, identified by OPSWAT Filescan. |
 | Malicious behavior | The content of this email displays *Malicious behavior* patterns, identified by OPSWAT Filescan. |
 
-### [Unsolicited emails](/docs/mdemail/operating/email-classifications#unsolicited-emails)
+### Unsolicited emails
 
 The emails classified according to the classes below are blocked by default as they most probably are unsolicited emails.
 
 | **Classification** | **Description** |
 | --- | --- |
-| Spam | The email was detected as known spam (probability level 9) by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
-| Marketing | The email was detected as marketing by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
+| Spam | The email was detected as known spam (probability level 9) by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
+| Marketing | The email was detected as marketing by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
 
-### [Processing failures](/docs/mdemail/operating/email-classifications#processing-failures)
+### Processing failures
 
 Classifications in this group indicate problems in the email processing pipeline making the email undeliverable. The problems listed below do not, however, expose the system to risk.
 
@@ -59,7 +61,7 @@ Classifications in this group indicate problems in the email processing pipeline
 | DKIM Error | There was an error verifying the emails DKIM signature. |
 | DMARC Error | There was an error during the DMARC verification. |
 
-## [Classifications indicating risk](/docs/mdemail/operating/email-classifications#classifications-indicating-risk)
+## Classifications indicating risk
 
 Classifications in this group indicate moderate risk. They are marked with orange color in the GUI.
 
@@ -70,29 +72,30 @@ Classifications in this group indicate risk due to the
 
 Classifications of this group are marked with green color in the GUI.
 
-### [Email content risks](/docs/mdemail/operating/email-classifications#email-content-risks)
+### Email content risks
 
 Emails in this group expose the organization to risk given by their potentially malicious contents.
 
 | Classification | Description |
 | --- | --- |
 | Possible malware detected | Possible malware threat was detected in the email by the *Advanced Threat Detection* capability. |
-| Possible phishing | The email was detected as possible phishing (probability level 1-8 depending on the *Probability level* set for the rule’s anti-phishing) by the *Anti-phishing* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
-| Possible marketing | The email was detected as possible marketing by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
-| Possible spam | The email was detected as possible spam (probability level 1-8 depending on the *Probability level* set for the rule’s anti-spam) by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy). |
+| Possible phishing | The email was detected as possible phishing (probability level 1-8 depending on the *Probability level* set for the rule’s anti-phishing) by the *Anti-phishing* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
+| Possible marketing | The email was detected as possible marketing by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
+| Possible spam | The email was detected as possible spam (probability level 1-8 depending on the *Probability level* set for the rule’s anti-spam) by the *Anti-spam* capability. For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/configuration/policy). |
 | Possible DLP violation | The email contains data that was detected as possibly violating the Data Loss Prevention policy defined by the *Sensitive Data Loss Prevention* capability. For details see <https://www.opswat.com/docs/mdcore/proactive-dlp>. |
 | Partially sanitized | Processing of the *Zero-Day Malware Prevention* capability succeeded partially only. For details see <https://www.opswat.com/docs/mdcore/deep-cdr>. |
 
-### [Email operation risks](/docs/mdemail/operating/email-classifications#email-operation-risks)
+### Email operation risks
 
 Emails in this group were let out from the quarantine.
 
 | Classification | Description |
 | --- | --- |
-| Released | Potentially malicious email was released from the [Quarantine](/docs/mdemail/operating/quarantine). |
-| Forwarded | Potentially malicious email was forwarded from the [Quarantine](/docs/mdemail/operating/quarantine). |
+| Released | Potentially malicious email was released from the [Quarantine](/operating/quarantine). If the email was pinned at the time of release, it remains in quarantine with this classification. |
+| Forwarded | Potentially malicious email was forwarded from the [Quarantine](/operating/quarantine). |
+| Ignored | Potentially malicious email was bypassed in [Email History](/operating/email-history). |
 
-## [Positive classifications](/docs/mdemail/operating/email-classifications#positive-classifications)
+## Positive classifications
 
 Classifications in this group are positive in terms of that they indicate that the email
 
@@ -102,17 +105,17 @@ Classifications in this group are positive in terms of that they indicate that t
 
 Classifications of this group are marked with green color in the GUI.
 
-### [Clean emails](/docs/mdemail/operating/email-classifications#clean-emails)
+### Clean emails
 
 | **Classification** | **Description** |
 | --- | --- |
-| Spam allowlisted | The sender IP address of the email is on the allowlist. For details see [Anti-spam](/docs/mdemail/configuration/settings#anti-spam). |
+| Spam allowlisted | The sender IP address of the email is on the allowlist. For details see [Anti-spam](/configuration/settings#anti-spam). |
 | Sanitized | The contents of the email were successfully processed by the *Zero-Day Malware Prevention* capability: all potentially malicious components have been removed. For details see: <https://www.opswat.com/docs/mdcore/deep-cdr>. |
 | No malware detected | The *Advanced Threat Detection* capability found all the contents of the email clean. |
 
-### [Notifications, alerts and reports](/docs/mdemail/operating/email-classifications#notifications-alerts-and-reports)
+### Notifications, alerts and reports
 
-Emails with the classifications below originate from Email Gateway Security and are clean inherently. For further details see [Configuration/Alert, notification and quarantine report emails](/docs/mdemail/configuration/alert--notification-and-quarantine-report-emails).
+Emails with the classifications below originate from Email Gateway Security and are clean inherently. For further details see [Configuration/Alert, notification and quarantine report emails](/configuration/alert--notification-and-quarantine-report-emails).
 
 | **Classification** | **Description** |
 | --- | --- |
@@ -120,15 +123,15 @@ Emails with the classifications below originate from Email Gateway Security and 
 | Alert | Email alerts can be configured so that certain users can instantly be notified about the occurrence of certain system events. |
 | Report | Report emails sent by Email Gateway Security. |
 
-### [Not blocked emails](/docs/mdemail/operating/email-classifications#not-blocked-emails)
+### Not blocked emails
 
 | **Classification** | **Description** |
 | --- | --- |
 | Sanitized original | When Email Gateway Security is configured to quarantine an original copy of sanitized emails, the original copy will receive this classification. |
 | DLP original | When Email Gateway Security is configured to quarantine an original copy of DLP processed emails, the original copy will receive this classification. |
 | DLP redacted | The sensitive information found by the *Sensitive Data Loss Prevention* capability has been redacted. |
-| Rescanned | The email is a result of a successful rescan operation. For details see [Rescan email](/docs/mdemail/operating/quarantine#rescan-email). |
-| Removed attachments | Attachments were removed from the email according the settings in [Policy](/docs/mdemail/configuration/policy). |
+| Rescanned | The email is a result of a successful rescan operation. For details see [Rescan email](/operating/quarantine#rescan-email). |
+| Removed attachments | Attachments were removed from the email according the settings in [Policy](/configuration/policy). |
 | SPF No record | No SPF record was found for the sender. |
 | SPF Neutral | Email sender SPF verification resulted in a *Neutral* result. |
 | SPF Pass | Email sender SPF verification resulted in a *Pass* result. |
@@ -137,7 +140,7 @@ Emails with the classifications below originate from Email Gateway Security and 
 | DMARC Pass | The DMARC verification resulted in a *Pass* result. |
 | Release requested | One or more recipients have requested this email to be released. |
 
-### [No classification](/docs/mdemail/operating/email-classifications#no-classification)
+### No classification
 
 | **Classification** | **Description** |
 | --- | --- |

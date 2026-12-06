@@ -32,28 +32,28 @@ This page covers partner-specific actions, prerequisites, and quick how-tos. For
 
 ### Log a Case on Behalf of a Customer
 
-**Path:** My OPSWAT Portal → Support (Left menu) → Submit Case button
+**Path:** My OPSWAT Portal → Support (Left menu) → Submit → Support Case
 
-![](https://uploads.developerhub.io/prod/JYvy/e5x3ebbjwc79dparh4jmu4apbdmnwyunpt4ufzncvuo9q1242pf2ni93fgpo63in.png)
+![](https://uploads.developerhub.io/prod/JYvy/7gxo6ittfsyd6c9s2f1z7m8k42i4y3dl96rzmeftsm18vl2djpsev3p7f2junn64.png)
 
 | Step | Field | Description |
 | ---- | ---- | ---- |
-| 1 | Choose organization | Select the customer organization you’re submitting on behalf of. ![](https://uploads.developerhub.io/prod/JYvy/in7gj3gridrtas244jtmzt7i0y7dkhhlvuw4qduc5yhngidpaayu1cr411qifz7z.png) |
-| 2 | Product | Choose the affected OPSWAT product. Click **More** to view the full product list. ![](https://uploads.developerhub.io/prod/JYvy/1osa7znsw9vagqmz253l5far26uei1tbg8hhxsbjc5ydloelg84c3lgab2erjkd3.png) |
-| 3 | Platform (if applicable) | If the product supports multiple platforms, you’ll be prompted to select one (e.g., Windows, Linux). ![](https://uploads.developerhub.io/prod/JYvy/g5uog0arzu3eh8d97j7asul9ffa4msy76h1po0j4tabks458lta49doaolas6rk7.png) |
-| 4 | Issue Type | Choose the nature of your issue, such as configuration, installation, or unexpected behavior, ensuring clear and consistent reporting. ![](https://uploads.developerhub.io/prod/JYvy/uijs82offk4ndsc9423a8aesoew2szts9q7dv7m3yelfid05kgh8z93j9naohvv1.png) |
-| 5 | Severity | Indicate how critical the issue is ![](https://uploads.developerhub.io/prod/JYvy/xhpy3zxauu21ew2nra36kl0374wcpu1bh43as3542ml3eupoajm6ol3hv4s42vns.png) NoteBased on your org's support level and severity, you'll see an estimated initial response time. |
+| 1 | Choose organization | Select the customer organization you’re submitting on behalf of. ![](https://uploads.developerhub.io/prod/JYvy/1f4l32byh3767ugypazahsqrf5mxuqs0ecxs23iuuazcdd83g3jmtcfy27e5fbgu.png) |
+| 2 | Product | Choose the affected OPSWAT product. Click **More** to view the full product list. ![](https://uploads.developerhub.io/prod/JYvy/ri43rakgv4racmjq2qhdglnsjkpfzhc4ml1okakkzzgxk4w8dufd2vw848rppjz6.png) |
+| 3 | Platform (if applicable) | If the product supports multiple platforms, you’ll be prompted to select one (e.g., Windows, Linux). ![](https://uploads.developerhub.io/prod/JYvy/schumkmvqilix4fr167wyt8p9c81t1yiz3wirj9fj27hwe2xkariw5ohd6yptbu5.png) |
+| 4 | Issue Type | Choose the nature of your issue, such as configuration, installation, or unexpected behavior, ensuring clear and consistent reporting. ![](https://uploads.developerhub.io/prod/JYvy/w5njamehnsrbt8sqzupli6r4bmshgesv09jfjkfey5t4zo04klrycj9ewke2dxew.png) |
+| 5 | Severity | Indicate how critical the issue is ![](https://uploads.developerhub.io/prod/JYvy/hb09g7k59m8yktpa1fnnu8trg3afgiyuerl9mbto284t7dug361rxj79ij4vx3gy.png) NoteBased on your org's support level and severity, you'll see an estimated initial response time. |
 | 6 | Add License & Version | Select the license key and product version using dropdowns, or enter manually. |
-| 7 | Subject & description | Provide a: - **Subject –** short, clear title (max 255 characters) - **Description** – detailed explanation of the issue (max 5000 characters) ![](https://uploads.developerhub.io/prod/JYvy/9q2n7z019dz1sp3iud9mu6ar8nwg5r5z7hexlboh9uoawwao0pcps4hv3kh1m9cv.png) |
-| 8 | Review AI Suggestions (If Any) | Before submission, the AI assistant may suggest relevant knowledge base articles based on your input. If no relevant articles are found, users are directed to the next step. ![](https://uploads.developerhub.io/prod/JYvy/xsrhp9np7lj34yyxq60gevxl277zwggrh02b9d6ai46dfm87l4dn8pa6rxsllyr3.png)You can then choose **I resolved the issue** or **Continue to Submit Case**. |
-| 9 | Upload Supporting Files | You can attach up to 5 files with a maximum total upload size of 2 GB. ![](https://uploads.developerhub.io/prod/JYvy/xrmuj8uxizasdcmat6p0tjtgghmbo52b9m9vq6gg80lqyzccs0ryt0v6eqfj7m2f.png) |
-| 10 | Confirmation | After submitting all supporting files, you will be directed to a final screen displaying a list of successfully uploaded files. ![](https://uploads.developerhub.io/prod/JYvy/bsa6inwobxy253i05w7our11wee7eefofeb7ygbweawm2893rezddeh72kx052lg.png) You can now monitor and manage your case under the **Case summary list** section. |
+| 7 | Subject & description | Provide a: - **Subject –** short, clear title (max 255 characters) - **Description** – detailed explanation of the issue (max 5000 characters) ![](https://uploads.developerhub.io/prod/JYvy/3unidszgnkvzmk1gbctjcp1kjweehztl8el9e8qh5yqxvom1veqznkhpxzxfy554.png) |
+| 8 | Review AI Suggestions (If Any) | Before submission, the AI assistant may suggest relevant knowledge base articles based on your input. If no relevant articles are found, users are directed to the next step. ![](https://uploads.developerhub.io/prod/JYvy/jh16t6rpk3g4rquhjak2ie993xmyvz4tdjfamo8fa3oigkri38zcan6u3v5wwfvh.jpeg)You can then choose **I resolved the issue** or **Continue to Submit Case**. |
+| 9 | Upload Supporting Files | You can attach up to 5 files with a maximum total upload size of 2 GB. ![](https://uploads.developerhub.io/prod/JYvy/d9dseywasc3azin042m7vssvfv20mdzvytf49uxeajd8ja238bdbusso1xi4328z.png) |
+| 10 | Confirmation | After submitting all supporting files, you will be directed to a final screen displaying a list of successfully uploaded files. ![](https://uploads.developerhub.io/prod/JYvy/egoo1qx9rnu27klixfk5t9bqaive354qki3hyosr3ml5tjxvbmqlnqy2a0y3rm7r.png) You can now monitor and manage your case under the **Case summary list** section. |
 
 ### Monitor Your Customer Cases
 
 **Path:** My OPSWAT Portal → Support (left menu) → Customer Cases list
 
-![](https://uploads.developerhub.io/prod/JYvy/j547t2ery34urc4be8ulxyc8nvm6bn68n4oqfel21h5l3ku26g3r9smzqlcy7fsi.png)
+![](https://uploads.developerhub.io/prod/JYvy/oseccjapoccdzluwwct594xxemw0r56us8p8qafigr9w503r1fb57l3pc2vzm2lk.png)
 
 This tab displays all cases submitted on behalf of customers by you or any other users within your organization. Please note that this tab is visible only if certain conditions are met.
 
@@ -69,3 +69,7 @@ In this tab, you can
 - Click case number to view [Case Details](https://www.opswat.com/docs/my/support-services/support-case-management#case-details)
 - Export to CSV
 - Access all cases with **View All**
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

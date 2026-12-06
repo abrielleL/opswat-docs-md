@@ -2,6 +2,7 @@
 
 # Phishing and spam
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Anti-phishing](/docs/mdemail/operating/phishing-and-spam#anti-phishing)
 
 ### [Classifications](/docs/mdemail/operating/phishing-and-spam#classifications)
@@ -32,6 +33,8 @@ Based on the configuration, Email Gateway Security can handle (potential) phishi
 - Delete,
 - Quarantine or
 - Deliver.
+
+With *Reject*, *Delete* or *Quarantine*, the whole email is blocked, also when MetaDefender Core blocks only a part of the email and *Handling of the email* is set to delete or deliver the blocked contents.
 
 For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy).
 
@@ -114,6 +117,8 @@ Based on the configuration, Email Gateway Security can handle (potential) spam e
 - Delete,
 - Quarantine or
 - Deliver.
+
+With *Reject*, *Delete* or *Quarantine*, the whole email is blocked, also when MetaDefender Core blocks only a part of the email and *Handling of the email* is set to delete or deliver the blocked contents.
 
 For details see the *Anti-phishing and anti-spam* section under [Configuration/Policy](/docs/mdemail/configuration/policy).
 

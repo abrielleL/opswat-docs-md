@@ -18,7 +18,7 @@ Notes *Information displayed on the Support Page may vary slightly depending on 
 
 ### AI Assistance is Enabled
 
-![](https://uploads.developerhub.io/prod/JYvy/rmv3zklsfbzemi4uokc51rgd5p6vwesiylt8hxydrlq6fka098sj3uj29o97wa5e.png)
+![](https://uploads.developerhub.io/prod/JYvy/h5ny6it3uexxsckj6vs0wt1b15v49z17kft5g43evu00xm9rcvllxdus5s67cnwg.jpeg)
 
 When [AI Assistance](https://www.opswat.com/docs/my/my-organization/security#ai-assistance) **is enabled**, you can either click the **Start Chat** button in the Ozzy AI Assistant banner or **Ask Ozzy** button in the top-right corner. The chatbot dialog expands, and you can continue the conversation to find what you need.
 
@@ -57,8 +57,12 @@ You can also connect with an OPSWAT support agent in real time, with a case auto
 
 ## 3. Support Plan & Contact Information
 
-4. **Support Level Badge and Account number**: Your organization's current support level (e.g., Silver, Gold). Details of different support levels please [see here](https://www.opswat.com/support#software-support-plans)  ![](https://uploads.developerhub.io/prod/JYvy/3gvrf1s51bhxttie9s6g5djl7dzj1rp59wmquxqr1p151mk8e4shy9vk5m5n561q.png)
-5. **Customer Support Contacts:** Key contacts from OPSWAT whom you can reach out for support and a list of regional support phone numbers based on your organization's support level.![](https://uploads.developerhub.io/prod/JYvy/o4mnxu7owxkyj7c020gs835ceizhyzkfduc1pvlw8x5d2cqtjhl4zlyv5ypzs3w7.png)
+4. **Support Level Badge and Account number**: Your organization's current support level (e.g., Silver, Gold). Details of different support levels please [see here](https://www.opswat.com/support#software-support-plans)
+
+   ![](https://uploads.developerhub.io/prod/JYvy/cr40mcke4rjpy387ek2pplzbbn9toe9ktc5tvfdvorah28cuu6sqjc3ocm2tnss4.png)
+5. **Customer Support Contacts:** Key contacts from OPSWAT whom you can reach out for support and a list of regional support phone numbers based on your organization's support level.
+
+   ![](https://uploads.developerhub.io/prod/JYvy/3t242rdlwqymwo0giovv0csrikcid46s7r7a22zaeuj3bz48wgwj26mcky6qu1ix.png)
 
 ## 4. Initial Response Time
 
@@ -66,7 +70,7 @@ When clicking "**Submit Case**" button, you’ll see **Response ETA Notice** bas
 
 **Chat or Case:** Choose to continue the AI chat or click **Submit a Case** to open a ticket.
 
-![](https://uploads.developerhub.io/prod/JYvy/kq14eoyjfzh0w7xq4jggfdx0h6h9vab9gla3d1ljlmd510d4twnv9oprrktt3gcs.png)
+![](https://uploads.developerhub.io/prod/JYvy/qktc34srbtnua1stle0ik0p21yiyy9bmj3gi69ke19b3jasswz37bb1jmedp01rk.png)
 
 ## 5. Submit a Support Case
 
@@ -78,7 +82,7 @@ Press the **Submit a Case** button to create a support case through a guided for
 
 A status summary bar that gives you an instant view of what needs action and what's been escalated.
 
-![](https://uploads.developerhub.io/prod/JYvy/d3z6b24pntiyb3f686le5xcyiyryzm40b4iyfawn7k3xlga2fndy73sc3rzpyhax.png)
+![](https://uploads.developerhub.io/prod/JYvy/hry1tplc340ng88b4o2i1q5anicqcqssigjxq2vb7tvmwa8fojhvo3hwa3mpiuz6.png)
 
 ## 7. Manage Your Cases
 
@@ -102,4 +106,8 @@ Your available tabs depend on your account type and permissions:
 
 **Resources** section provides  links to documentation and other resources:
 
-![](https://uploads.developerhub.io/prod/JYvy/z9xcagnsn43ew4dfzivvi9s2c74gf5j23ezz4fjiapcmld8l4b0x5mbej6sucbmb.png)
+![](https://uploads.developerhub.io/prod/JYvy/edg1uk8vchnh9mv9dnb2onrfie8oatfsjm8jdju7v7xa3uadj47fjx1fqwsf3n30.png)
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

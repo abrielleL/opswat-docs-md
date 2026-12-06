@@ -4,7 +4,7 @@
 
 # My OPSWAT Central Management
 
-#### 10.8.26110 [Latest]
+#### 10.8.26121 [Latest]
 
 [Release Notes](https://www.opswat.com/docs/cm/release-notes)
 

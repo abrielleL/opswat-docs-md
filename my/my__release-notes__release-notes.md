@@ -1,33 +1,43 @@
 <!-- source: https://www.opswat.com/docs/my/release-notes/release-notes -->
 
-# My OPSWAT Portal v2026.4.3.0
+# My OPSWAT Portal v2026.4.4.0
 
-| **Version** | v2026.4.3.0 |
+| **Version** | v2026.4.4.0 |
 | ---- | ---- |
-| **Release date** | November 16th, 2026 |
-| **Release Summary** | This release introduces the **OPSWAT CVE Hub** with opt-in email advisories to help teams proactively monitor product vulnerabilities. It also launches **OESIS Submission**, a self-service workflow enabling software providers to submit application and OESIS OK Certification with end-to-end progress tracking |
+| **Release date** | December 2nd, 2026 |
+| **Release Summary** | This release introduces Japanese language support, a refreshed user interface, and product recommendations to help you explore relevant OPSWAT solutions.  |
 
-### **New Features**
+## **New Features**
 
-#### **New OPSWAT CVE Hub and Security Advisories**
+### **Japanese Language Support**
 
-![](https://uploads.developerhub.io/prod/JYvy/g62l6qyly91r7plip47qz6r17mckghudwy2g96n44n5i9tdy66eybpv2qt3lgawj.png)
+![](https://uploads.developerhub.io/prod/JYvy/meetk83e7wrc37gnc4qzmawns4htfdhbhewzbew0wibei8v9h8o0qoiugtysrd9i.jpeg)
 
-- **Centralized Disclosures:** Search and filter OPSWAT-specific CVEs by product, severity, and affected version.
-- **Actionable Guidance:** Review clear affected versions, and direct links to threat intelligence insights.
-- **Proactive Security Advisories:**  Opt in to receive instant notifications when new CVEs are published or existing CVEs are updated.
+You can now use My OPSWAT Portal in Japanese. Choose Japanese from the language selector, and the portal saves your preference for future visits.
 
-**Access path:** Trust Center > Vulnerability Disclosure > OPSWAT CVEs
+**Further reading:** [Navigating the Portal](https://www.opswat.com/docs/my/get-started/navigating-the-portal)
 
----
+### **Recommended Products**
 
-#### **Self-Service Application and OESIS OK Submission**
+![](https://uploads.developerhub.io/prod/JYvy/32x7e7jct8hhj3s7zlvzvckpipz3jc0dt0dinmivg8zf35fwpoxzm1le0b0ewc9v.jpeg)
 
-![](https://uploads.developerhub.io/prod/JYvy/za0dr6wtkkkp02yko03pews3nsvitw8x80ese7szn4t03t7nobuq7su3pc9uxsv9.png)
+Discover complementary products and add-ons without starting your research from scratch. **AI Recommendations** now suggests products based on your organization’s existing OPSWAT portfolio and account context.
 
-Software vendors and developers can now **request application** integration into the OESIS Framework or submit for **OESIS OK Certification**, monitor progress in real time, and download verified certification reports, all in My OPSWAT Portal. This replaces opaque email or support-ticket follow-up with visible progress and feedback.
+You can also contact sales and monitor those requests without leaving the page.
 
-**Access Path:** OEM Portal > [OESIS Submission](https://www.opswat.com/docs/my/oem-portal/oesis-submission)
+## **Enhancements**
+
+### **Redesigned Interface**
+
+![](https://uploads.developerhub.io/prod/JYvy/1j2qtasq6h5sgtw8drhqkiytxf7abd4l5ficpjtn4hzivt83dwxbhtmf80wyo2vl.png)
+
+My OPSWAT Portal introduces a new look and feel, bringing a refreshed design to the tools and resources you use every day to manage your OPSWAT products and services.
+
+### **Product Release Updates on Overview**
+
+![](https://uploads.developerhub.io/prod/JYvy/azt1mpjaaz5b09hxf6sqrru75mgslzliz21mh01hhtf0vkmbtyx3y4lc2i1alfer.png)
+
+View recent releases for your licensed products directly from the **Overview** page, with access to release information and downloads.
 
 ---
 

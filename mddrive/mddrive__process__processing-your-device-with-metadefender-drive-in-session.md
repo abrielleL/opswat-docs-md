@@ -4,35 +4,30 @@
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-While your device OS is running, insert your OPSWAT MetaDefender Drive into the device's USB Type-A port.
+To start In-Session — plug in the Drive, open **MetaDefender Drive In-Session Scan.exe**, and land on **Overview** — see [Getting Started with MetaDefender Drive In-Session](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session). This page covers what each check and scan does and shows.
 
-1. Navigate to the ***root*** folder inside the MetaDefender Drive partition and locate the ***MetaDefender Drive In-Sesion Scan.exe*** file
-2. When click it, In-Session will initialize with a splashing screen
+## [Posture Check](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#posture-check)
 
-> **Launching In-Session from Smart Touch**
->
-> If you are running In-Session from Drive with Smart Touch, on Smart Touch screen you will see it status changes to **In-Session Scan Detected**
+**Posture Check** runs **Deep Compliance** first, then **Malware Scan**.
 
-3. Then the application starts into **Overview** with option to run **Posture Check **which is a combination check where **Deep Compliance **will be triggered first and then **Malware scan **after
-4. **Deep Compliance** checks if **Operating System Update** in **Anti-Malware, Encryption **
-5. Any compliant issues will be reported in **Deep Compliance** tab, and can be expanded to provide more details
-6. The issue will also be reflected in **Device Information** tab as well, along with other details about the device being checked
+1. **Deep Compliance** checks **Anti-Malware**, **Encryption** and **Operating System Update**.
 
-> **View collected information of the scanned devices from Central Management**
->
-> If MetaDefender Drive is enrolled and managed by Central Management, after reports are synced, from **Central Management**, navigate to **Solution → Portable Malware Scanning → Dashboard → Scanned Host. **Click a scanned host, the collected information will be shown under **System Information.**
+   **Deep Compliance** checks
+2. Any compliance issue is reported in the **Deep Compliance** tab. Expand it for details.
 
-7. After** Compliance Check** is done, you can also chose to **Proceed with Malware Scan**
-8. Click **Malware Scan** tab, you will see all of scan modes available for MetaDefender Drive In-Session
+   A compliance issue expanded in the **Deep Compliance** tab
+3. The issue is also shown in the **Device Information** tab, with the other details of the checked device.
 
-> **Engines for In-Session**
->
-> Engines for In-Session scan will not be updated when In-Session is running. Engines must be updated in advanced by
->
-> - Engines update in MetaDefender Drive Toolkit, following the instructions [here](https://www.opswat.com/docs/mddrive/maintenance/update-engines)
-> - Engines update in MetaDefender Drive when booting it up, following the instructions [here](https://www.opswat.com/docs/mddrive/getting-started/boot-from-metadefender-drive#engines)
+   The **Device Information** tab
+4. When **Compliance Check** is done, click **Proceed with Malware Scan**.
 
-9. Wait until all of the embedded engines display the **Ready** status. Click the **(i)** icon to see the embedded engines provided with the version. Those engines are only available after Drive has been updated either by Drive Toolkit or by Update from Drive's UI.
+   **Proceed with Malware Scan** after the Compliance Check
+
+## [Malware Scan](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#malware-scan)
+
+Click the **Malware Scan** tab to see every scan mode. Wait until all engines show **Ready**; click the **(i)** icon to see the engines and their versions. How engines get onto the Drive: [Engines for MetaDefender Drive In-Session](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#engines-for-metadefender-drive-in-session).
+
+The **Malware Scan** tab with the In-Session engines
 
 ## [Memory Scan](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#memory-scan)
 
@@ -92,3 +87,58 @@ Smart Scan is a preset scan that runs with one click. The engines and directorie
 ## [**Device Final Verdict**](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#device-final-verdict)
 
 The device will be marked Unsafe when Deep Compliance or Malware check report any issue.
+
+## [Settings for MetaDefender Drive In-Session](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#settings-for-metadefender-drive-in-session)
+
+- Settings saved in In-Session apply on the next run.
+- Settings from Central Management apply while In-Session runs; see [Manage In-Session settings with Central Management](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#manage-in-session-settings-with-central-management).
+
+### [Auto Run](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#auto-run)
+
+**Auto Run** starts a scan after a countdown when In-Session opens.
+
+- Turn **Auto Run** on or off
+- Select the scan type: **Smart Scan** or **Full Scan**
+- Set the countdown, in minutes
+- Click **Save** to apply, or **Discard** to cancel the changes
+
+Auto Run settings: scan type and countdown
+
+### [Posture Check Operations Options](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#posture-check-operations-options)
+
+- Enable/Disable **Deep Compliance**
+- The **Malware Scan** that follows up after **Compliance Check**
+
+### [Options for Deep Compliance](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#options-for-deep-compliance)
+
+- **AntiMalware** local existence and compliance
+- **Disk encryption** is enabled or not
+- **Operating System** is up-to-date or outdated
+
+### [Options to display Malware Scan type](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#options-to-display-malware-scan-type)
+
+- Show/Hide Memory Scan
+- Show/Hide Full Scan
+- Show/Hide Custom Scan
+
+## [Manage In-Session settings with Central Management](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#manage-in-session-settings-with-central-management)
+
+On a Drive enrolled with OPSWAT Central Management (10.7.26091 or later), all In-Session settings, Auto Run included, are set remotely.
+
+- **Enrolled**: the In-Session **Settings** page is view-only.
+- **Not enrolled, with a One Time Passcode lock**: unlock with the passcode before editing.
+- A running In-Session checks Central Management about every 15 seconds and applies changes, without the Toolkit. After a lost connection it catches up on reconnect.
+- A Drive booted later without a connection keeps the settings In-Session synced.
+- From Smart Touch v2.4.0, Smart Touch re-applies them after each session, so In-Session edits don't carry over.
+
+Settings managed by Central Management are view-only
+
+Caution
+
+Settings from Central Management overwrite local edits made in In-Session.
+
+Make setting changes in Central Management to keep them.
+
+## [View collected information of the scanned devices from Central Management](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#view-collected-information-of-the-scanned-devices-from-central-management)
+
+After reports sync, in **Central Management** go to **Solution → Portable Malware Scanning → Dashboard → Scanned Host** and click a host. Its data is under **System Information.**

@@ -2,13 +2,19 @@
 
 # Upgrade/Deployment Strategy on K8S
 
-For upgrading MetaDefender Core the container of the application contains the automation to upgrade the database schema and migrate the configuration data. There are 3 strategies that we would like to point out to use when upgrading it.
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-1. Rolling Update ( Easy deployment where functionality test with new version is based on Kubernetes Probes )
-2. *Blue-Green Deployment (2 or more activations licensed where is possible to test the new image before) - On RoadMap*
-3. *Blue-Green Deployment + Hot Backup ( When needed to go above the activations licensed ) - On RoadMap*
+For upgrading MetaDefender Core the container of the application contains the automation to upgrade the database schema and migrate the configuration data. The strategy that we would like to point out to use when upgrading it.
 
-As indicated in [Deploying on K8S](/docs/mdcore/container-deployment/deployment-strategies-kubernetes) , the Kubernetes probes like Readiness and Liveness probes help the application to control the expected behavior, not to have a downtime, when doing an upgrade.
+- Rolling Update ( Easy deployment where functionality test with new version is based on Kubernetes Probes )
+
+Zero-downtime upgrades: when they apply
+
+Every MetaDefender Core release migrates the database schema and data. In **shared database mode** (`MDCORE_DB_MODE=4`, a remote/shared PostgreSQL, the chart default) the data is migrated to a new database during the upgrade, and the pods running the previous version cannot work against it. In this mode the upgrade **is not zero-downtime**: plan a maintenance window and follow the [shared database upgrade](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#shared-database-mode-maintenance-window) steps.
+
+Zero-downtime Rolling Update is only expected for **non-persistence** and **standalone database** modes.
+
+As indicated in [Deploying on K8S](/docs/mdcore/container-deployment/deployment-strategies-kubernetes) , the Kubernetes probes like Readiness and Liveness probes help the application to control the expected behavior when doing an upgrade. They avoid sending traffic to pods that are not ready, but they cannot avoid the downtime caused by the database migration in shared database mode.
 
 ## [Rolling Update Strategy](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#rolling-update-strategy)
 
@@ -16,7 +22,24 @@ When using the Rolling Update strategy provided by Kubernetes technology, these 
 
 - Traffic wont be sent to new pods until readiness probe is successful
 - Old version pods won’t be terminated until new version pods are ready to serve traffic
-- Rolling Update is the default strategy for deployment
+- Rolling Update is the default strategy for deployment (the chart default is `RollingUpdate` with `maxSurge: 0`)
+
+### [Shared database mode (maintenance window)](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#shared-database-mode-maintenance-window)
+
+When MetaDefender Core uses a shared database, stop the running pods before migrating:
+
+1. Take a backup of the PostgreSQL database (for example `pg_dump -Fc`) and of the persistent storage volume if used. Note the current Helm revision with `helm history <release> -n <namespace>`.
+2. Scale MetaDefender Core to 0 (if KEDA is enabled, disable it or pause the ScaledObject first):
+
+BashCopykubectl scale deployment md-core -n <namespace> --replicas=0
+
+3. Run the upgrade (see *Step by step using helm* below) with `UPGRADE_DB=true`. With Core image **5.23.0 or later** the chart adds an `upgrade-db` initContainer (`MDCORE_RUN_MODE=upgrade-only`) that performs the migration and exits, and sets `UPGRADE_DB_SKIP=true` on the main container. Follow the progress with:
+
+BashCopykubectl logs -f deploy/md-core -n <namespace> -c upgrade-db
+
+4. When the pod is ready, scale back to the desired replicas, re-enable KEDA if used, and set `UPGRADE_DB` back to `"false"`.
+
+The downtime is the time from the scale down until the new pod is ready. It depends mainly on the database size and on whether **MIGRATE_HISTORY** is enabled.
 
 ### [How to upgrade using Rolling Update](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#how-to-upgrade-using-rolling-update)
 
@@ -59,17 +82,20 @@ Both maxSurge and maxUnavailable can be specified as either an integer (e.g. 2) 
 
 To change this you need to edit the deployment strategy.
 
-BashCopycore_components:
+YamlCopycore_components:
 md-core:
 strategy:
 type: RollingUpdate
 rollingUpdate:
 maxSurge: 0
 maxUnavailable: 1
+
+When the chart runs MetaDefender Core as a StatefulSet (`statefulset.enabled=true`) the strategy is set with `statefulset.updateStrategy.type` (default `RollingUpdate`). The same shared database considerations apply.
+
 #### [Variables to use during an upgrade](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#variables-to-use-during-an-upgrade)
 
-1. **MDCORE_UPGRADE _ FROM** ***__DB*** **NAME**: old database name to migrate from (1st installation metadefender_core, concurrent installations metadefender__core_<version>, _metadefender__core_5__17_0)
-2. **UPGRADE_DB**: To indicate if we want to enable the DB upgrade to the new version. It will create a new database with database name metadefender_core<new___version>
+1. **MDCORE_UPGRADE_FROM_DB_NAME**: old database name to migrate from (1st installation metadefender_core, concurrent installations **metadefender_core_<version>**, for example metadefender_core_5_17_0)
+2. **UPGRADE_DB**: To indicate if we want to enable the DB upgrade to the new version. It will create a new database with database name metadefender_core_<new_version>. With `MDCORE_DB_MODE=4` and Core 5.23.0+ the upgrade runs in the `upgrade-db` initContainer.
 3. **MIGRATE_HISTORY**: To migrate processing history. Follow Pre-steps
 
 #### [Step by step using kubectl](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#step-by-step-using-kubectl)
@@ -93,6 +119,11 @@ BashCopykubectl patch configmap mdcore-env -n <namespace> \
 BashCopykubectl set image -n <namespace> deployments/md-core md-core=opswat/metadefendercore-debian:<NEW_IMAGE_TAG>
 #### [Step by step using helm](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#step-by-step-using-helm)
 
+- Review your values file against the new chart (`helm show values mdcore/`). Changes to be aware of:
+
+  - `core_ingress.enabled` and `core_route.enabled` were removed. Use `exposure.mode` (`ingress`, `route`, `gateway` or `none`) instead.
+  - If your values override the `check-db-ready` initContainer image (for example OpenShift), update its tag to the new version too.
+  - A running release cannot switch between Deployment and StatefulSet (`statefulset.enabled`) in place.
 - Set new image version in values.yaml helm file
 
   - For MIGRATE_HISTORY please see pre-steps above and decide if it is really needed or not
@@ -108,7 +139,7 @@ image: opswat/metadefendercore-debian:<NEW_IMAGE_TAG>
 - Run helm upgrade command with the environment variables desired if not indicated in values.yaml file when first deployment
 
 BashCopyhelm upgrade mdcore mdcore/ --namespace <Namespace> -f <Additional_yaml_file> \
---set core_ingress.enabled=$ingress_enabled \
+--set exposure.mode=<ingress|route|gateway|none> \
 --set mdcore_license_key=<MDCORE_LICENSE_KEY> \
 --set deploy_with_core_db=<boolean_k8s_db_running_pod> \
 --set core_components.md-core.replicas=<replicas> \
@@ -117,9 +148,34 @@ BashCopyhelm upgrade mdcore mdcore/ --namespace <Namespace> -f <Additional_yaml_
 --set db_user=<db_user> \
 --set db_password=<db_password> \
 --set MDCORE_DB_HOST=<db_host>
-#### [Rollout Failed Update](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#rollout-failed-update)
+#### [Post-upgrade checks](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#post-upgrade-checks)
+
+- All pods are `Running` and `Ready` (`kubectl get pods -n <namespace>`).
+- The health endpoint answers: `curl http://<core-service>:8008/readyz`.
+- The MetaDefender Core version shown in the web interface is the new one.
+- A test scan finishes successfully.
+
+#### [Rollback](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#rollback)
+
+How to roll back depends on whether the database migration already ran.
+
+The database migration cannot be reverted by Helm or kubectl
+
+Once the migration has run, going back to the previous version requires restoring the database backup taken before the upgrade. Data created after the migration (scan history, configuration changes) is lost with the restore.
+
+**Update failed before the migration started** (for example image pull error or the initContainer did not start):
 
 BashCopykubectl rollout undo deployments/md-core -n <namespace>
+# or, with Helm
+helm rollback mdcore <REVISION> -n <namespace>
+
+**Update failed or must be reverted after the migration ran:**
+
+1. Scale MetaDefender Core to 0: `kubectl scale deployment md-core -n <namespace> --replicas=0`
+2. Restore the PostgreSQL backup taken in the pre-steps (`pg_restore`).
+3. Roll back the release so the old image and variables are applied: `helm rollback mdcore <REVISION> -n <namespace>`. If you manage values manually, revert `core_components.md-core.image`, set `env.UPGRADE_DB` to `"false"` and revert `MDCORE_UPGRADE_FROM_DB_NAME` and `MIGRATE_HISTORY`.
+4. Scale back to the desired replicas and run the post-upgrade checks.
+
 ## [How to upgrade with API Export/Import Configuration (Old-Fashioned way)](/docs/mdcore/container-deployment/upgrade-metadefender-core-version-on-k8s#how-to-upgrade-with-api-exportimport-configuration-old-fashioned-way)
 
 The steps needed to follow are:
@@ -152,7 +208,7 @@ maxUnavailable: 1BashCopyhelm upgrade mdcore mdcore/ -f <external_file_for_csp.y
 - In case of **controlling attributes from the helm install command,** be sure that the maxUnavailable and maxSurge attributes of the deployment strategy is adapted to your deployment use case and the image version is changed to the new one
 
 BashCopyhelm upgrade mdcore mdcore/ -f <external_file_for_csp.yaml> \
---set core_ingress.enabled=<ingress_boolean> \
+--set exposure.mode=<ingress|route|gateway|none> \
 --set mdcore_license_key=<MD_Core_Lincese_Key> \
 --set deploy_with_core_db=<Postgres_Pod_Boolean> \
 --set core_components.md-core.replicas=<Number_of_replicas_Core> \

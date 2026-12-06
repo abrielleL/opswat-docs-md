@@ -2,65 +2,63 @@
 
 # Product Integration & Feature Parity
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
-
 This document provides a consolidated view of product integrations, feature availability, and management capabilities across the OPSWAT deployment in My OPSWAT Central Management version 10.
 
-## [**MetaDefender Kiosk Windows (K-Series)**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-kiosk-windows-k-series)
+## **MetaDefender Kiosk Windows (K-Series)**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
-| Remote Management | - [Remote Application Update](/docs/cm/product-management/application-update-overview)(version 4.8.0.xxxx or later) - [Generate Support Package](/docs/cm/product-management/generate-support-package) (version 4.8.1.xxxx or later) - [Remote Reboot and Shutdown](/docs/cm/product-management/remote-reboot-and-shutdown) (version 4.8.7 or later) - [Backup & Restore for MetaDefender Kiosk](/docs/cm/product-management/backup---restore-for-metadefender-kiosk) (version 4.8.7 or later) |
+| Remote Management | - [Remote Application Update](https://www.opswat.com/docs/cm/product-management/application-update-overview)[ ](https://www.opswat.com/docs/cm/product-management/update-application)(version 4.8.0.xxxx or later) - [Generate Support Package](https://www.opswat.com/docs/cm/product-management/generate-support-package) (version 4.8.1.xxxx or later) - [Remote Reboot and Shutdown](https://www.opswat.com/docs/cm/product-management/remote-reboot-and-shutdown) (version 4.8.7 or later) - [Backup & Restore for MetaDefender Kiosk](https://www.opswat.com/docs/cm/product-management/backup-restore-for-metadefender-kiosk) (version 4.8.7 or later) |
 | Centralized Configuration | Group, Individual & Policy management |
 | Certificate Management | ✓ |
 | Public APIs | ✓ |
 | SIEM (Syslog) | ✓ |
 
-## [**MetaDefender Kiosk Linux (L-Series)**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-kiosk-linux-l-series)
+## **MetaDefender Kiosk Linux (L-Series)**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
-| Remote Management | - [Remote Application Update](/docs/cm/product-management/application-update-overview) - [Generate Support Package](/docs/cm/product-management/generate-support-package) |
+| Remote Management | - [Remote Application Update](https://www.opswat.com/docs/cm/product-management/application-update-overview) - [Generate Support Package](https://www.opswat.com/docs/cm/product-management/generate-support-package) |
 | Centralized Configuration | Group, Individual & Policy management |
 | SIEM (Syslog) | ✓ |
 
-## [**MetaDefender Core**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-core)
+## **MetaDefender Core**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
-| Remote Management | - [Remote Application Update](/docs/cm/product-management/application-update-overview) (version 5.20.x or later. Only supports standalone mode) - [File Audit Trail](/docs/cm/file-security-solution/File-Audit-Trail) - [Generate Support Package](/docs/cm/product-management/generate-support-package) (version 5.19.0 or later) - [Skip by Hash](/docs/cm/file-security-solution/skip-by-hash) - [Quarantined Files](/docs/cm/file-security-solution/quarantined-files) (version 5.23 or later) - [Password Storage](/docs/cm/file-security-solution/password-storage) (version 5.23.0 or later) |
+| Remote Management | - [Remote Application Update](https://www.opswat.com/docs/cm/product-management/application-update-overview) (version 5.20.x or later. Only supports standalone mode) - [File Audit Trail](https://www.opswat.com/docs/cm/file-security-solution/File-Audit-Trail) - [Generate Support Package](https://www.opswat.com/docs/cm/product-management/generate-support-package) (version 5.19.0 or later) - [Skip by Hash](https://www.opswat.com/docs/cm/file-security-solution/skip-by-hash) - [Quarantined Files](https://www.opswat.com/docs/cm/file-security-solution/quarantined-files) (version 5.23 or later) - [Password Storage](https://www.opswat.com/docs/cm/file-security-solution/password-storage) (version 5.23.0 or later) |
 | Centralized Configuration | Group, Individual & Policy management |
 | Processing History & Details | ✓ |
 | Certificate Management | ✓ |
 | Public APIs | ✓ |
 | SIEM (Syslog) | ✓ |
 
-## [**MetaDefender Endpoint**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-endpoint)
+## **MetaDefender Endpoint**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Device Health Report | ✓ |
 | Device Monitoring & Protection | ✓ |
-| Remote Management | [Backup & Restore for MetaDefender Endpoint](/docs/cm/endpoint-security-solution/backup---restore) (version 7.6.2607.xxx or later) |
+| Remote Management | [Backup & Restore for MetaDefender Endpoint](https://www.opswat.com/docs/cm/endpoint-security-solution/backup---restore) (version 7.6.2607.xxx or later) |
 | Centralized Configuration (Group & Policy Management) | ✓ |
 | Customizable Summary Report | ✓ |
 
-## [**MetaDefender Drive**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-drive)
+## **MetaDefender Drive**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | Audit Log | ✓ |
@@ -68,20 +66,20 @@ This document provides a consolidated view of product integrations, feature avai
 | Customizable Summary Report | ✓ |
 | SIEM (Syslog) | ✓ |
 
-## [**MetaDefender Managed File Transfer**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-managed-file-transfer)
+## **MetaDefender Managed File Transfer**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
-| Remote Management | [MetaDefender Managed File Transfer Automation Jobs](/docs/cm/product-management/metadefender-managed-file-transfer-automation-jobs) (version 3.12.0 or later) |
+| Remote Management | [MetaDefender Managed File Transfer Automation Jobs](https://www.opswat.com/docs/cm/product-management/metadefender-managed-file-transfer-automation-jobs) (version 3.12.0 or later) |
 | Centralized Configuration | Group, Individual & Policy management |
 
-## [**MetaDefender ICAP Server**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-icap-server)
+## **MetaDefender ICAP Server**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | Processing History & Details | ✓ |
@@ -91,42 +89,46 @@ This document provides a consolidated view of product integrations, feature avai
 | Public APIs | ✓ |
 | SIEM (Syslog) | ✓ |
 
-## [**MetaDefender Industrial Firewall**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-industrial-firewall)
+## **MetaDefender Industrial Firewall**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
-| Remote Management | - [Remote Application Update](/docs/cm/product-management/application-update-overview) (version 3.4.1.xxxx or later] - [Remote Reboot and Shutdown](/docs/cm/product-management/remote-reboot-and-shutdown) (version 3.5.1 or later) |
+| Remote Management | - [Remote Application Update](https://www.opswat.com/docs/cm/product-management/application-update-overview) (version 3.4.1.xxxx or later] - [Remote Reboot and Shutdown](https://www.opswat.com/docs/cm/product-management/remote-reboot-and-shutdown) (version 3.5.1 or later) |
 | Centralized Configuration | Group, Individual & Policy management |
 | Syslog Profiles | ✓ |
 
-## [**MetaDefender Aether**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-aether)
+## **MetaDefender Aether**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
 
-## [**MetaDefender Media Firewall**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-media-firewall)
+## **MetaDefender Media Firewall**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
 | Centralized Configuration | Group, Individual & Policy management |
 
-## [**MetaDefender Storage Security**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-storage-security)
+## **MetaDefender Storage Security**
 
 | Products & Features | Supported Level |
-| --- | --- |
+| ---- | ---- |
 | Visualized Data Report | ✓ |
 | Health & Connection Status | ✓ |
 | License Management | ✓ |
 | Audit Log | ✓ |
 | Centralized Configuration | Group, Individual & Policy management |
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/cm/llms.txt)

@@ -2,7 +2,7 @@
 
 # Config History
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The **Config History** page, located under the **Events And History** submenu, contains the history of any actions that changed the configuration of OPSWAT Central Management.
 

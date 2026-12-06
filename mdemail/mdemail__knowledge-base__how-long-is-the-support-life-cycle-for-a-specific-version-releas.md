@@ -2,6 +2,8 @@
 
 # How long is the support life cycle for a specific version/release of MetaDefender Email Gateway Security v5?
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool Check Your Version:
+
 This article applies to all MetaDefender Email Gateway Security releases deployed on Windows Systems.
 
 OPSWAT provides support on each release of MetaDefender Email Gateway Security for 18 months after the publication of the **following** release of the product. So, once a new release is published, you have 18 more months of support on the previous release.
@@ -27,7 +29,10 @@ If you are upgrading from an older V5 release, visit [Installation](https://docs
 
 |  | **Release number** | **Release date** | **End-of-life date** |
 | --- | --- | --- | --- |
-|  | 6.4.1 | 20 Jul 2026 |  |
+|  | 6.4.4 | 30 Nov 2026 |  |
+|  | 6.4.3 | 21 Oct 2026 | 30 May 2028 |
+|  | 6.4.2 | 12 Aug 2026 | 21 Apr 2028 |
+|  | 6.4.1 | 20 Jul 2026 | 12 Feb 2028 |
 |  | 6.4.0 | 1 Jun 2026 | 20 Jan 2028 |
 |  | 6.3.2 | 19 Mar 2026 | 1 Dec 2027 |
 |  | 6.3.1 | 23 Feb 2026 | 19 Sep 2027 |
@@ -48,7 +53,7 @@ If you are upgrading from an older V5 release, visit [Installation](https://docs
 |  | 5.6.6 | 31 May 2023 | 14 Feb 2025 |
 |  | 5.6.5 | 29 Mar 2023 | 01 Dec 2024 |
 
-**Note on release 5.7.7**: Release 5.7.7 serves as the compatibility bridge to MetaDefender Email Gateway Security v6. Any v5 release can be upgraded to 5.7.7, and 5.7.7 can then be upgraded to any v6 release.
+**Note on release 5.7.7**: Release 5.7.7 serves as the compatibility bridge to MetaDefender Email Gateway Security v6. Any v5 release can be upgraded to 5.7.7, and 5.7.7 can then be upgraded to any v6 release up to 6.4.3. From release 6.4.4, the installer does not upgrade a v5 system: upgrade 5.7.7 to release 6.4.3 first, run the migration tool there, and then upgrade to the latest release. For details see [Migration](/docs/mdemail/installation/migration).
 
 Support:
 

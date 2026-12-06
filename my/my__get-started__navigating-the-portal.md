@@ -8,7 +8,7 @@ If you're not sure where to begin, this is a good place to start.
 
 ## Left Menu – Main Navigation
 
-![](https://uploads.developerhub.io/prod/JYvy/de7sh7rhkok4kbl3u3l12h1ssthhntuqnfzhwo80lzhvyd89j13zi9gtolw7busd.png)
+![](https://uploads.developerhub.io/prod/JYvy/yej5kyk7ul9w34nzpw1777h6yqpvh4yguqpll14ktbmukjespwg021sa3r3ajcay.jpeg)
 
 | Item | Description |
 | ---- | ---- |
@@ -25,7 +25,7 @@ If you're not sure where to begin, this is a good place to start.
 
 ## Top Menu - Quick Access Tools
 
-![](https://uploads.developerhub.io/prod/JYvy/czkmpdthw0eq30fn92de3xr0dt63twdfgfwel6uddv61668y4k79cia8tzqoi6yv.png)
+![](https://uploads.developerhub.io/prod/JYvy/kylc57etiaynnf4aaq5omtce5gjkiwm0qix4acoa2fn0t6stv58eiu98dd91je48.png)
 
 This top menu allows you to access OPSWAT's [Access to Cloud Services](https://www.opswat.com/docs/my/others/cloud-services) effortlessly.
 
@@ -36,15 +36,16 @@ This top menu allows you to access OPSWAT's [Access to Cloud Services](https://w
 | MetaDefender Cloud | Cloud-native platform for file-borne threat prevention |
 | Filescan.io | Uncover Hidden Threats with Insightful Malware Analysis |
 
-## Account Menu – Personal Settings
+## Account Menu and Header Controls
 
-![](https://uploads.developerhub.io/prod/JYvy/m5jictqggmzktld9yilhvale1erozn61is6dpvu6l183eilni6iih5d3uv2u0zh3.png)
+![](https://uploads.developerhub.io/prod/JYvy/5h57pkbtts8aqg07frixndvbpxupgyjd6icbx1l1i0wihxrya2v4jgevzgvzqx0e.jpeg)
 
 | Item | Description |
 | ---- | ---- |
 |  | Profile menu: Access [My Information](https://www.opswat.com/docs/my/my-information/my-information), switch organizations, submit [Data Subject Request](https://www.opswat.com/docs/my/others/data-subject-request), etc. |
 |  | [Notifications](https://www.opswat.com/docs/my/others/notifications): View system notifications and new product release updates |
-| ![](https://uploads.developerhub.io/prod/JYvy/v2pczn5bumi8uo88qybkmbtg7lqse14ga41ilf1o6mz31rsuvmfbkevujbd484r9.png) | [Product Feedback](https://www.opswat.com/docs/my/others/feedback): Submit feedback about OPSWAT’s products and service |
+| ![](https://uploads.developerhub.io/prod/JYvy/xi6t734go22vwsuki5xlqjnazjuwgznwmmqbhr7ww2df6o1mcn5yg35jvohj54fv.jpeg) | [Product Feedback](https://www.opswat.com/docs/my/others/feedback): Submit feedback about OPSWAT’s products and service |
+| ![](https://uploads.developerhub.io/prod/JYvy/meetk83e7wrc37gnc4qzmawns4htfdhbhewzbew0wibei8v9h8o0qoiugtysrd9i.jpeg) | Language selector |
 
 ---
 

@@ -3,6 +3,14 @@
 # Archive Module release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## [v8.1.4](/docs/mdcore/release-notes/archive-module-release-notes#v814)
+
+Release date: 12/2/2026
+
+- Supported extracting NSIS-based executable archives.
+- Fixed decrypted Office OOXML archives dropping orphaned embedded objects during extraction, which could allow unscanned content to bypass detection.
+- Fixed sanitized emails losing attachments when the original filename contained a dot and the Deep CDR output filename format preserved the short basename.
+
 ## [v8.1.3](/docs/mdcore/release-notes/archive-module-release-notes#v813)
 
 Release date: 11/18/2026

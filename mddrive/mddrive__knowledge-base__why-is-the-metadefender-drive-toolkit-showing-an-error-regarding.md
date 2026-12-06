@@ -2,6 +2,8 @@
 
 # Why is the Metadefender Drive toolkit showing an error regarding SSL certificate invalid during activation process?
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 This article applies to the Metadefender Drive toolkit deployed in Windows systems
 
 When activating Metadefender Drive from the Toolkit, the following message can be experienced:
@@ -9,7 +11,7 @@ When activating Metadefender Drive from the Toolkit, the following message can b
 This messase means that there is a communication issue between the host where Metadefender Toolkit is installed and the following addresses:
 
 - <https://activation.dl.opswat.com/> for activation of the products.
-- [uppdate.dl.opswat.com](https://uppdate.dl.opswat.com/)/ For downloading the licensed engines.
+- [update.dl.opswat.com](https://update.dl.opswat.com/) for downloading the licensed engines.
 
 To validate that this issue is actually occurring.
 

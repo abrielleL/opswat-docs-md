@@ -2,7 +2,7 @@
 
 # Adding an existing MetaDefender Email Gateway Security instance
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to add an existing MetaDefender Email Gateway Security instance to OPSWAT Central Management.
 

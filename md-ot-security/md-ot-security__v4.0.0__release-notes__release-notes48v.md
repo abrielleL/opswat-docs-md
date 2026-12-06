@@ -2,14 +2,14 @@
 
 # Version 3.4.4
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | **Version** | 3.4.4 |
 | --- | --- |
 | **Release date** | 01 July 2025 |
 | **Scope** | Enhance current features and add new features. |
 
-## New Features, Improvements and Enhancements
+## [New Features, Improvements and Enhancements](/docs/md-ot-security/v4.0.0/release-notes/release-notes48v#new-features-improvements-and-enhancements)
 
 |  | Details |
 | --- | --- |

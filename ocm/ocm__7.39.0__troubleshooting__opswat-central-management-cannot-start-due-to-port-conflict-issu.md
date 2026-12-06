@@ -2,7 +2,7 @@
 
 # OPSWAT Central Management cannot start due to port conflict issues
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | Term | Detail |
 | --- | --- |

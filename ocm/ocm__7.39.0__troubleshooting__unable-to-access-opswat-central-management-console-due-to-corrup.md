@@ -2,7 +2,7 @@
 
 # Unable to access OPSWAT Central Management console due to corrupted web application files
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | Term | Detail |
 | --- | --- |

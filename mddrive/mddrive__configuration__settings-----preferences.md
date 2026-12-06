@@ -6,7 +6,9 @@ View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect 
 
 The preferences section is where most of MetaDefender Drive's interface and scan configurations are adjusted:
 
-Follow the instructions for each settings:
+Settings > Preferences
+
+Pick a setting below:
 
 - [Preferences → Localization](/docs/mddrive/configuration/preferences---localization)
 - [Preferences → Reports](/docs/mddrive/configuration/preferences-----reports)
@@ -23,5 +25,12 @@ Follow the instructions for each settings:
 - [Preferences → Country Of Origin](/docs/mddrive/configuration/preferences---country-of-origin)
 - [Preferences → System Policy](/docs/mddrive/configuration/preferences---system-policy)
 - [Preferences → Scan Results](/docs/mddrive/configuration/preferences---scan-results)
+- [Preferences → Telemetry](/docs/mddrive/configuration/preferences-telemetry)
+
+The **In-Place Quarantine** card's **View Quarantined Files** link opens [Restore Quarantined Threats](/docs/mddrive/process/restore-quarantined-threats).
 
 When managed by **My OPSWAT Central Management**, these settings are view-only.
+
+Caution
+
+**Reset to Default** empties the [archive password](https://www.opswat.com/docs/mddrive/configuration/preferences-----archive-and-filetype-handling#archive-passwords) list.

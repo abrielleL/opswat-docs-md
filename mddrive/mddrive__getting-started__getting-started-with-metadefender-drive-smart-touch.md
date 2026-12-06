@@ -4,93 +4,84 @@
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-**MetaDefender Drive with Smart Touch** features a mobile form factor to add more flexibility and connectivity to transient device scanning. Similar to other form factors, it ships as an out-of-the-box solution with the latest software and scanning engine versions installed.
+**MetaDefender Drive with Smart Touch** is the mobile form factor of MetaDefender Drive, with its own touch screen. It ships ready to use, with the latest software and engines installed. The basic steps are below; each links to the full details.
 
 Prerequisite
 
-If your system's hardware is below the [recommended specifications](https://www.opswat.com/docs/mddrive/getting-started/system-requirements-and-compatibility), please expect slow processing and performance reduction
+On hardware below the [recommended specifications](/docs/mddrive/getting-started/system-requirements-and-compatibility), expect slower scans.
+
+Caution
+
+- If the target device is already running when you plug in the Drive, do **not** format the Drive's partition if the operating system asks. Formatting erases the MetaDefender Drive software.
+- Use the provided cable (or a similar one) without converters, for the best compatibility and performance.
+
+**In the box:** 1× MetaDefender Drive with Smart Touch and 1× USB-C to USB-C cable. Package: 9 × 9 × 9 inches, about 1 lb.
+
+## [1. Power On and Unlock](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#1-power-on-and-unlock)
+
+1. Power on MetaDefender Drive with Smart Touch.
+2. Unlock it with the default passcode **123456** (**386135** for Smart Touch v1.6.0 and earlier). To change it, see [Change Pass Code](/docs/mddrive/configuration/smart-touch-configurations#change-pass-code).
+3. The device is ready when it shows **Ready to Scan**. Tap the top-left icon to expand the navigation bar with full icon names.
+
+Smart Touch showing **Ready to Scan**
+
+## [2. Connect to the Network](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#2-connect-to-the-network)
+
+1. Tap **Settings** (the gear icon) → **Network Settings**.
+2. Tap **Refresh**, then tap the Wi-Fi network to join.
+3. Enter its **Password**, or a **Username** and **Password** for a WPA/WPA2-Enterprise network, and tap **Connect**.
+
+Enterprise networks that need a CA certificate, and other details: [Network configuration for Smart Touch](/docs/mddrive/configuration/smart-touch-configurations#network-configuration-for-smart-touch).
 
 WPA3 Wi-Fi
 
-This device connects using WPA2 security. If your access point runs in WPA2/WPA3 transition mode, the device automatically falls back to WPA2 to connect — this is expected and no action is needed. If your network is configured for **WPA3-only** (transition mode disabled), the device will not be able to connect; set the access point to WPA2/WPA3 transition mode or WPA2 to allow the device to join.
+The device connects with WPA2. An access point in WPA2/WPA3 transition mode works; a **WPA3-only** network does not. Set the access point to WPA2/WPA3 transition mode or WPA2.
 
-WPA2 Enterprise
+## [3. Update and Activate Smart Touch](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#3-update-and-activate-smart-touch)
 
-To connect the device with Enterprise Wi-Fi, please follow the document at [Network Configuration for Smart Touch.](https://www.opswat.com/docs/mddrive/configuration/smart-touch-configurations#network-configuration-for-smart-touch)
+Check for updates before first use. Smart Touch is updated on its own screen, or through MetaDefender Drive Toolkit.
 
-Caution
+### [On Smart Touch](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#on-smart-touch)
 
-If you insert MetaDefender Drive into the target device while this device is already booted, please DON'T format the Drive's partition if prompted by the operating system. Such formatting will erase MetaDefender Drive's software and prevent it from functioning.
+**Activate:** tap **Settings** (the gear icon) → **License Activation**, enter the license, tap **Activate**, then **Proceed to Activate**. Scanning is available only after activation. Details: [Activation](/docs/mddrive/configuration/smart-touch-configurations#activation).
 
-Caution
+**Update:** tap **Settings** → **System Updates**: a red dot marks the **System**, **MetaDefender Drive Image** and **Engines** updates that are available; tap **Download** or **Install**.
 
-The user should only use the provided cable or similar, and avoid using any converter to have the best compatibility and performance
+| Update | Online | Without internet access |
+| --- | --- | --- |
+| **System** (Smart Touch itself) | [Update MetaDefender Drive with Smart Touch](/docs/mddrive/maintenance/update-smart-touch) | [Update MetaDefender Drive with Smart Touch Offline](/docs/mddrive/maintenance/offline-update-smart-touch) |
+| **MetaDefender Drive Image** | [Update MetaDefender Drive with Smart Touch](/docs/mddrive/maintenance/update-smart-touch) | [Update MetaDefender Drive Offline In AirGapped Environment](/docs/mddrive/maintenance/update-engines-in-airgap) |
+| **Engines** | [Update MetaDefender Drive with Smart Touch](/docs/mddrive/maintenance/update-smart-touch) | [Update MetaDefender Drive Offline In AirGapped Environment](/docs/mddrive/maintenance/update-engines-in-airgap) |
 
-## [Product Package & Dimensions](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#product-package--dimensions)
+### [Through MetaDefender Drive Toolkit](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#through-metadefender-drive-toolkit)
 
-MetaDefender Drive with Smart Touch is shipped ready for deployment, with all essential components included.
+The Toolkit updates the Drive image and engines, activates the license, and enrolls Smart Touch in Central Management or a Centralized Scanning Profile. The Smart Touch system itself is updated on Smart Touch only.
 
-### [What’s in the Box](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#whats-in-the-box)
+1. Switch Smart Touch to **Device Scanning** and plug it into a PC where MetaDefender Drive Toolkit is running.
+2. Wait for **Drive Toolkit Detected** on the Smart Touch screen.
 
-- 1× MetaDefender Drive with Smart Touch
-- 1× USB-C to USB-C cable
+   Smart Touch showing **Drive Toolkit Detected**
+3. In the Toolkit:
 
-### [Package Physical Specifications](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#package-physical-specifications)
+   - Update the Drive image: [Updates](/docs/mddrive/getting-started/update-drive-and-toolkit), then [Create MetaDefender Drives](/docs/mddrive/getting-started/create-drive)
+   - Update the engines: [Update Engines](/docs/mddrive/getting-started/update-engines)
+   - Activate the license: [License Activations](/docs/mddrive/getting-started/activations)
+   - Enroll in Central Management: [Enroll MetaDefender Drive to Central Management Server from MetaDefender Drive Toolkit](/docs/mddrive/configuration/enroll-cm-from-toolkit), or in a profile: [Centralized Scanning Profile - Provisioning from Drive Toolkit](/docs/mddrive/configuration/centralized-scanning-profile-provision-from-toolkit)
+4. When finished, unplug the USB cable from the PC to go back to using Smart Touch.
 
-- **Dimensions:** 9 × 9 × 9 inches
-- **Weight:** Approximately 1 lb
+## [4. Boot and Scan](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#4-boot-and-scan)
 
-## [Getting Started](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#getting-started)
+Keep the target device on a power source while you set up and scan. Then scan it as with the USB MetaDefender Drive:
 
-For first-time use, please follow these steps:
+- Boot the target device from the Drive: [Getting Started with MetaDefender Drive Bare Metal](/docs/mddrive/getting-started/getting-started-with-metadefender-drive)
+- Or scan it while Windows runs: [Getting Started with MetaDefender Drive In-Session](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session)
 
-1. Power on MetaDefender Drive with Smart Touch
-2. Unlock it using the default password: **123456 (**or **386135** for Smart Touch v1.6.0 and before**]**
-3. The device will be ready when it shows the **Ready to Scan** message
+## [5. View the Reports](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#5-view-the-reports)
 
-4. You can expand the navigation bar by tapping the top left icon to show full icon names
+View, manage and sync the scan reports on the Smart Touch screen: [MetaDefender Drive with Smart Touch Operations - Device Scanning](/docs/mddrive/process/smart-touch-device-scanning).
 
-## [Connect, Boot, and Run your First Scan with Smart Touch](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#connect-boot-and-run-your-first-scan-with-smart-touch)
+## [More](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#more)
 
-Recommendation
-
-It is recommended to connect the target device to a power source throughout the setup and scanning processes to avoid disruptions
-
-To run your first scan, you will go through the same experience as the USB form factor of MetaDefender Drive. For more details, please follow the instructions on these pages:
-
-- [Perform a Pre-Boot Scan](/docs/mddrive/getting-started/getting-started-with-metadefender-drive)
-- [Perform an In-Session Scan](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session)
-
-## [Activate and Update Drive with Smart Touch using Drive Toolkit](/docs/mddrive/getting-started/getting-started-with-metadefender-drive-smart-touch#activate-and-update-drive-with-smart-touch-using-drive-toolkit)
-
-To Activate, Update or Enroll Drive with Smart Touch to Central Management or Central Scanning Profile, follow the instructions:
-
-- Change Smart Touch to "Device Scanning"
-- Plug Smart Touch to a PC with Drive Toolkit is running
-- Make sure on Smart Touch, the screen with message "Drive Toolkit Detected" is showing
-- Follow next steps in [Activate License](/docs/mddrive/getting-started/activations) and [Download Engine Updates](/docs/mddrive/getting-started/update-engines) to provision your Drive with Smart Touch
-
-## Generate [S](https://www.opswat.com/docs/mddrive/process/results--management#sync-reports-for-central-management)upport Packages
-
-To generate a support package for MetaDefender Drive with Smart Touch, ensure your drive is not connected to a target device or performing any operations.
-
-1. Tab **Setting** icon on the **Navigation bar,** then tap **Support Package**.
-
-2. Read the notification careful, the tab **Proceed To Generation**
-
-3. Prepare an external USB (formatted in NTFS/FAT/exFAT) with USB-A-to-C adaptor. Insert it into the type C port of MetaDefender Drive with Smart Touch then tab **Generate Support Package**
-
-4. Wait for the package creation process to complete
-
-5. Once completed, press **Done** and remove the USB storage from Smart Touch.
-
-6. The Support Package will be created and located in the root of your MetaDefender Drive with Smart Touch storage under the ***smclog*** folder.
-
-About the Process
-
-This process is to generate support packages for MetaDefender Drive with **Smart Touch**. To generate a support package for MetaDefender Drive, please follow the instruction on [this page](https://www.opswat.com/docs/mddrive/troubleshooting/generate-support-packages).
-
-To **keep MetaDefender Drive with Smart Touch up-to-date and manged**, follow these instructions
-
-- [MetaDefender Drive Toolkit](/docs/mddrive/getting-started/drive-toolkit)
-- [Manage MetaDefender Drives with OPSWAT Management](/docs/mddrive/configuration/managing-drives-with-central-management)
+- Smart Touch settings: [Configure MetaDefender Drive with Smart Touch](/docs/mddrive/configuration/smart-touch-configurations)
+- Managing Drives centrally: [Manage MetaDefender Drives with OPSWAT Management](/docs/mddrive/configuration/managing-drives-with-central-management)
+- Support package: [Generate Support Packages for MetaDefender Drive with Smart Touch](/docs/mddrive/troubleshooting/generate-support-packages-for-smart-touch)

@@ -2,6 +2,8 @@
 
 # Version 6.0.0
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 | Release date | Scope |
 | --- | --- |
 | 27th January, 2025 | Changing the database model from embedded database to database server. |
@@ -106,7 +108,7 @@ For details see [Registry configuration](/docs/mdemail/configuration/registry-co
 
 As Email Gateway Security now supports using an external PostgreSQL database, it is now possible to use the PostgreSQL database of MetaDefender Core. For this scenario Email Gateway Security needs to be installed with the *External database* option and the database has to point to MetaDefender Core's database server.
 
-For details see [Shared external database](/docs/mdemail/installation/scalable-deploymentf3k#shared-external-database).
+For details see [Shared external database](/docs/mdemail/installation/scalable-deployment#shared-external-database).
 
 ### [PostgreSQL database cluster](/docs/mdemail/release-notes/version-6-0-0#postgresql-database-cluster)
 

@@ -2,6 +2,8 @@
 
 # Preferences → Storage
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 For optimized performance and smoother operations, the Storage preference settings show the available space on MetaDefender Drive and enable users to clean up logs and unused data to free up space.
 
 To access this feature, go to **Preferences** → **Storage**, click **Clean-up,** then **Confirm.**

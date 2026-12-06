@@ -19,7 +19,7 @@ Follow these steps below to get started 👇
 
 ### Step 1: Create Your My OPSWAT Account
 
-![](https://uploads.developerhub.io/prod/JYvy/5jf49ses6hqk6bxf23ngu6a6s216h79phykbcylexvaa5e7yit9msi6citcq1shc.png)
+![](https://uploads.developerhub.io/prod/JYvy/2v7nt4o144diws5n1lay8v8f1aqbz7fucgga2kh8jmmvf8h07js67h4gkc5o7ssw.png)
 
 1. Go to [My OPSWAT Portal](https://id.opswat.com/register)
 2. Fill in all required fields and click **Sign Up**
@@ -41,7 +41,7 @@ Your request may require approval from an administrator of that organization. On
 
 #### Option 2: Request to Join
 
-![](https://uploads.developerhub.io/prod/JYvy/mi0b69c560nwue475pzturu4ndpgehntg9s4xe1b1zfoun3np5zf5s17659u2r7h.png)
+![](https://uploads.developerhub.io/prod/JYvy/t2e2szo7x1tpcvjr1mexy8lxa12isepor96568k2dytn6hql0iyopvn9kpdynqgi.png)
 
 To request to join your Partner organization, follow the steps below:
 
@@ -77,8 +77,8 @@ Administrators can invite additional members to join the organization and access
 
 **To invite members:**
 
-1. Go to **My Organization → Users** and click **Invite User**![](https://uploads.developerhub.io/prod/JYvy/vf5r7frf8ylfunkr7c5wk2sfzucss00ve3u6kvx3wiau87wgcqqrtv9xi90jpi66.png)
-2. Enter the email addresses of the users you want to invite and select Role from the dropdown list. For details on roles and permissions, see [Roles & Permissions](https://www.opswat.com/docs/my/partner-guide/partner-role-management)![](https://uploads.developerhub.io/prod/JYvy/zmrteokx6s1gg8x50qbm2fqrnpnth0w98c0dgh34h4hpx4o61ulqh32fext9vy9q.png)
+1. Go to **My Organization → Users** and click **Invite User**![](https://uploads.developerhub.io/prod/JYvy/numefdhuetlhab20u5ho3jr3sj3cdb7o86id8gr0wurcy0bpn2louvwsuknbb5gb.jpeg)
+2. Enter the email addresses of the users you want to invite and select Role from the dropdown list. For details on roles and permissions, see [Roles & Permissions](https://www.opswat.com/docs/my/partner-guide/partner-role-management)![](https://uploads.developerhub.io/prod/JYvy/ulkawp9da3xdymei8wj5yunjmf2fgs5oc2lyr8ss3jyv2ya9t3gm62dgcnlf42j4.jpeg)
 3. Click **Invite**.
 
 Invited users will receive an email with instructions to get started with My OPSWAT Portal.
@@ -92,3 +92,7 @@ Once your organization access is ready:
 - [Partner Portal](https://www.opswat.com/docs/my/partner-guide/partner-portal) - manage deals, MDF and resources
 - [Customer License Management](https://www.opswat.com/docs/my/partner-guide/customer-licenses)- monitor customer licenses
 - [Support for Partners](https://www.opswat.com/docs/my/partner-guide/support-for-partners) - submit and manage support cases on behalf of customers
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

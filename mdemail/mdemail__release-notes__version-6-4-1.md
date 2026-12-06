@@ -2,6 +2,8 @@
 
 # Version 6.4.1
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 | Version | 6.4.1 |
 | --- | --- |
 | Release date | 20th July, 2026 |
@@ -98,3 +100,15 @@ OpenSSL has been updated to version 3.5.6 to incorporate the latest security pat
 ### [Nginx Web Server Updated to 1.31.1](/docs/mdemail/release-notes/version-6-4-1#nginx-web-server-updated-to-1311)
 
 Nginx has been updated to version 1.31.1 as part of routine dependency maintenance.
+
+---
+
+## [Errata](/docs/mdemail/release-notes/version-6-4-1#errata)
+
+### [Login Failure of the configutil Tool](/docs/mdemail/release-notes/version-6-4-1#login-failure-of-the-configutil-tool)
+
+The `configutil.exe` command line tool cannot export or import the configuration. Every sign-in of the tool fails with the `{"err":"Failed to login"}` error, also with a valid user name and password.
+
+The error started in this version. The export and the import in the management console are not affected. This is planned to be fixed in an upcoming release. Until then, export and import the configuration under **Settings > General / Configuration** in the management console.
+
+For details see [Configuration import or export](/docs/mdemail/configuration/configuration-import-or-export).

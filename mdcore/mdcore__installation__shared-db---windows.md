@@ -96,20 +96,18 @@ Detailed information of dataset below will be used for testing:
 
 ## [Product Information](/docs/mdcore/installation/shared-db---windows#product-information)
 
-Product versions:
-
-- MetaDefender Core 5.23.0
+- MetaDefender Core 5.24.0
 - Engines:
 
   - Metascan 8: Ahnlab, Avira, ClamAV, ESET, Bitdefender, K7, Quick Heal, VirIT Explorer
   - Metascan 12: Metascan 8, Varist, Ikarus, Emsisoft, Tachyon
   - Metascan 16: Metascan 12, Bkav Pro, CMC, Xcitium, Zillya!
-  - Deep CDR: 8.1.0
-  - Proactive DLP: 3.4.2
-  - Archive: 8.1.0
-  - File type analysis: 8.1.0
-  - File-based vulnerability assessment: 4.3.0.0
-  - Adaptive Sandbox: 3.3.0
+  - Deep CDR: 8.1.2
+  - Proactive DLP: 3.6.0
+  - Archive: 8.1.2
+  - File type analysis: 8.1.2
+  - File-based vulnerability assessment: 4.3.1
+  - Adaptive Sandbox: 3.3.1
 
 ## [MetaDefender Core settings](/docs/mdcore/installation/shared-db---windows#metadefender-core-settings)
 

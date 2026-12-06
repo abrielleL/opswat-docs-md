@@ -4,7 +4,7 @@
 
 # Software Supply Chain
 
-#### v4.3.2 [Latest]
+#### v4.4.0 [Latest]
 
 [Release Notes](https://www.opswat.com/docs/supply-chain/release-notes)
 

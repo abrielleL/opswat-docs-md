@@ -13,11 +13,11 @@ Here are steps to activate a license key:
 
 1. From the left sidebar, select License Management, click **Activate License**
 
-![](https://uploads.developerhub.io/prod/JYvy/me0cd8ilei8l3gro93fx3eqzstraqr18zvf37ggoc28d41ihmh5w1jjzamjwdypm.png)
+   ![](https://uploads.developerhub.io/prod/JYvy/zwpt5hwnmf3t0vn2zpq8lg763yf4das9nfrmbk71nk7shurkmdouu2b3bhstgx95.png)
 
 2. The activation dialog will pop up. Select what product you would like to activate and fill in all the required fields. Then select **Activate**
 
-![](https://uploads.developerhub.io/prod/JYvy/4tq8ovjyldzcdtpznrlr6sol23qylofz7yvwwfmrwvmaa9xn16k7xmcyqsrs5oji.png)
+   ![](https://uploads.developerhub.io/prod/JYvy/53py21fpa6fu1l2xhtfe0xdx6omptozlrxmw7g4r2kqik139xtsvz1zphfo7e525.jpeg)
 
 - **Product:** The OPSWAT Product that you wish to perform license activation.
 - **License Key:** The license keys associated with the OPSWAT Product.
@@ -26,4 +26,8 @@ Here are steps to activate a license key:
 
 3. If the activation is successful, an offline license file will be made available. Click Download to download the license file.
 
-![](https://uploads.developerhub.io/prod/JYvy/305sm8hcfdjtc7yehy984wi51n37bunzw1q603ul6m5th6r6s44fgiftb467d5vw.png)
+![](https://uploads.developerhub.io/prod/JYvy/z5st03tvzql1tr9yw9qjlm5kf2j7lqejwrj80vneoxpltle7rjks1oijuy3eqcda.png)
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

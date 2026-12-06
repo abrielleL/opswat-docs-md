@@ -2,14 +2,14 @@
 
 # Version 3.5.0
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | **Version** | 3.5.0 |
 | --- | --- |
 | **Release date** | 30 October 2025 |
 | **Scope** | Enhance current features and add new features. |
 
-## New Features, Improvements and Enhancements
+## [New Features, Improvements and Enhancements](/docs/md-ot-security/release-notes/release-notessft#new-features-improvements-and-enhancements)
 
 |  | Details |
 | --- | --- |

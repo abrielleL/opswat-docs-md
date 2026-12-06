@@ -17,7 +17,7 @@ A **Return Merchandise Authorization (RMA)** request lets you ask OPSWAT to revi
 
 ## **Submit an RMA request from the Support page**
 
-![](https://uploads.developerhub.io/prod/JYvy/gess5lzme0zs24y491sinzmezfibevmm054m2vwuqzntjmx6nqqzhj81i40ok0y0.png)
+![](https://uploads.developerhub.io/prod/JYvy/r8d366n4rubk0dia7pod6mysiru7bqzggxper5awli4uddhcjmbrl6o6euygdd4t.png)
 
 1. Go to **Support** in the left menu.
 2. Click **Submit**, then select **RMA Request**.
@@ -28,11 +28,11 @@ A **Return Merchandise Authorization (RMA)** request lets you ask OPSWAT to revi
 
 ## **Submit an RMA request from the Organization Hardware list**
 
-![](https://uploads.developerhub.io/prod/JYvy/xa62dq3nvtkui3df3jdjtrw4crilp8ahqxjhvzcdjw9raud5hhkunmhe28m46fgb.png)
+![](https://uploads.developerhub.io/prod/JYvy/l2oxjh8rh4mwn85dtoosbstt7p0xdv4sgyj0iksj9lhxyu09nmquykjn42mbdo6x.png)
 
 1. Go to **Hardware Inventory** then open the **Organization Hardware** tab.
 2. Find the affected device in the list.
-3. Click **Submit RMA Request** in the 3 dot menu for that device.
+3. Click **Submit RMA Request** in the **Actions** column for that device.
 4. The RMA request form opens with the serial number and device details already filled in. Complete the remaining required fields and attach your proof of defect.
 5. Click **Submit**.
 
@@ -61,7 +61,7 @@ You can only open another RMA request for the selected hardware if the existing 
 
 ## **Track your RMA requests**
 
-![](https://uploads.developerhub.io/prod/JYvy/jtvk8b05q7ucaxwnk22dg2oppmyi838ck92lp9xlps96ab88gtun1ncavhq0tfr7.png)
+![](https://uploads.developerhub.io/prod/JYvy/36gbptjlp70irrf56v79nogairhm8c09pxieozmacrl0dvm4l9tf898y7x64x1p3.png)
 
 After you submit, My OPSWAT creates a linked support case and shows a confirmation with the new case number.
 
@@ -78,3 +78,7 @@ If you are an OPSWAT partner, you can submit an RMA request for hardware you man
 3. The form opens with an **I am logging a ticket on behalf of** field showing the customer, and the device details filled in. Complete the remaining fields and submit.
 
 RMA cases you submit on behalf of customers appear in your **RMA Cases** list.
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

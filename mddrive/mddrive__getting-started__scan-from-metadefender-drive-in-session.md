@@ -4,60 +4,46 @@
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-MetaDefender Drive is ready to use right out of the box. While your Windows OS is running, insert your OPSWAT MetaDefender Drive into the device's USB Type-A port
+MetaDefender Drive works out of the box. With Windows running, plug the Drive into a USB Type-A port.
 
-1. Navigate to the ***root*** folder inside the MetaDefender Drive partition and locate the ***MetaDefender Drive In-Sesion Scan.exe*** file
+Prerequisite
 
-3. When click it, In-Session will initialize with a splashing screen
+In-Session requires Windows 10 or later on a 64-bit x86 (x86-64) device with 4 CPU cores and 4 GB RAM. See [System Requirements and Compatibility](https://www.opswat.com/docs/mddrive/getting-started/system-requirements-and-compatibility#metadefender-drive-in-session).
 
-Launching In-Session from Smart Touch
+Caution
 
-If you are running In-Session from Drive with Smart Touch, on Smart Touch screen you will see it status changes to **In-Session Scan Detected**
+No ARM processors: run In-Session on a 64-bit x86 (x86-64) Windows device.
 
-3. Then the application starts into **Overview** with option to run **Posture Check** which is a combination check where **Deep Compliance** will be triggered first and then **Malware scan** after
-4. Find more details about different scan types and how to handle the reports from [Perform In-Session Scans](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session)
+Firewall and Proxy
 
-## [Settings for MetaDefender Drive In-Session](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#settings-for-metadefender-drive-in-session)
+Behind a firewall or proxy, allow the addresses In-Session needs. See [Configure Firewall and Network Proxy](/docs/mddrive/advanced-usages/configure-firewall-and-network-proxy).
 
-The Settings provides configuration for In-Session. The settings will be applied on the next run after saving.
+1. In the ***root*** of the MetaDefender Drive partition, open ***MetaDefender Drive In-Session Scan.exe***.
+2. In-Session starts with a splash screen.
 
-### [Posture Check Operations Options](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#posture-check-operations-options)
+   In-Session splash screen
 
-- Enable/Disable **Deep Compliance**
-- The **Malware Scan** that follows up after **Compliance Check**
+   Launching In-Session from Smart Touch
 
-### [Options for Deep Compliance](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#options-for-deep-compliance)
+   On Drive with Smart Touch, the Smart Touch screen shows **In-Session Scan Detected**.
+3. The app opens on **Overview**. **Posture Check** runs **Deep Compliance** first, then **Malware scan**.
 
-- **AntiMalware** local existence and compliance
-- **Disk encryption** is enabled or not
-- **Operating System** is up-to-date or outdated
+   With **Auto Run** on, a banner reads **Smart Scan starts automatically in …** with **Cancel** and **Start Now**. When the countdown ends, the scan runs to the end.
 
-### [Options to display Malware Scan type](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#options-to-display-malware-scan-type)
+   Auto Run countdown banner: Cancel or Start Now
+4. Run a scan from the **Malware Scan** tab, then open its report. Posture Check results, scan types and reports: [Perform In-Session Scans](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session).
 
-- Show/Hide Memory Scan
-- Show/Hide Full Scan
-- Show/Hide Custom Scan
+## [Engines](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#engines)
 
-### [Modify Smart Scan Settings](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#modify-smart-scan-settings)
+In-Session has its own built-in engines: Bitdefender, ESET and OPSWAT Predictive Alin AI. [MetaDefender Drive Toolkit](/docs/mddrive/getting-started/drive-toolkit) copies newer ones to the Drive; In-Session uses them from its next start. Details: [Update Engines](/docs/mddrive/getting-started/update-engines).
 
-Smart Scan allows you to quickly add a preset scan type with a memorable name along with scan paths, it parities with the [Settings → Smart Scan](/docs/mddrive/configuration/preferences---smartscan-settings) of Bare Metal.
+Scan Engine Details: 3/3 engines ready
 
-- Click to Edit Settings next to Smart Scan checkbox
-- Change to a wanted name for this type of scan with accompanied description
-- Require One Time Passcode to unlock
-- Select at least 1 engine to include
-- Select at least 1 direct to for setting
-- Save Settings to apply
+## [Settings](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#settings)
 
-## [Manage In-Session settings with Central Management](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#manage-in-session-settings-with-central-management)
+Auto Run, Posture Check options, the scan types shown, and Smart Scan are set on the In-Session **Settings** page. On a Drive enrolled in Central Management, they are set from Central Management and the page is view-only. Details: [Settings for MetaDefender Drive In-Session](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#settings-for-metadefender-drive-in-session) and [Manage In-Session settings with Central Management](/docs/mddrive/process/processing-your-device-with-metadefender-drive-in-session#manage-in-session-settings-with-central-management).
 
-If MetaDefender Drive has been enrolled to OPSWAT Central Management, all of the settings for In-Session can be remotely configured from there. This requires Central Management v.10.7.26091 at minimum.
-
-## [View collected information of the scanned devices from Central Management](/docs/mddrive/getting-started/scan-from-metadefender-drive-in-session#view-collected-information-of-the-scanned-devices-from-central-management)
-
-After reports are synced, from **Central Management**, navigate to **Solution → Portable Malware Scanning → Dashboard → Scanned Host.** Click a scanned host, the collected information will be shown under **System Information.**
-
-To keep MetaDefender Drive In-Session up-to-date and manged, follow these instructions
+Keep In-Session up to date and managed:
 
 - [MetaDefender Drive Toolkit](/docs/mddrive/getting-started/drive-toolkit)
 - [Manage MetaDefender Drives with OPSWAT Management](/docs/mddrive/configuration/managing-drives-with-central-management)

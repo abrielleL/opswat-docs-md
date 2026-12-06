@@ -2,7 +2,7 @@
 
 # Device Statistics
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | API version | 2.0 |
 | --- | --- |

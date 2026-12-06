@@ -53,10 +53,8 @@ You can only deactivate users in your **main organization**. Users that belong t
 
 1. Go to **My Organization** and select **Users**.
 2. Find the user in your main organization in the list.
-3. Select the action button (three dots) on the user's row, then select **Deactivate**.
+3. Select the action button (three dots) on the user's row, then select **Set to inactive**
 4. Review the confirmation dialog and select **Confirm**.
-
-![](https://uploads.developerhub.io/prod/JYvy/s762mp9i23itmf1whjufp8dz4dx1jy9h02bcfcy911x5to1aa6jyiurg1tm0kp9j.png)
 
 **What happens when a user is set to Inactive:**
 
@@ -105,10 +103,11 @@ Please see the table below for a detailed permission breakdown.
 | Number of users | 1 | Multiple | Multiple |
 | Super Admin ownership | Can transfer to another Admin | None | None |
 | **Role Object** | **Permissions** |  |  |
+| New Contact Sales Requests | Full Access | Full Access | View Only |
 | Critical Alerts | Full Access | Full Access | View Only |
 | Event History | View Only | View Only | View Only |
 | License Management | Full Access | Full Access | View Only |
-| NewNotifications Management | Full Access | Full Access | View Only |
+| Notifications Management | Full Access | Full Access | View Only |
 | Organization General Information | Full Access | Full Access | View Only |
 | Role Management | Full Access | Full Access | View Only |
 | Settings Management | Full Access | Full Access | View Only |
@@ -128,7 +127,7 @@ With **Sub-Organization Management Enabled**, additional role configurations bec
 
 | Role objects | None | View Only | Full Access |
 | ---- | ---- | ---- | ---- |
-| **License Management - Sub Organization** | View licenses, but they are not categorized by sub-organization. All licenses appear in a single list without indication of which belong to sub-organizations. | View licenses categorized by sub-organization, including functions like **Active License** and **See Full License History** | Includes **View Only** permissions and adds the ability to **View Organization's MetaDefender Cloud License, ** **Manage Active Deployment, Edit deployment **(description, owner)**; Edit license **(Key owners, Note) |
+| **License Management - Sub Organization** | View licenses, but they are not categorized by sub-organization. All licenses appear in a single list without indication of which belong to sub-organizations. | View licenses categorized by sub-organization, including functions like **Active License** and **See Full License History** | Includes **View Only** permissions and adds the ability to **View Organization's MetaDefender Cloud License,**  **Manage Active Deployment, Edit deployment** (description, owner)**; Edit license** (Key owners, Note) |
 | **Role Management - Sub Organizations** *Prerequisite:* *Full Access or View Only permission on the* ***Role Management*** *role object.* | No access to sub-organization's role data. | View the list of roles in the sub-organizations; cannot make changes. |  |
 | **User Management - Sub Organizations** *Prerequisite:* *Full Access or View Only permission on the* ***User Management*** *role object.* | No access to users of sub-organizations. | View, search, and filter users of sub-organizations. Export user list to excel file. | Includes **View Only** permissions and adds the ability to **create new sub-organizations** for the current organization. |
 

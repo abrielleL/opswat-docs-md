@@ -17,7 +17,7 @@ To access:
 1. Select **Hardware Inventory** in the left navigation.
 2. Click the **Customer Hardware** tab.
 
-![](https://uploads.developerhub.io/prod/JYvy/p3a33rpdq5d3qbn9ewubhpra4pe53yquqdl3txm8difdjfeu8kudmj80snwnwfp3.png)
+![](https://uploads.developerhub.io/prod/JYvy/w4abho9dp4gt8y2tmc1jvqlpol2j879wdqxom3xiudje8xxg1zzyjey1xor3o9jb.png)
 
 ### Get an overview of customer hardware
 
@@ -45,3 +45,7 @@ If you are an OPSWAT partner, you can submit an RMA request for hardware you man
 3. The form opens with an **I am logging a ticket on behalf of** field showing the customer, and the device details filled in. Complete the remaining fields and submit.
 
 Submitting an RMA on a customer's behalf requires the **Support Service - RMA Cases** permission (Full Access), in addition to your Customer Hardware access.
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

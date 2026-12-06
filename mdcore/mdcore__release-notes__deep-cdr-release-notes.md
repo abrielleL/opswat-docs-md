@@ -3,6 +3,18 @@
 # Deep CDR release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## [v8.1.4](/docs/mdcore/release-notes/deep-cdr-release-notes#v814)
+
+Release date: 12/2/2026
+
+- Improved accuracy of reported sanitization actions for HWP, HWPX, JTD, OneNote, JSON, CSV, Calendar, PDF, HTML, HTA, CRL, NRBF, MXF, and Visio files.
+- Added remove_actions setting to remove specific action types from PDF files.
+- Added removal of dangling form field references from PDF AcroForm.
+- Added removal of digital signatures in PDF files.
+- Enhanced security of JTD and JTDC file sanitization by removing a dependency on external lha.exe during extraction.
+- Improved image processing performance for Office OOXML files by dynamically allocating resources based on image complexity.
+- Fixed incorrect DDE details reported when removing DDE from XLS files using the fallback method.
+
 ## [v8.1.3](/docs/mdcore/release-notes/deep-cdr-release-notes#v813)
 
 Release date: 11/18/2026

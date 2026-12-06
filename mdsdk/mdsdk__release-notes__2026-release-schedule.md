@@ -76,6 +76,8 @@ Starting October 2026, OESIS Framework moves from a weekly to a bi-weekly releas
 | [Thu, Oct 29, 2026](https://www.opswat.com/docs/mdsdk/release-notes/october-29-2026) | Hotfix | — | — | 4.3.6193.0 | Released |
 | [Wed, Nov 4, 2026](https://www.opswat.com/docs/mdsdk/release-notes/november-04-2026) | Hotfix | 4.3.6830.0 | — | — | Released |
 | [Tue, Nov 10, 2026](https://www.opswat.com/docs/mdsdk/release-notes/november-10-2026) | Bi-weekly | 4.3.6852.0 | 4.3.5843.0 | 4.3.6240.0 | Released |
-| Wed, Nov 25, 2026 | Monthly | TBA | TBA | TBA | Planned |
+| [Mon, Nov 23, 2026](https://www.opswat.com/docs/mdsdk/release-notes/november-23-2026) | Hotfix | — | 4.3.5944.0 | — | Released |
+| [Wed, Nov 25, 2026](https://www.opswat.com/docs/mdsdk/release-notes/november-25-2026) | Monthly | 4.3.6960.0 | 4.3.5953.0 | 4.3.6348.0 | Released |
+| [Fri, Nov 27, 2026](https://www.opswat.com/docs/mdsdk/release-notes/november-27-2026) | Hotfix | 4.3.6982.0 | — | 4.3.6370.0 | Released |
 | Tue, Dec 15, 2026 | Bi-weekly | TBA | TBA | TBA | Planned |
 | Tue, Dec 29, 2026 | Monthly | TBA | TBA | TBA | Planned |

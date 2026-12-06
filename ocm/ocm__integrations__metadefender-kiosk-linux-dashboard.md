@@ -2,7 +2,7 @@
 
 # MetaDefender Kiosk Linux Dashboard
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 OPSWAT Central Management's MetaDefender Kiosk Linux Dashboard gives a general overview of the status and activities of all managed MetaDefender Kiosk Linux instances.
 

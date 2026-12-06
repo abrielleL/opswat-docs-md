@@ -23,7 +23,7 @@ MDSS supports basic and advanced deployments, with either managed or self-hosted
 
 Prefer a single file? [Download link](https://metascanbucket.s3.amazonaws.com/Metadefender/MetaDefender_Secure_Storage/4.6.3/MetaDefender_Storage_Security_4.6.3.pdf) for the complete guide in PDF format for OPSWAT MetaDefender Storage Security (MDSS) 4.6.3 Documentation
 
-SHA256: B08D6E52BFC14EF2AA69F83061B2CF00B3231746C2AEE8C3CA7387734D89EB6C
+SHA256: 4B7A7BAA5C6EB5883967C36183E5A4AE182AF12422CBA299B6A7EFCD73CCB436
 
 ---
 

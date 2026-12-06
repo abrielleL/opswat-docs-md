@@ -9,7 +9,7 @@
 
 **Manage Active Deployments** allows users to see every active deployment associated with a license key and, for supported products, to self-service deactivate deployments without the need to submit support ticket.
 
-![](https://uploads.developerhub.io/prod/JYvy/7o2r46gn01qo9nl9wxokcg4qune090tpn1fw5zedwai9j6dl9xkwi003rtobn4cv.png)
+![](https://uploads.developerhub.io/prod/JYvy/q5uc11cg6q012l8xebum35hh8350ane7xnzer3d3uqp215b226axy8eyowv5a457.png)
 
 To view active deployments of a license key:
 
@@ -18,7 +18,7 @@ To view active deployments of a license key:
 3. Click the **three-dot icon** next to the license key
 4. Select **Manage Active** **Deployments**.
 
-![](https://uploads.developerhub.io/prod/JYvy/v99gck60zuku4dpycsk9u8olal3gnyycczazchnodv0qro4edaonm814wwrep593.png)
+![](https://uploads.developerhub.io/prod/JYvy/u0m0t1l6lc30ur903p0362kkckna5xe6s0qzplvk2s5vnvg94rvgcb4xg03jm49w.png)
 
 You can
 

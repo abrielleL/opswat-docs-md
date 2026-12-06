@@ -2,6 +2,8 @@
 
 # Download and Initiate
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 To download and Initiate MetaDefender Drive Toolkit, follow these steps:
 
 1. Navigate to the [My OPSWAT](https://my.opswat.com) portal and download [MetaDefender Drive Toolkit](https://installer-cdn.opswat.com/MD_Drive_Toolkit/3.0/update_infra/main/MetaDefenderDriveToolkit.zip).

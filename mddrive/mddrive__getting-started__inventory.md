@@ -2,6 +2,8 @@
 
 # Inventory
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 The **Inventory** page shows a general overview of each drive's usage by displaying stats about the **number of scans,** **infected files found**, **vulnerabilities detected**, **potential data leaks** (files with sensitive data), and **Country of Origin** non-compliant files. These totals count both **Bare Meta** and **In-Session** scans.
 
 You can view more details about the scan history performed on a specific drive by clicking the **View Reports** button next to this drive:

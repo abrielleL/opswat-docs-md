@@ -3,6 +3,17 @@
 # SBOM release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## [v5.1.0](/docs/mdcore/release-notes/sbom-release-notes#v510)
+
+Release date: 11/23/2026
+
+- Detect Java4Shell (CVE-2026-114938) in OpenJDK runtimes listed in CycloneDX reports.
+- Detect the nginx2root vulnerabilities in nginx 1.31.x packages and container images, including the official nginx images.
+- Detect CVE-2026-111497 in the Brotli library bundled with the .NET runtime.
+- Use the Red Hat fix status for Red Hat Enterprise Linux images, reducing false positives on extended-support kernel packages.
+- Add support for Apex and GitHub Actions.
+- Include AIBOM components in exported CycloneDX reports.
+
 ## [v5.0.1](/docs/mdcore/release-notes/sbom-release-notes#v501)
 
 Release date: 10/28/2026

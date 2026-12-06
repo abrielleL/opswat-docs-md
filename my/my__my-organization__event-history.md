@@ -9,7 +9,7 @@
 
 As an organization admin or a user with **View only access** on **Event History** role object, you can access all events that happened within your organization by navigating to ***My Organization > Event History***
 
-![](https://uploads.developerhub.io/prod/JYvy/abcj219h783dbptxxax2creetqf085xeg8x2tmvya83jzme9cjlmvbpbk3cye0ck.png)
+![](https://uploads.developerhub.io/prod/JYvy/1ad9hs7ceglgczelmcimssm89zf3jf0jojiuxy4obiax2yl14duvaklzrph8fn53.png)
 
 The following events are available.
 

@@ -2,7 +2,7 @@
 
 # Importing in Setup Wizard
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to import data from an older version of OPSWAT Central Management (from version 5.2.7) during configuration wizard.
 

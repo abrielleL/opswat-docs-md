@@ -2,6 +2,8 @@
 
 # Version 6.1.0
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 | Release date | Scope |
 | --- | --- |
 | June 3rd, 2025 | MetaDefender Email Gateway Security is a major release merging version 5 and version 6 of Email Gateway Security into a single version. The maintenance of Email Gateway Security version 5 continues in version 6. |
@@ -14,6 +16,8 @@ Migration of Email Gateway Security from version 5 to version 6 is supported wit
 2. Then the system can be migrated to version 6, to release 6.1.0.
 
 Customers migrating from version 5 please also read the [6.0.0 release notes](https://www.opswat.com/docs/mdemail/6.0.0/release-notes) for important changes.
+
+Before the upgrade, also read the [Errata](/docs/mdemail/release-notes/version-6-1-0#errata) about the database user name.
 
 ## [New & improved](/docs/mdemail/release-notes/version-6-1-0#new--improved)
 
@@ -68,3 +72,17 @@ In Central Management version 7, MetaDefender Core *Workflows* did not load for 
 ### [OpenSSL](https://www.opswat.com/docs/mdemail/release-notes/version-5-7-7#openssl)
 
 OpenSSL was updated to 3.0.16.
+
+## [Errata](/docs/mdemail/release-notes/version-6-1-0#errata)
+
+### [Database Creation with Uppercase User Names](/docs/mdemail/release-notes/version-6-1-0#database-creation-with-uppercase-user-names)
+
+The installer cannot create the database when the user name of the database user contains uppercase letters, for example `EgsAdmin`. The installation fails, and the PostgreSQL log contains the message `role "egsadmin" does not exist`, with the user name in lowercase letters.
+
+This error affects new installations and upgrades from version 5, with the *Standalone* and the *External database* setup types. It is present in all version 6 releases up to 6.4.3. Systems that already run version 6 are not affected.
+
+To avoid the error, use only lowercase letters, digits and underscores in the **Username** field of the installer, and do not start the user name with a digit. The default user name `postgres` works.
+
+If the installation already failed with this error, contact OPSWAT support before you run the installer again.
+
+For details see [Migration](/docs/mdemail/installation/migration#preparation-for-the-migration).

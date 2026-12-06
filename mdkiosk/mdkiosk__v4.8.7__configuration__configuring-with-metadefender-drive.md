@@ -19,15 +19,8 @@ Key points:
 - MD Drive is already enrolled to My OPSWAT
 - Proper network access from Kiosk device to My OPSWAT server for engine downloads and report sync.
 
-## [Configurations](/docs/mdkiosk/v4.8.7/configuration/configuring-with-metadefender-drive#configurations)
+## [Enable the MetaDefender Drive integration](/docs/mdkiosk/v4.8.7/configuration/configuring-with-metadefender-drive#enable-the-metadefender-drive-integration)
 
-- From Kiosk Management Console, navigate to **Configuration > Integrations > MetaDefender Drive**
-- **Enable Drive integration** option
+Go to **Workflows > Integration Workflow > MetaDefender Drive**.
 
-## [Process](/docs/mdkiosk/v4.8.7/configuration/configuring-with-metadefender-drive#process)
-
-| Step | Description |
-| --- | --- |
-| Automatically download MD Drive engine package | Enable MetaDefender Drive integration from Kiosk Console. Kiosk will automatically pre-download the MD Drive engine package from My OPSWAT |
-| Device Detection and MD Drive Identification | Insert an enrolled Metadefender Drive into the Kiosk device. |
-| Sync reports and apply engine packages | When a supported MD Drive is detected, Kiosk automatically trigger the process:   - Sending reports to MD Drive's enrolled My OPSWAT server - Updating the MD Drive engine   Once completed, Kiosk automatically close the windows. |
+For more information on the supported features and operations, see [the MetaDefender Drive guide](https://www.opswat.com/docs/mddrive/configuration/use-metadefender-drive-with-kiosk)

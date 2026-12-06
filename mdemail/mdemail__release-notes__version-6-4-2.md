@@ -2,6 +2,8 @@
 
 # Version 6.4.2
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 | Version | 6.4.2 |
 | --- | --- |
 | Release date | 12th August, 2026 |
@@ -28,3 +30,13 @@ In upcoming releases of Email Gateway Security it is planned to remove SOC-level
 **Customers who have configured their SIEM/SOAR/etc. systems to depend on the SOC-level log message parameters being in the Name field should migrate to the new structure.**
 
 For details see [Registry configuration](/docs/mdemail/configuration/registry-configuration) and [CEF log message format.](/docs/mdemail/operating/cef-syslog-message-format)
+
+## [Errata](/docs/mdemail/release-notes/version-6-4-2#errata)
+
+### [Login Failure of the configutil Tool](/docs/mdemail/release-notes/version-6-4-2#login-failure-of-the-configutil-tool)
+
+The `configutil.exe` command line tool cannot export or import the configuration. Every sign-in of the tool fails with the `{"err":"Failed to login"}` error, also with a valid user name and password.
+
+The error started in version 6.4.1. The export and the import in the management console are not affected. This is planned to be fixed in an upcoming release. Until then, export and import the configuration under **Settings > General / Configuration** in the management console.
+
+For details see [Configuration import or export](/docs/mdemail/configuration/configuration-import-or-export).

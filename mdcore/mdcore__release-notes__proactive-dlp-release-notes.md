@@ -3,6 +3,16 @@
 # Proactive DLP release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## [v3.6.1](/docs/mdcore/release-notes/proactive-dlp-release-notes#v361)
+
+Release date: 12/02/2026
+
+- Added detection and remediation of hidden, zero-width, and collapsed columns in Excel spreadsheets under Intentional Data Leak Detection
+- Metadata scan now inspects Microsoft Office sensitivity labels in `.docx` files and Office archives
+- Added 20 new sensitive data detectors (driving license, passport, national ID, tax, social security, and healthcare procedure codes) covering Australia, Belgium, Canada, Cyprus, France, Germany, Italy, Japan, Luxembourg, Mexico, Portugal, Spain, Sweden, the United Kingdom, and the United States
+- Added support for low bit-depth JPEG 2000 images embedded in PDF files
+- Fixed multiple bugs and security issues
+
 ## [v3.6.0](/docs/mdcore/release-notes/proactive-dlp-release-notes#v360)
 
 Release date: 11/10/2026

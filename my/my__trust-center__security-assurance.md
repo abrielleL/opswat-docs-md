@@ -4,7 +4,7 @@
 
 **Security Assurance** is your centralized hub to review OPSWAT’s security, privacy, and compliance posture. It is designed to help you quickly access trusted information, request compliance documentation, and complete security reviews with greater efficiency. Security Assurance is one of the two areas of the [Trust Center](https://www.opswat.com/docs/my/trust-center/trust-center).
 
-![](https://uploads.developerhub.io/prod/JYvy/i5h46ygyisl4ktectvkkkzp94ei1f9ze2flnn2ddhme0zbdu9gisiezze9h81ylz.png)
+![](https://uploads.developerhub.io/prod/JYvy/w2t8bkkatbho14w855l0cwp1lmml0sh6ytxpwug924oh8wjw8hefp89lrlsjmuxx.png)
 
 **To access Security Assurance:**
 

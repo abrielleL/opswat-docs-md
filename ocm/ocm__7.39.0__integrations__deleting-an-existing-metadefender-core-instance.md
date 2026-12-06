@@ -2,7 +2,7 @@
 
 # Deleting an existing MetaDefender Core instance
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to delete a MetaDefender Core instance from OPSWAT Central Management.
 

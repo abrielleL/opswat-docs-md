@@ -2,7 +2,7 @@
 
 # OPSWAT Central Management console is working but the tray icon does not transition to the running status and eventually times out
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | Term | Detail |
 | --- | --- |

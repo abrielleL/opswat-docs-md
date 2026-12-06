@@ -2,6 +2,8 @@
 
 # Settings
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 Runtime settings of Email Gateway Security can be configured under **Settings > General**.
 
 ## [Email](/docs/mdemail/configuration/settings#email)
@@ -34,6 +36,24 @@ When *Prioritize header charset setting in HTML* is enabled, the charset is take
 
 When *Prioritize header charset setting in HTML* is disabled, the charset is taken from here:
 
+### [Keep original Message-ID](/docs/mdemail/configuration/settings#keep-original-message-id)
+
+The Message-ID is an email header that identifies an email, for example `<abc123@mail.example.com>`. Do not mix it up with the email ID that Email Gateway Security uses in Email History.
+
+When an email leaves the quarantine (release, forward or rescan), Email Gateway Security delivers it again. By default, it adds a random number and a hyphen in front of the Message-ID value, for example `<1234567890-abc123@mail.example.com>`. Some receiving mail systems, for example Microsoft Exchange and Microsoft 365, drop an email with a Message-ID that they have already seen. The prefix makes sure that these emails are delivered.
+
+Turn on *Keep original Message-ID* to deliver these emails with the original Message-ID value, without a prefix. This option is off by default.
+
+Emails can be dropped as duplicates
+
+With *Keep original Message-ID* on, the receiving mail system may drop a released, forwarded or rescanned email, if it has already received an email with the same Message-ID. For example, a sanitized copy of the same email may have been delivered before.
+
+### [Address rewrite matcher timeout](/docs/mdemail/configuration/settings#address-rewrite-matcher-timeout)
+
+*Address rewrite matcher timeout* limits the time that one matcher of an address rewrite entry can run on one address. The value is in milliseconds, from 100 to 10000. The default is 250.
+
+When a matcher takes longer, the email is not sent in that attempt, and a warning is written to the log. For details see [Address rewrite](/docs/mdemail/configuration/address-rewrite#write-mapping-rules).
+
 ## [SMTP servers](/docs/mdemail/configuration/settings#smtp-servers)
 
 Email Gateway Security’s inbound SMTP server port and the SMTP server’s encryption configuration can be found under **Settings > Security** / SMTP Server Connection Settings.
@@ -48,7 +68,19 @@ With the *Aggressiveness level* Email Gateway Security’s anti-spam component c
 
 Enabling the *Add analytical email headers* Email Gateway Security will add special headers to emails so that later it can track false positive or negative spam.
 
+*Timeout* is the maximum time that Email Gateway Security waits for the anti-spam checks of an email, also for the anti-spoofing checks (SPF, DKIM, DMARC and domain lookup). The value is in seconds, from 1 to 65535. The default is 10 seconds. When a check does not finish in this time, the error handling settings of the security rule decide what happens with the email. For details see *Anti-Spam/Anti-Phishing processing failed* in [Policy](/docs/mdemail/configuration/policy#advanced). The same time limit applies to the anti-spam check of the sender IP address when the SMTP connection comes in.
+
 In the *IP allowlist* a list of IPv4 addresses can be specified for which anti-spam checks will be bypassed.
+
+### [Connection test](/docs/mdemail/configuration/settings#connection-test)
+
+To check that the Anti-Spam engine is reachable with the current configuration, click **Test connection** in the *Connection test* row. The test uses the current network and proxy settings (see [Proxy configuration](/docs/mdemail/configuration/settings#proxy-configuration)). The result is shown next to the button:
+
+- *Connection successful*: the Anti-Spam engine is reachable
+- *Connection failed: Check the network and proxy settings*: the Anti-Spam engine is not reachable. Check the network connection of the server and the proxy configuration
+- *Connection failed: The Anti-Spam license is invalid or has expired*: check the license of Email Gateway Security. For details see [Installation/Licensing](/docs/mdemail/installation/licensing)
+
+The button is disabled for users who cannot change the settings.
 
 ## [Licensing](/docs/mdemail/configuration/settings#licensing)
 
@@ -97,6 +129,8 @@ Use this mode ONLY when you want to evaluate MetaDefender Email Gateway Security
 #### [Inline monitoring mode](/docs/mdemail/configuration/settings#inline-monitoring-mode)
 
 Use this mode ONLY when you want to evaluate MetaDefender Email Gateway Security without making modifications to processed emails. This mode will NOT protect your emails from malicious or untrusted content.
+
+In this mode Email Gateway Security delivers the original emails. It does not rewrite addresses, and it does not add DKIM or ARC signatures.
 
 Notification
 

@@ -2,7 +2,7 @@
 
 # Deleting an existing MetaAccess NAC instance
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to delete a MetaAccess NAC instance from OPSWAT Central Management.
 

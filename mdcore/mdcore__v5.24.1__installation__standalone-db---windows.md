@@ -6,17 +6,17 @@ View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect 
 
 These results should be viewed as guidelines and not performance guarantees, since there are many variables that affect performance (file set, network configurations, hardware characteristics, etc.). If throughput is important to your implementation, OPSWAT recommends site-specific benchmarking before implementing a production solution.
 
-## [Environment](/docs/mdcore/v5.24.1/installation/standalone-db---windows#environment)
+## Environment
 
 Using AWS environment with the specification below:
 
-### [MetaDefender Core](/docs/mdcore/v5.24.1/installation/standalone-db---windows#metadefender-core)
+### MetaDefender Core
 
 | OS | AWS instance type | vCPU | Memory (GB) | Network bandwidth (Gbps) | Disk type | Benchmark |
 | --- | --- | --- | --- | --- | --- | --- |
 | Windows Server 2022 | c5a.8xlarge | 32 | 64 | Up to 10 | SSD | [Amazon EC2 c5a.8xlarge - Geekbench](https://browser.geekbench.com/v6/cpu/10078683) |
 
-### [Client tool](/docs/mdcore/v5.24.1/installation/standalone-db---windows#client-tool)
+### Client tool
 
 A simple tool written in Python to collect files in a designated folder and submit requests to MetaDefender Core.
 
@@ -52,7 +52,7 @@ return None, None, None
 | --- | --- | --- | --- | --- | --- |
 | CentOS 7 | c5.4xlarge | 16 | 32 | Up to 10 | SSD |
 
-## [Dataset](/docs/mdcore/v5.24.1/installation/standalone-db---windows#dataset)
+## Dataset
 
 Detailed information of dataset below will be used for testing:
 
@@ -79,30 +79,30 @@ Detailed information of dataset below will be used for testing:
 | **Summary (compressed)** |  | 5000 | 7728.5 MB | 1.55 MB average file size |
 | **Summary (extracted)** |  | 5260 | 7759.5 MB | 1.48 MB average file size |
 
-## [Product Information](/docs/mdcore/v5.24.1/installation/standalone-db---windows#product-information)
+## Product Information
 
-- MetaDefender Core 5.23.0
+- MetaDefender Core 5.24.0
 - Engines:
 
   - Metascan 8: Ahnlab, Avira, ClamAV, ESET, Bitdefender, K7, Quick Heal, VirIT Explorer
   - Metascan 12: Metascan 8, Varist, Ikarus, Emsisoft, Tachyon
   - Metascan 16: Metascan 12, Bkav Pro, CMC, Xcitium, Zillya!
-  - Deep CDR: 8.1.0
-  - Proactive DLP: 3.4.2
-  - Archive: 8.1.0
-  - File type analysis: 8.1.0
-  - File-based vulnerability assessment: 4.3.0.0
-  - Adaptive Sandbox: 3.3.0
+  - Deep CDR: 8.1.2
+  - Proactive DLP: 3.6.0
+  - Archive: 8.1.2
+  - File type analysis: 8.1.2
+  - File-based vulnerability assessment: 4.3.1
+  - Adaptive Sandbox: 3.3.1
 
-## [MetaDefender Core settings](/docs/mdcore/v5.24.1/installation/standalone-db---windows#metadefender-core-settings)
+## MetaDefender Core settings
 
-### [General settings](/docs/mdcore/v5.24.1/installation/standalone-db---windows#general-settings)
+### General settings
 
 - Turn off data retention
 - Turn off engine update
 - Max file size: 99999999
 
-### [Archive extraction settings](/docs/mdcore/v5.24.1/installation/standalone-db---windows#archive-extraction-settings)
+### Archive extraction settings
 
 - Max recursion level: 99999999
 - Max number of extracted files: 99999999
@@ -112,25 +112,25 @@ Detailed information of dataset below will be used for testing:
 
   - Extracted partially: true
 
-### [Metascan AV settings](/docs/mdcore/v5.24.1/installation/standalone-db---windows#metascan-av-settings)
+### Metascan AV settings
 
 - Scan timeout: 10 minutes
 - Per engine scan timeout: 1 minutes
 
-### [Adaptive Sandbox](/docs/mdcore/v5.24.1/installation/standalone-db---windows#adaptive-sandbox)
+### Adaptive Sandbox
 
 - Max file size: 18446744073709 MB (max)
 - Timeout: 86400 (max)
 
-## [Performance test results](/docs/mdcore/v5.24.1/installation/standalone-db---windows#performance-test-results)
+## Performance test results
 
-### [Summary](/docs/mdcore/v5.24.1/installation/standalone-db---windows#summary)
+### Summary
 
 **MetaDefender Core with single engine (technology):**
 
 **MetaDefender Core with common engine packages:**
 
-### [System resource utilization charts](/docs/mdcore/v5.24.1/installation/standalone-db---windows#system-resource-utilization-charts)
+### System resource utilization charts
 
 **MetaDefender Core with Metascan 8 + Deep CDR + Proactive DLP + Vulnerability + Sandbox:**
 

@@ -2,6 +2,8 @@
 
 # Version 6.3.2
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 | Release date | Scope |
 | --- | --- |
 | 19th March, 2026 | This maintenance release brings Quarantine usability improvements like email preview and download email components. |
@@ -30,4 +32,4 @@ For details see [Email details](/docs/mdemail/operating/email-history#email-deta
 
 ### [PostgreSQL](/docs/mdemail/release-notes/version-6-3-2#postgresql)
 
-Embedded PostgreSQL is not updated to 14.22.
+Embedded PostgreSQL is now updated to 14.22.

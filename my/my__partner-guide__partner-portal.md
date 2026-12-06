@@ -55,7 +55,7 @@ The Partner Portal includes 5 pages, each designed to help partners perform spec
 
 The **Partner Portal - Overview** page gives you a high-level view of your partner activities and quick access to popular resources.
 
-![](https://uploads.developerhub.io/prod/JYvy/c5e6fwsvqy7tygo5hue3inhc3ryjhb77e0wz1nk2p89de6c70d39cvp0li18t6lc.png)
+![](https://uploads.developerhub.io/prod/JYvy/fxh352auqpbbv45cmo9skclwopauupn25u1pahoal0tvxucr9itp1mbwnb949f3v.png)
 
 **Permission:** To access this page, you must be assigned to one of the following [built-in roles](https://www.opswat.com/docs/my/partner-guide/partner-role-management#managing-roles): Admin, MDF Admin, or Partner User.
 
@@ -82,12 +82,12 @@ The Overview counts every deal your organization is tied to, not only the deals 
 > **MDF-related elements (Approved Funds Value & Marketing Development Fund Request Status) are visible only to OPSWAT Preferred Partners enrolled in the MDF Program.**
 >
 > If you do not enroll in MDF Program, your Overview page is shown as below example
->
-> ![](https://uploads.developerhub.io/prod/JYvy/kszoh3xiwh18w1244zbyke07bb3mv89vgarxcu61l2ocypuyjdgc5bvp10x1up5t.png)
 
 ### Deal Registration
 
 The **Partner Portal - Deal Registration** page allows partners to submit, track, and manage sales opportunities directly within My OPSWAT Portal. This guide outlines how to submit and track your deals.
+
+![](https://uploads.developerhub.io/prod/JYvy/tkcepc1da42ay4ymogd8g1hnyzy3l8j7r282hszxqett27jiop0zc2lud1fozx1j.png)
 
 > **Info**
 >
@@ -107,9 +107,7 @@ Deal Management is not available on custom roles. To give someone access, assign
 #### Submitting a New Deal
 
 1. Navigate to the **Partner Portal** tab in the left-hand menu and select **Deal Registration**.
-2. Click the **Register New Deal** button in the top right-hand corner.
-
-   ![](https://uploads.developerhub.io/prod/JYvy/zedohco21n42m09qvnanzbv1l0du1e3jt837r772jzf2ywf3p4wmq8xd2zptmyt6.png)
+2. Click the **Register New Deal** button
 
 > **PLEASE NOTE**
 >
@@ -138,7 +136,7 @@ Deal Management is not available on custom roles. To give someone access, assign
 
 #### Tracking Your Deals
 
-![](https://uploads.developerhub.io/prod/JYvy/9w51trqanpzvtsbwhfu6g59a0mqfrdnhwn0aavm1z0xxthewqdkijmpgp9l15o4c.png)
+![](https://uploads.developerhub.io/prod/JYvy/1xs0s01aadf8382njsdg5alpssudzvhdumegl0w9e1xiufmdauxkooaxsxcoe7p3.png)
 
 At the top of the page, you’ll see key summary metrics:
 
@@ -172,7 +170,7 @@ There are 7 deal stages:
 
 The **Partner Portal - Opportunities** page shows your organization's complete sales pipeline: every Opportunity associated with your organization, including Opportunities resulting from submitted Deal Registrations, renewals, and other associated Opportunities.
 
-![](https://uploads.developerhub.io/prod/JYvy/ues3460q363rqnzxh7h8khqs2si1gsfbjsvq3e2hv2muf31va0eit3rgmk1qlp4a.png)
+![](https://uploads.developerhub.io/prod/JYvy/u9lyg7ohmthahqg4em0t70znw6da99uhz5drr4yjnxa16c23k3ut95m31b6q9i6o.png)
 
 **Permission: **You must be assigned to one of the following [built-in roles](https://www.opswat.com/docs/my/partner-guide/partner-role-management#managing-roles) to access this page: **Partner User**, **MDF Admin,** **Super Admin** or **Admin**
 
@@ -211,6 +209,8 @@ There are 7 Opportunity stages:
 
 The **Partner Portal - Marketing Development Funds** page lets eligible partners request and track funding support for joint marketing activities.
 
+![](https://uploads.developerhub.io/prod/JYvy/627xxjz3jcqllkzpnvanazxicxad50zrkjw5xcojhr25a223xzmvemt981dgu88c.png)
+
 > **Page Visibility**
 >
 > This page is visible only to OPSWAT Preferred Partners enrolled in the [MDF Program](https://my.opswat.com/portal/partner-portal/resources/mdf-partner-program-guide). To request enrollment, please contact your dedicated Channel Manager.
@@ -223,15 +223,13 @@ The **Partner Portal - Marketing Development Funds** page lets eligible partners
 #### **Submitting a New MDF Request**
 
 1. Navigate to the **Partner Portal** tab in the left-hand menu and select **Marketing Development Funds**.
-
-   ![](https://uploads.developerhub.io/prod/JYvy/cx1rqcaickpgnudqrby8qocuur5dc9fd5bpse6xi65sjages7ohe8zd7wtfa9m9a.png)
-2. Click **Request New Fund** in the top-right corner. ![](https://uploads.developerhub.io/prod/JYvy/g1ickddzycofn1srdludl1sgpqt66mfl465psqwctz0z4w2tk94r87h9i76i0rit.png)
+2. Click **Request New Fund**
 3. Complete all required fields in the form and click **Submit**. Provide as much detail in the Description as possible to support faster review and approval.
 4. Once submitted, you can click the **MDF ID** to open its details page.
 
 #### **Tracking MDF Requests**
 
-![](https://uploads.developerhub.io/prod/JYvy/a1kv5mpasy1ypeft8i0twcozbckeeg0t2bqyzo5tcc496pg9yexym2r44yl8g3xs.png)
+![](https://uploads.developerhub.io/prod/JYvy/155kko29uisdihzg5spw4ojr5lev5qjzs2c6ykjfw2v4awnd3xa2tvf3tn7wsxad.png)
 
 At the top of the page, you’ll see key summary metrics, including:
 
@@ -271,9 +269,11 @@ Each MDF request records its own timeline of status changes, so you can see who 
 This function is used when you want to provide additional supporting documents or proof of performance for the reimbursement.
 
 1. Navigate to **Partner Portal > Marketing Development Funds** from the left menu
-2. Select the MDF request you want to update![](https://uploads.developerhub.io/prod/JYvy/udzewu90vcywo2gu909f3y8ibf7d69kjtlvzjaiybu2ldssfxnrwwt4tcl4hbgp3.png)
-3. Click **Add Attachments**![](https://uploads.developerhub.io/prod/JYvy/m5b025ug6i83gl37ivjxl7x8qhyojb6lo1yxeby523u4042v28wx5i135lywem7t.png)
-4. Scroll to the Attachments section and upload all necessary documents tied to the request![](https://uploads.developerhub.io/prod/JYvy/y1en8th1iw7t8e7fz9t4opwsxtd2otkcmakcpfdlgeu5bk59teyg6ys05bzaivjg.png)
+2. Select the MDF request you want to update
+3. Click **Add Attachments**
+4. Scroll to the Attachments section and upload all necessary documents tied to the request
+
+   ![](https://uploads.developerhub.io/prod/JYvy/zguzxf0q2uw5jxyyhztosbjuip6jfrl42axlihmlku05huyvriyof81lxeocegym.png)
 5. Click **Save** once all documentation has been uploaded.
 
 > **Info**
@@ -284,7 +284,7 @@ This function is used when you want to provide additional supporting documents o
 
 The **Partner Portal – Resources** page gives you access to all sales, marketing, and technical materials available to channel partners.
 
-![](https://uploads.developerhub.io/prod/JYvy/e2bgb0ycy5h07uvg2ovaxjdsz4bj0la4zys5hj54u0n5z8k4u0p48trfd4i1rrix.png)
+![](https://uploads.developerhub.io/prod/JYvy/zhim2k27uhi7jmwp9b6pfgcm1isq7z8heosokzvly1bwnuo6325fsogdsvtqzyiz.png)
 
 **Permission:**
 

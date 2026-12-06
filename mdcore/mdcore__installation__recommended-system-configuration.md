@@ -2,7 +2,7 @@
 
 # Recommended System Configuration
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 MetaDefender Core supports a wide range of deployment options, including air-gapped environments, providing the flexibility to choose the environment that best suits customers' requirements and infrastructure.
 
@@ -90,7 +90,7 @@ Further modules (engines) also have dependencies as described below.
 | Proactive DLP | CPU must support [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) and [SSE4.1](https://en.wikipedia.org/wiki/SSE4) instruction set to use OCR feature |
 | Reputation | [Visual C++ Redistributable for Visual Studio](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) version 14.38 or higher.  CPU must support [AVX2](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) (BMI2) instruction set. |
 | Scrutiny | Microsoft Visual C++ 2015 - 2019 Redistributable x86 and x64 |
-| Systweak | .NET runtime 6.0, 7.0 or 8.0 |
+| Systweak | .NET runtime 6, 7, 8, 9 or 10 |
 
 ### [[Windows] Installation Details](/docs/mdcore/installation/recommended-system-configuration#windows-installation-details)
 

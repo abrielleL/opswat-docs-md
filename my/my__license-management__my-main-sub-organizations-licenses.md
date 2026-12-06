@@ -23,8 +23,6 @@ If you have the required permissions, you can view and manage licenses for both 
 
 At the top of the **Organization Licenses** tab, interactive charts provide a summary of all licenses across your selected organizations (main and sub-orgs).
 
-![](https://uploads.developerhub.io/prod/JYvy/9gfuclf17v00tbmutes4oehltn3szng6jfq9ixjt1m4cx4z9rbu4tgdu3owuobi2.png)
-
 - Use the **Select Organization(s)** filter (combo box) to select which organizations to include in the charts and license list.
 - The charts update dynamically based on your selection.
 - Hover over chart sections for details, or click to filter the license list below.
@@ -34,8 +32,6 @@ At the top of the **Organization Licenses** tab, interactive charts provide a su
 Below the charts, you’ll find a detailed list of licenses for the selected organizations:
 
 **1. Cloud Services:**
-
-![](https://uploads.developerhub.io/prod/JYvy/chv1ojhn2bs758yserqmj7th303j8k3g2idwbuz6xqrzr94z64lk67fij6xhi4up.png)
 
 This section shows personal and organization cloud licenses
 

@@ -4,7 +4,7 @@
 
 # My OPSWAT Portal
 
-#### 2026.4.3 [Latest]
+#### 2026.4.4 [Latest]
 
 [Release Notes](https://www.opswat.com/docs/my/release-notes)
 

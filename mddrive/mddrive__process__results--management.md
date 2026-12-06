@@ -5,94 +5,123 @@
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ### [Analyze Reports](/docs/mddrive/process/results--management#analyze-reports)
 
-MetaDefender Drive comes with data visualization graphs and scan reports list, including:
+The Reports page has:
 
-- Visual representation of all the performed scans.
-- Interactive charts for each performed scan.
+- a chart of all scans;
+- interactive charts per scan;
 
 A graphical representation of all scans run by a MetaDefender Drive
 
-- Device and Date filters to customize the view based on devices and time periods.
+- **Device** and **Date** filters.
 
 Filtering scan reports by Device and Date
 
+Next steps: transfer the clean files, or [remove the files with identified threats](https://docs.opswat.com/mddrive/process/remove-identified-threats).
+
 ### [Rename Existing Reports](/docs/mddrive/process/results--management#rename-existing-reports)
 
-When a scan is complete and its report is generated, it will be assigned a suggested name using the system details detected by MetaDefender Drive following this pattern: *"host name, brand name, scanned disk label"*
+A new report is named *"host name, brand name, scanned disk label"*. Click the **Pen icon** to rename it:
 
-You can rename any report to easily recognize it later by clicking the **Pen icon:**
+Rename a report with the Pen icon
 
 ### [Create a Workflow Based on a Scan Configuration](/docs/mddrive/process/results--management#create-a-workflow-based-on-a-scan-configuration)
 
-You can choose to add a new workflow based on your most recent scan parameters, including preferences and selected paths:
+Save the last scan's settings and paths as a workflow:
 
-To save a workflow, click **Create a Workflow** then give it a name. The workflow name is also suggested using the target system's hostname/brand-name, similar to reports. The saved workflow will be stored under **Workflow** settings.
+Create a Workflow from the last scan
 
-For more details about Workflows and how to use them, please refer to the [Using Workflows](https://docs.opswat.com/mddrive/process/processing-workflows) page.
+1. Click **Create a Workflow**.
+2. Name it (hostname/brand name is suggested, as for reports).
+3. It is stored under **Workflow** settings.
+
+See [Using Workflows](https://docs.opswat.com/mddrive/process/processing-workflows) .
 
 ### [Rescan and Detect Delta Change in Data](/docs/mddrive/process/results--management#rescan-and-detect-delta-change-in-data)
 
-If there is a baseline set for a workflow, every time you select **Rerun** from the Workflows page or click **Run this scan again** from the Reports page.
+If a workflow has a baseline, click **Rerun** (Workflows page) or **Run this scan again** (Reports page).
 
-MetaDefender Drive will compare every file under the path associated with the selected workflow to their baseline. The results will include a detailed report of the differences found.
+Run this scan again
 
-For more details about Workflows and how to use them, please refer to the [Using Workflows](https://docs.opswat.com/mddrive/process/processing-workflows) page.
+Every file in the workflow's path is compared with the baseline; the report lists the differences. See [Using Workflows](https://docs.opswat.com/mddrive/process/processing-workflows) .
 
 ### [Save Reports in Different Formats](/docs/mddrive/process/results--management#save-reports-in-different-formats)
 
-Once the report processing is complete, you will be prompted that a final report has been generated and its location on the NTFS */MetaDefender Drive* partition under */reports*.
+When done, the Drive tells you the final report is saved in */reports* on the NTFS */MetaDefender Drive* partition, so it is kept after power-off and unplugging.
 
-Saving the report data to the external partition is necessary to ensure your data won't be lost once the target system is powered off and MetaDefender Drive is removed.
-
-**You can save reports in four formats:** JSON (default), TXT, PDF and CSV.
+**Formats:** JSON (default), TXT, PDF, CSV.
 
 Scan report saving options
 
+### [PDF Report Layout](/docs/mddrive/process/results--management#pdf-report-layout)
+
+- Page 1 starts with the OPSWAT logo, a one-line summary and the final verdict with its icon.
+- **Report Summary**, **Device Information**, **Settings** (archive settings and Unsafe Device conditions), **Disks Status and Remediation**, **Engine Status** and **Scan Paths** are tables.
+- The file sections, such as **Infected Files**, list each file with its **Filename**, **SHA256** and **Result**.
+- A dashed line closes each section; each page ends with its page number.
+
+Top of page 1: logo, summary and verdict
+
+Scan Paths table
+
+A file entry: Filename, SHA256 and Result
+
 ### [Differential Scan Indicator in Reports](/docs/mddrive/process/results--management#differential-scan-indicator-in-reports)
 
-If the scan was a differential scan, the saved JSON, TXT and PDF reports state this in their report summary.
+After a differential scan, the JSON, TXT and PDF report summaries say so.
+
+Report summary of a differential scan
 
 ### [Save Clean File Reports](/docs/mddrive/process/results--management#save-clean-file-reports)
 
-By checking the **Clean File Reports** option, MetaDefender Drive will save a list of the clean files (with files' hash) in your MetaDefender Drive storage.
+**Clean File Reports** saves a list of the clean files, with their hashes, on the Drive.
 
 Info
 
-Enabling the **Clean File Report** option will slow down the scan and increase allocated space from the drive storage.
+It slows the scan and uses more drive space.
 
 A sample file report with files' hash
 
 ## [Sync Reports for Central Management](/docs/mddrive/process/results--management#sync-reports-for-central-management)
 
-If MetaDefender Drive is configured with [OPSWAT Central Management](https://docs.opswat.com/ocm), you can sync your scan reports to be viewed from OPSWAT Central Management by clicking **Sync All Reports** in the reports section.
+With [OPSWAT Central Management](https://docs.opswat.com/ocm) set up, click **Sync All Reports** on the Reports page to send the reports there.
 
 The Reports page showing the status of syncing reports with OPSWAT Central Management
 
-Once all reports are synced, the status bar next to the **Sync all Reports** button will display the message *"All Reports Synced Successfully"*:
+When done, the status reads *"All Reports Synced Successfully"*:
 
 The Reports page showing the status after all reports have been synced with OPSWAT Central Management
 
-The Scan Reports from both Bare Metal and In-Session scan sessions can both be sent to OPSWAT Central Management from any of these instance once the connection established:
+Bare Metal and In-Session reports can be sent to Central Management from:
 
-- MetaDefender Drive when it boots in Bare Metal mode
+- MetaDefender Drive booted in Bare Metal
 - MetaDefender Drive In-Session
-- MetaDefender Drive plugged into a running KIOSK
+- MetaDefender Drive plugged into a running Kiosk
+
+Upload after each scan is set by **Auto sync after scan** in the Drive's Central Management policy. See [Manage MetaDefender Drives with OPSWAT Management](/docs/mddrive/configuration/managing-drives-with-central-management).
 
 ## [Delete Reports](/docs/mddrive/process/results--management#delete-reports)
 
-Reports from scan sessions of MetaDefender Drive can be deleted in several methods to save space.
+Delete reports to save space, in one of these ways.
 
 **Delete Reports from Preferences**:
 
-1. Go to **Preference → Reports → Delete Reports**
-2. Click **Delete** to confirm when asked
+1. Go to **Preference → Reports → Delete Reports**.
 
-**Auto Remove Reports after synced to Central Management**
+   Preferences > Reports > Delete Reports
+2. Click **Delete** to confirm.
 
-1. When enrolling to Central Management, enable **Remove after synced**
-2. After reports are synced, they will automatically be removed
+**Auto Remove Reports after synced to Central Management**:
 
-**Manually Delete Reports**
+1. When enrolling with Central Management, enable **Remove after synced**.
 
-1. From Report page, select reports wanted to delete. **Be sure to sync all important reports to Central Management before proceeding this destructive actions.**
-2. Click Delete to confirm when asked
+   Remove after synced, set when enrolling
+2. Synced reports are then removed automatically.
+
+**Manually Delete Reports**:
+
+1. On the Reports page, select the reports. **Sync important reports to Central Management first: this can't be undone.**
+
+   Select the reports to delete
+2. Click **Delete** to confirm.
+
+   Confirm the deletion

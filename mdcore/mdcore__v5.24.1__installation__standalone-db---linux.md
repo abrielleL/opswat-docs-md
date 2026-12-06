@@ -6,17 +6,17 @@ View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect 
 
 These results should be viewed as guidelines and not performance guarantees, since there are many variables that affect performance (file set, network configurations, hardware characteristics, etc.). If throughput is important to your implementation, OPSWAT recommends site-specific benchmarking before implementing a production solution.
 
-## [Environment](/docs/mdcore/v5.24.1/installation/standalone-db---linux#environment)
+## Environment
 
 Using AWS environment with the specification below:
 
-### [MetaDefender Core](/docs/mdcore/v5.24.1/installation/standalone-db---linux#metadefender-core)
+### MetaDefender Core
 
 | OS | AWS instance type | vCPU | Memory (GB) | Network bandwidth (Gbps) | Disk type | Benchmark |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ubuntu 24.04 | c5a.8xlarge | 32 | 64 | Up to 10 | SSD | [Amazon EC2 c5a.8xlarge - Geekbench](https://browser.geekbench.com/v6/cpu/18663079) |
 
-### [Client tool](/docs/mdcore/v5.24.1/installation/standalone-db---linux#client-tool)
+### Client tool
 
 A simple tool written in Python to collect files in a designated folder and submit requests to MetaDefender Core.
 
@@ -52,7 +52,7 @@ return None, None, None
 | --- | --- | --- | --- | --- | --- |
 | CentOS 7 | c5.4xlarge | 16 | 32 | Up to 10 | SSD |
 
-## [Dataset](/docs/mdcore/v5.24.1/installation/standalone-db---linux#dataset)
+## Dataset
 
 Detailed information of dataset below will be used for testing:
 
@@ -79,32 +79,30 @@ Detailed information of dataset below will be used for testing:
 | **Summary (compressed)** |  | 5000 | 7728.5 MB | 1.55 MB average file size |
 | **Summary (extracted)** |  | 5260 | 7759.5 MB | 1.48 MB average file size |
 
-## [Product Information](/docs/mdcore/v5.24.1/installation/standalone-db---linux#product-information)
+## Product Information
 
-Product versions:
-
-- MetaDefender Core version 5.23.0
+- MetaDefender Core version 5.24.0
 - Engines:
 
   - Metascan 5: Ahnlab, Bitdefender, ClamAV, ESET, K7
   - Metascan 10: Metascan 5 + Avira, Varist, IKARUS, Quick Heal, TACHYON
   - Metascan 20: Metascan 10 + Lionic, CMC, CrowdStrike Falcon ML, Aurora, Trellix, Xcitium, RocketCyber, Sophos, Webroot SMD, Xvirus Anti-Malware
-  - Deep CDR: 8.1.1
-  - Proactive DLP: 3.4.2
-  - Archive: 8.1.1
-  - File type analysis: 8.1.1
-  - File-based vulnerability assessment: 4.3.0.0
-  - Adaptive Sandbox: 3.3.0
+  - Deep CDR: 8.1.2
+  - Proactive DLP: 3.6.0
+  - Archive: 8.1.2
+  - File type analysis: 8.1.2
+  - File-based vulnerability assessment: 4.3.1
+  - Adaptive Sandbox: 3.3.1
 
-## [MetaDefender Core settings](/docs/mdcore/v5.24.1/installation/standalone-db---linux#metadefender-core-settings)
+## MetaDefender Core settings
 
-### [General settings](/docs/mdcore/v5.24.1/installation/standalone-db---linux#general-settings)
+### General settings
 
 - Turn off data retention
 - Turn off engine update
 - Max file size: 99999999
 
-### [Archive extraction](/docs/mdcore/v5.24.1/installation/standalone-db---linux#archive-extraction)
+### Archive extraction
 
 - Max recursion level: 99999999
 - Max number of extracted files: 99999999
@@ -114,25 +112,25 @@ Product versions:
 
   - Extracted partially: true
 
-### [Metascan](/docs/mdcore/v5.24.1/installation/standalone-db---linux#metascan)
+### Metascan
 
 - Scan timeout: 10 minutes
 - Per engine scan timeout: 1 minutes
 
-### [Adaptive Sandbox](/docs/mdcore/v5.24.1/installation/standalone-db---linux#adaptive-sandbox)
+### Adaptive Sandbox
 
 - Max file size: 18446744073709 MB (max)
 - Timeout: 86400 (max)
 
-## [Performance test results](/docs/mdcore/v5.24.1/installation/standalone-db---linux#performance-test-results)
+## Performance test results
 
-### [Summary](/docs/mdcore/v5.24.1/installation/standalone-db---linux#summary)
+### Summary
 
 **MetaDefender Core with single engine (technology):**
 
 **MetaDefender Core with common engine packages:**
 
-### [System resource utilization charts](/docs/mdcore/v5.24.1/installation/standalone-db---linux#system-resource-utilization-charts)
+### System resource utilization charts
 
 **MetaDefender Core with Metascan 10 + Deep CDR + Proactive DLP + Vulnerability + Sandbox:**
 

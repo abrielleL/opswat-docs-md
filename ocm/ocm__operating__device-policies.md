@@ -2,7 +2,7 @@
 
 # Device Policies
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 OPSWAT Central Management allows administrators to set different security requirements for different device groups.
 

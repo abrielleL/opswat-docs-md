@@ -2,9 +2,11 @@
 
 # Email recipient guide
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 This guide is to provide information about MetaDefender Email Gateway Security specific features of the emails delivered to recipients.
 
-## [Disclaimers](/docs/mdemail/operating/recipient-guide#disclaimers)
+## Disclaimers
 
 What is a disclaimer?
 
@@ -21,7 +23,7 @@ Disclaimers may be added either
 1. Before the contents of the original email body (head of the email body) or
 2. After the contents of the original email body (end of the email body).
 
-### [Disclaimer styles](/docs/mdemail/operating/recipient-guide#disclaimer-styles)
+### Disclaimer styles
 
 Disclaimers may come in the following styles with the following meaning:
 
@@ -35,9 +37,9 @@ Text-only emails (emails that are viewed in a text-only email client or emails w
 
 For these emails Email Gateway Security will add plain text disclaimers with no formatting.
 
-For further details about disclaimers see [Disclaimers](/docs/mdemail/configuration/disclaimers).
+For further details about disclaimers see [Disclaimers](/configuration/disclaimers).
 
-## [Redirected hyperlinks](/docs/mdemail/operating/recipient-guide#redirected-hyperlinks)
+## Redirected hyperlinks
 
 Why need hyperlinks to be redirected?
 
@@ -47,9 +49,9 @@ MetaDefender Email Gateway Security checks the reputation of each link at the ti
 
 If the URL is detected by the reputation sources, then a block page is displayed to warn the user about the potential risks:
 
-For details see [Safe URL Redirect](https://docs.opswat.com/mdcloud/operation/safe-url-redirect) and [How anti-spam and anti-phishing works?](/docs/mdemail/operating/how-anti-spam-and-anti-phishing-works-).
+For details see [Safe URL Redirect](https://docs.opswat.com/mdcloud/operation/safe-url-redirect) and [How anti-spam and anti-phishing works?](/operating/how-anti-spam-and-anti-phishing-works-).
 
-## [Sanitized hyperlinks](/docs/mdemail/operating/recipient-guide#sanitized-hyperlinks)
+## Sanitized hyperlinks
 
 Why need hyperlinks to be sanitized?
 
@@ -73,7 +75,7 @@ For example, when sending this as the original email:
 
 After sanitizing hyperlink the recipient will receive the following (note that the hyperlink labels are completely different from the actual URL):
 
-## [Redacted data](/docs/mdemail/operating/recipient-guide#redacted-data)
+## Redacted data
 
 Why sensitive data needs to be redacted?
 
@@ -89,7 +91,7 @@ Email Gateway Security can redact sensitive data in:
 
 For details see [Redact sensitive information](https://docs.opswat.com/mdcore/proactive-dlp/redact-sensitive-information).
 
-## [Notification emails](/docs/mdemail/operating/recipient-guide#notification-emails)
+## Notification emails
 
 What is a notification email?
 
@@ -109,7 +111,7 @@ The color codes of the boxes are the following:
 - Yellow: non-blocking problem occurred during processing (example the *Proactive DLP* block below)
 - Green: no problem found, or resolvable violations found during processing (example the *Metascan* block below)
 
-## [Rescan emails with encrypted attachments](/docs/mdemail/operating/recipient-guide#rescan-emails-with-encrypted-attachments)
+## Rescan emails with encrypted attachments
 
 What are encrypted attachments?
 
@@ -132,7 +134,7 @@ Unsupported file types
 
 Encrypted attachments of unsupported file types can not be processed and will remain blocked by Email Gateway Security.
 
-### [Rescan process](/docs/mdemail/operating/recipient-guide#rescan-process)
+### Rescan process
 
 Who knows the password?
 
@@ -147,18 +149,19 @@ If the recipient does not know the password then there is no point in delivering
 
 5. For attachments requiring multiple passwords (e.g. encrypted zip archives containing encrypted doc files) multiple passwords can be entered in the password box. After each password, hit the Enter key on the keyboard so that you can start writing the next password.
 
-6. When the rescan fails (wrong password for example) the user is notified by a message in a red box.
+6. When the rescan fails (wrong password for example) the user is notified by a message in a red box. If a password was incorrect or missing, the message can also list the attachments that could not be decrypted. This way the user knows which passwords to check. Whether this list is shown depends on the settings of the organization.
+
 7. When the rescan succeeds the user is informed by a message in a green box.
 
-For further details about password protected attachments and rescanning them see [Password protected attachments](/docs/mdemail/operating/password-protected-attachments).
+For further details about password protected attachments and rescanning them see [Password protected attachments](/operating/password-protected-attachments).
 
-## [Quarantine reports](/docs/mdemail/operating/recipient-guide#quarantine-reports)
+## Quarantine reports
 
 What are quarantine reports?
 
 Quarantine reports are digest emails about the emails that got quarantined by Email Gateway Security since the last quarantine report.
 
-### [Quarantined emails](/docs/mdemail/operating/recipient-guide#quarantined-emails)
+### Quarantined emails
 
 Email Gateway Security quarantines:
 
@@ -172,7 +175,7 @@ Email Gateway Security quarantines:
    6. Emails with encrypted attachments.
 2. Emails with disarmed and reconstructed contents.
 
-### [Quarantine report emails](/docs/mdemail/operating/recipient-guide#quarantine-report-emails)
+### Quarantine report emails
 
 Email Gateway Security sends a list of emails of the recipient, that have been quarantined since the last report (if this is the first quarantine report, then the list contains all quarantined emails of the recipient) in a quarantine report email.
 
@@ -188,4 +191,4 @@ Risk of malware outbreak
 
 Users can release potentially malicious emails from the quarantine using *Deliver quarantined email* action. For this reason this action is usually not enabled for recipients.
 
-For further details about quarantine reports see [Quarantine reports](/docs/mdemail/operating/quarantine-reports).
+For further details about quarantine reports see [Quarantine reports](/operating/quarantine-reports).

@@ -10,9 +10,9 @@ Info
 
 MetaDefender ICAP Server's ICAP service is listening on port 1344 by default.
 
-For further details about integrating MetaDefender ICAP Server with various ICAP clients see [4.4 Web Proxy Integrations](/docs/mdicap/v5.16.2/integrations/integrations) and [4.5 Other Integration](/docs/mdicap/v5.16.2/integrations/integrations).
+For further details about integrating MetaDefender ICAP Server with various ICAP clients see [4.4 Web Proxy Integrations](/integrations/integrations) and [4.5 Other Integration](/integrations/integrations).
 
-## [Example](/docs/mdicap/v5.16.2/configuration/web-traffic-redirection#example)
+## Example
 
 In case of Squid proxy installed on the same machine as ICAP Server the following configuration must be appended to the squid.conf file:
 

@@ -2,7 +2,7 @@
 
 # Device Details v2.1
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | API version | 2.1 |
 | --- | --- |
@@ -15,10 +15,10 @@ View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude abou
 
 Use to fetch device details by ID or MAC address.
 
-## [API URL](/docs/cm/developer-guidelines/device-details-v2-1#api-url)
+## API URL
 
 https://gears.opswat.com/o/api/v2.1/devices/:value
-## [Request Parameters](/docs/cm/developer-guidelines/device-details-v2-1#request-parameters)
+## Request Parameters
 
 | Key | Datatype | Parameter Type | Required | Description | Default |
 | --- | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ https://gears.opswat.com/o/api/v2.1/devices/:value
 | value | string | URL | Yes | The Device ID or MAC Address of a device you want to fetch information. |  |
 | opt | int | URL | Optional | Type of the given value in the URL.  0 - the given value is HWID. 1 - the given value is MAC Address | 0 |
 
-## [Response HTTP Code](/docs/cm/developer-guidelines/device-details-v2-1#response-http-code)
+## Response HTTP Code
 
 | HTTP Code | Description |
 | --- | --- |
@@ -34,7 +34,7 @@ https://gears.opswat.com/o/api/v2.1/devices/:value
 | 401 | Unauthorized. Your access_token is invalid or expired |
 | 404 | Not found |
 
-## [Response Parameters](/docs/cm/developer-guidelines/device-details-v2-1#response-parameters)
+## Response Parameters
 
 | Key | Datatype | Description |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ https://gears.opswat.com/o/api/v2.1/devices/:value
 | infections.total_engines | int | number of engines scanned a file |
 | infections.last_report | string | the timestamp in GMT format when agent reported threat log from local anti-malware product |
 
-## [Example](/docs/cm/developer-guidelines/device-details-v2-1#example)
+## Example
 
 **Example Request**
 

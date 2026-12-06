@@ -12,7 +12,7 @@ Since each programming language has its declaration files for the libraries bein
 | Python | Pipfile.lock, poetry.lock, requirements*.txt, METADATA, PKG-INFO  setup.py, pyproject.toml, version.py | .whl, .tar.gz (metadata read from the archive), .egg, .zip |
 | PHP | composer.lock, composer.json | .zip |
 | Node.js | package.json, package-lock.json, yarn.lock, pnpm-lock.yaml | .tgz |
-| TypeScript / CoffeeScript | package.json, package-lock.json, yarn.lock, pnpm-lock.yaml |  |
+| TypeScript / CoffeeScript | package.json, package-lock.json, yarn.lock, pnpm-lock.yaml,bower.json, npm-shrinkwrap.json |  |
 | Java | pom.xml, pom.properties, build.gradle(.kts), settings.gradle(.kts), gradle.lockfile, libs.versions.toml | .jar, .zip, .tar.gz, source archives (src.zip, sources.zip, src.tar.gz, sources.tar.gz |
 | Kotlin / Groovy | build.gradle(.kts), settings.gradle(.kts), gradle.lockfile, libs.versions.toml, pom.xml | .jar |
 | Scala / Clojure | pom.xml | .jar |
@@ -25,3 +25,5 @@ Since each programming language has its declaration files for the libraries bein
 | C/C++ | vcpkg.json, conan.lock | .exe, .dll |
 | Julia | [Pp]roject.toml, [Mm]anifest.toml |  |
 | R | renv.lock |  |
+| APEX(Salesforce) | sfdx-project.json |  |
+| GITHUB ACTIONS | *.yml |  |

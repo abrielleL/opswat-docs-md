@@ -2,7 +2,8 @@
 
 # Email History
 
-## [Overview](/docs/mdemail/operating/email-history#overview)
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## Overview
 
 **Audit > Email History** shows information about processing details and email related events in the system.
 
@@ -29,31 +30,32 @@ Such cases are:
 - Notifications for blocked emails
 - Email alerts
 - Quarantine reports
-### [Search](/docs/mdemail/operating/email-history#search)
+### Search
 
-On the Email history list you can search for (marked red in the image below) the *Date*, Malware scan verdict, Phishing / Spam verdict, *Status*, *Sender*, *Recipient*, *Rule*, *Subject* , *Message-ID*, and *Rule direction* (for *Rule direction* see [Configuration/Policy](/docs/mdemail/configuration/policy)).
+Use the search box above the list to find emails by sender, recipients, subject or message ID. To narrow the list by other fields, click **Filter** next to the search box. See *Filtering* below.
 
-### [Filtering](/docs/mdemail/operating/email-history#filtering)
+### Filtering
 
-The list of emails can be filtered by the:
+Click **Filter** next to the search box to open the filter panel. The list of emails can be filtered by the:
 
 1. Date,
 2. Security Rule (that processed the email),
 3. Sender,
 4. Recipient,
-5. Subject,
-6. Status,
-7. Classifications,
+5. Sender SMTP server IP address,
+6. Subject,
+7. Status,
 8. Scan verdict,
 9. Phishing/Spam verdict (see the *Phishing/Spam verdict* section below),
 10. Whether the email has attachments or not,
 11. Rule priority,
-12. Classifications (see [Operating/Email classifications](/docs/mdemail/operating/email-classifications)) and
-13. Tags (see [Operating/Email tags](/docs/mdemail/operating/email-tags)).
+12. Classifications (see [Operating/Email classifications](/operating/email-classifications)),
+13. Tags (see [Operating/Email tags](/operating/email-tags)) and
+14. Instances: the Email Gateway Security instance that processed the email last (see *List verbosity* below).
 
 Multiple values
 
-For the **status**, **classifications, phishing/spam verdict** and **tags** filters multiple values can be specified.
+For the **security rule**, **status**, **classifications**, **phishing/spam verdict**, **tags** and **instances** filters, multiple values can be specified.
 
 Time window
 
@@ -63,7 +65,7 @@ Visible Security Rules
 
 The filter displays the Security Rules that are currently defined in the system and that are not disabled.
 
-## [List verbosity](/docs/mdemail/operating/email-history#list-verbosity)
+## List verbosity
 
 The Email history list supports three verbosity views:
 
@@ -73,11 +75,31 @@ The Email history list supports three verbosity views:
 
 Each level shows more details of an email but can show less entries at once.
 
-### [Email details](/docs/mdemail/operating/email-history#email-details)
+In the *Detailed view*, each entry also shows the name of the Email Gateway Security instance that processed the email last, after a server icon. Until an instance starts to process the email, it is the instance that received the email. When an instance starts to process the email, also for a retry, the name changes to that instance. For a *Failed* email, it is the instance of the last attempt. The *Instance* field of the email details shows the same value.
+
+### Email details
 
 Clicking an Email history list entry displays public details about the processing of the specific email.
 
-#### [Malware scan details](/docs/mdemail/operating/email-history#malware-scan-details)
+#### Message ID
+
+The *Message ID* field shows the value of the Message-ID email header. This header identifies the email. It is not the email ID that Email Gateway Security uses.
+
+When an email leaves the quarantine (release, forward or rescan), Email Gateway Security creates a copy of the email. By default, it adds a random number of up to 10 digits and a hyphen in front of the Message-ID value of the copy, for example `1234567890-abc123@mail.example.com`. Each copy gets a new random number. If the email has no Message-ID header, the copy gets a new Message-ID.
+
+For these copies the email details can show two more fields. Each field is shown only when its value is different from *Message ID*:
+
+| Field | *Keep original Message-ID* off | *Keep original Message-ID* on |
+| --- | --- | --- |
+| *Message ID* | The prefixed value. This value is delivered | The prefixed value. It is kept for logging only and it is not delivered |
+| *Original Message ID* | The value that the email had when it arrived | The value that the email had when it arrived |
+| *Delivered Message ID* | Not shown, because it is the same as *Message ID* | The original value, without the prefix |
+
+For details see [Keep original Message-ID](/configuration/settings#keep-original-message-id).
+
+When address rewrite changes the Message-ID (the *Message-ID header* item of the rewrite scope), *Delivered Message ID* shows the rewritten value. The search also finds the email by this value. For details see [Address rewrite](/configuration/address-rewrite#rewrite-scope).
+
+#### Malware scan details
 
 Under the *Malware scan verdict* block links point to the scan details on the MetaDefender Core or MetaDefender Cloud instance where the actual scanning took place.
 
@@ -97,11 +119,12 @@ For both the hash lookup and the scan results, clicking the  (dropdown) symbol n
 
 File name mismatch
 
-File names may differ even if file contents –and as so file hashes– are the same.
+The file name in Email Gateway Security and the file name in the scan details on MetaDefender Core or MetaDefender Cloud can be different:
 
-This may cause file names not matching (in the examples below: *cyberscape/CYBERscape.pdf* in Email Gateway Security but *meeting minutes/CYBERscape.pdf* in Core) in the email and in the scan details on MetaDefender Core / Cloud.
+- Email Gateway Security shows each file with the email subject in front of the file name, for example *meeting minutes/CYBERscape.pdf*. MetaDefender Core receives only the file name, for example *CYBERscape.pdf*. MetaDefender Cloud receives the email subject and the file name
+- With hash lookup, the result comes from an earlier scan of a file with the same content. That file may have had another name. On MetaDefender Cloud, it may also have come in an email with another subject
 
-This can be addressed using the *Force scan on mismatch* option in the hash lookup configuration. For further details see the *Hash lookup* subsection in [Configuration/Policy/Scan](/docs/mdemail/configuration/policy#scan).
+To scan the file again in these cases, use the *Force scan on mismatch* option of hash lookup. For details see the *Hash lookup* subsection in [Configuration/Policy/Scan](/configuration/policy#scan).
 
 Broken scan details links
 
@@ -111,44 +134,44 @@ The scan details links utilize the Core address as specified under **Settings > 
 
 Core and Email Gateway Security are installed on the same machine and Core is referenced with the URI <http://127.0.0.1:8008> on Email Gateway Security. If Email Gateway Security's web management console is browsed from any other machine, then (most probably) the scan details links will be broken.
 
-For details see [Configuration/Server profiles](/docs/mdemail/configuration/server-profiles).
+For details see [Configuration/Server profiles](/configuration/server-profiles).
 
-#### [Classifications](/docs/mdemail/operating/email-history#classifications)
+#### Classifications
 
-To reflect the risk level of a certain email, Email Gateway Security applies classifications. For details see [Operating/Email classifications](/docs/mdemail/operating/email-classifications).
+To reflect the risk level of a certain email, Email Gateway Security applies classifications. For details see [Operating/Email classifications](/operating/email-classifications).
 
-#### [Phishing/Spam verdict](/docs/mdemail/operating/email-history#phishingspam-verdict)
+#### Phishing/Spam verdict
 
 Email Gateway Security's anti-spam and anti-phishing filters can categorize phishing and spam emails based on the content of the email.
 
-For the list of supported categories (verdicts) see [Phishing and spam](/docs/mdemail/operating/phishing-and-spam).
+For the list of supported categories (verdicts) see [Phishing and spam](/operating/phishing-and-spam).
 
-#### [Priority](/docs/mdemail/operating/email-history#priority)
+#### Priority
 
 The priority of the email is displayed in the list and in the *Email details* view. The following icons represent each priority:
 
 1. High: **↑**
 2. Low: **↓**
 
-For details see [Configuration/Policy](/docs/mdemail/configuration/policy).
+For details see [Configuration/Policy](/configuration/policy).
 
-#### [Processing history](/docs/mdemail/operating/email-history#processing-history)
+#### Processing history
 
 The processing history section of the email details contains information about the processing of the email.
 
-### [Cleanup](/docs/mdemail/operating/email-history#cleanup)
+### Cleanup
 
-#### [Scheduled](/docs/mdemail/operating/email-history#scheduled)
+#### Scheduled
 
 Configure scheduled Email History cleanup under **Settings > Data Retention / Email history cleanup schedule**.
 
-#### [On-demand](/docs/mdemail/operating/email-history#on-demand)
+#### On-demand
 
 To clean-up Email History on demand click the icon and select the time window of the cleanup.
 
-## [Operations](/docs/mdemail/operating/email-history#operations)
+## Operations
 
-### [Bulk email operations](/docs/mdemail/operating/email-history#bulk-email-operations)
+### Bulk email operations
 
 Use the checkbox in front of each row to select entries (or use the checkbox in the header row to select all visible items).
 
@@ -170,7 +193,7 @@ Only those operations are available that are applicable to all emails that are s
 
 For example if both *Failed* and *Reprocessing* mails are in the selection, then the *Retry email* function will be available.
 
-#### [Bypass processing emails](/docs/mdemail/operating/email-history#bypass-processing-emails)
+#### Bypass processing emails
 
 Emails can be bypassed using the *Bypass email processing* button or action in Email history. Bypassed emails are pushed immediately to the SMTP delivery queue, skipping scanning.
 
@@ -182,11 +205,11 @@ Intended for emergency situations
 
 Bypassing is intended for emergency situations only and differs from license-based bypass.
 
-Bypassed emails have the dedicated classification: *Ignored* (see [Email classifications](/docs/mdemail/operating/email-classifications)). Bypassing is marked in the processing history.
+Bypassed emails have the dedicated classification: *Ignored* (see [Email classifications](/operating/email-classifications)). Bypassing is marked in the processing history.
 
 Bypasses also create entries in **Audit > Audit Log**. The values in `requested_email_ids` can help to navigate to the emails that were bypassed during the request.
 
-### [Failed and Forbidden emails](/docs/mdemail/operating/email-history#failed-and-forbidden-emails)
+### Failed and Forbidden emails
 
 For emails with status Failed or Forbidden, the following operations are supported:
 
@@ -200,13 +223,13 @@ Emails in Failed and Forbidden statuses are stuck in Email Gateway Security as i
 
 Deleting such emails from the Email History will cause those emails to not exist without the possibility to deliver them later.
 
-### [Add to Trusted senders](/docs/mdemail/operating/email-history#add-to-trusted-senders)
+### Add to Trusted senders
 
 Entries to the *Trusted senders* list can be created directly from the properties of a certain email.
 
-For details see [Trusted senders](/docs/mdemail/configuration/trustedsenders).
+For details see [Trusted senders](/configuration/trustedsenders).
 
-### [Export to CSV](/docs/mdemail/operating/email-history#export-to-csv)
+### Export to CSV
 
 Clicking the **Export to CSV** button will export the history list (according to the actual filter conditions) to a CSV file.
 
@@ -216,7 +239,7 @@ The currently active filter conditions apply to the exported list.
 
 All filtered data gets exported, even if the list expands to multiple pages.
 
-## [Differentiating forked emails](/docs/mdemail/operating/email-history#differentiating-forked-emails)
+## Differentiating forked emails
 
 In some cases there are seemingly duplicate entries in Email history. Such cases are when an email is:
 
@@ -232,43 +255,43 @@ These cases are marked in Email history with the following icons in the history 
 |  | Forwarded from quarantine |
 |  | Delivered for external quarantining |
 
-## [Processing status values](/docs/mdemail/operating/email-history#processing-status-values)
+## Processing status values
 
-### [Workflow statuses](/docs/mdemail/operating/email-history#workflow-statuses)
+### Workflow statuses
 
 Emails with statuses listed below are progressing through the MetaDefender Email Gateway Security workflow.
 
-#### [Pending](/docs/mdemail/operating/email-history#pending)
+#### Pending
 
 Email is queued waiting to be processed.
 
-#### [Processing](/docs/mdemail/operating/email-history#processing)
+#### Processing
 
 Email is currently being processed.
 
-#### [Sending](/docs/mdemail/operating/email-history#sending)
+#### Sending
 
 Email has been processed and is being delivered to the SMTP relay server.
 
-#### [Completed](/docs/mdemail/operating/email-history#completed)
+#### Completed
 
 This status is deprecated since 4.4.0. It was replaced by Sent and Blocked
 
 Email has been successfully processed and sent forward or blocked.
 
-#### [Sent](/docs/mdemail/operating/email-history#sent)
+#### Sent
 
 Email has been successfully processed and forwarded.
 
-#### [Blocked](/docs/mdemail/operating/email-history#blocked)
+#### Blocked
 
 Email has been blocked.
 
-### [Temporary failure statuses](/docs/mdemail/operating/email-history#temporary-failure-statuses)
+### Temporary failure statuses
 
 Emails with statuses listed below are in automatic retry sequence.
 
-#### [Reprocessing](/docs/mdemail/operating/email-history#reprocessing)
+#### Reprocessing
 
 MetaDefender Email Gateway Security has failed to process the email and it is currently pending a retry.
 
@@ -279,49 +302,49 @@ MetaDefender Email Gateway Security has failed to process the email and it is cu
 
 - Enable archive handling is not enabled for the rules on MetaDefender Core (that are defined in the Core server policies that are in use by the rules on MetaDefender Email Gateway Security)
 
-#### [Resending](/docs/mdemail/operating/email-history#resending)
+#### Resending
 
 MetaDefender Email Gateway Security has failed to forward the email to the SMTP relay server and is currently pending retry.
 
-#### [**Possible causes**](/docs/mdemail/operating/email-history#possible-causes)
+#### **Possible causes**
 
 - SMTP relay server down/not responding
 - SMTP relay server rejects the email
 
-### [Permanent failure statuses](/docs/mdemail/operating/email-history#permanent-failure-statuses)
+### Permanent failure statuses
 
 Emails with statuses listed below require user interaction, since retry sequence is exhausted.
 
-#### [Failed](/docs/mdemail/operating/email-history#failed)
+#### Failed
 
 Email has exceeded the retry count and cannot be processed/delivered.
 
 **Possible causes**
 
-- Exhausted temporary processing failures (see [Configuration/Settings](/docs/mdemail/configuration/settings)) lead to this permanent failure status.
+- Exhausted temporary processing failures (see [Configuration/Settings](/configuration/settings)) lead to this permanent failure status.
 
-#### [**Possible actions**](/docs/mdemail/operating/email-history#possible-actions)
+#### **Possible actions**
 
 - Manually retry/delete email from the MetaDefender Email Gateway Security web interface.
 
-#### [Forbidden](/docs/mdemail/operating/email-history#forbidden)
+#### Forbidden
 
 No policy rule is found matching the email and requires manual delivery
 
-#### [**Possible actions**](/docs/mdemail/operating/email-history#possible-actions)
+#### **Possible actions**
 
 - Manually retry/delete email from the MetaDefender Email Gateway Security web interface.
 
-### [Other statuses](/docs/mdemail/operating/email-history#other-statuses)
+### Other statuses
 
-#### [Quarantined](/docs/mdemail/operating/email-history#quarantined)
+#### Quarantined
 
 Email is located in quarantine.
 
-#### [**Possible actions**](/docs/mdemail/operating/email-history#possible-actions)
+#### **Possible actions**
 
 - Manually deliver/delete/forward email from the MetaDefender Email Gateway Security web interface.
 
-#### [Deleted](/docs/mdemail/operating/email-history#deleted)
+#### Deleted
 
 Emails with this status has been manually deleted by a user.

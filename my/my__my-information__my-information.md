@@ -8,8 +8,6 @@
 
 The **My Information** feature in the My OPSWAT Portal allows users to manage their personal details, preferences, security settings, and organizational affiliations.
 
-![](https://uploads.developerhub.io/prod/JYvy/f6wmak1hqcou5rgx7qt5vxd57y73gyie3l208t1w43mhf9vhgpwyjbjpfzj5vrp5.png)
-
 ## Key Components
 
 ### 1. Personal Information
@@ -35,3 +33,7 @@ Set up Multi-Factor Authentication (MFA), change your password, and enhance acco
 View available organizations you're eligible to request joining.
 
 👉 [See matching organizations](https://www.opswat.com/docs/my/my-information/organizations#available-organizations)
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

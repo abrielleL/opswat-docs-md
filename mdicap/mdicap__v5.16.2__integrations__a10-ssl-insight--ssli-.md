@@ -6,9 +6,9 @@ View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect 
 
 Using A10’s [Thunder SSLi](https://www.a10networks.com/products/thunder-ssli-resources/) together with MetaDefender ICAP Server will help you scan your HTTP and decrypt SSL/TLS traffic flows for threats using all of the engines in MetaDefender Core. This guide describes the basic steps to get MetaDefender ICAP Server working with your A10 Thunder SSLi.
 
-## Sample Deployment Diagram
+## [Sample Deployment Diagram](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#sample-deployment-diagram)
 
-## System Requirements
+## [System Requirements](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#system-requirements)
 
 The following systems are required to set up MetaDefender ICAP Server with an A10 Thunder SSLi
 
@@ -16,17 +16,17 @@ The following systems are required to set up MetaDefender ICAP Server with an A1
 - MetaDefender ICAP Server
 - MetaDefender Core
 
-## Configuring MetaDefender ICAP Server
+## [Configuring MetaDefender ICAP Server](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#configuring-metadefender-icap-server)
 
 For installation and configuration quick guidelines see: 1. Quick Start with MetaDefender ICAP Server.
 
-For detailed instructions see: 2. Installing or Upgrading MetaDefender ICAP Server and: [3. Configuring MetaDefender ICAP Server](/configuration/metadefender-icap-server-configuration).
+For detailed instructions see: 2. Installing or Upgrading MetaDefender ICAP Server and: [3. Configuring MetaDefender ICAP Server](/docs/mdicap/v5.16.2/configuration/metadefender-icap-server-configuration).
 
-### Note on MetaDefender ICAP Server Licensing
+### [Note on MetaDefender ICAP Server Licensing](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#note-on-metadefender-icap-server-licensing)
 
-MetaDefender ICAP Server must have a valid license to function correctly. For license configuration details see [2.4. MetaDefender ICAP Server Licensing](/installation/metadefender-icap-server-licensing).
+MetaDefender ICAP Server must have a valid license to function correctly. For license configuration details see [2.4. MetaDefender ICAP Server Licensing](/docs/mdicap/v5.16.2/installation/metadefender-icap-server-licensing).
 
-## Configuring A10 Thunder SSLi
+## [Configuring A10 Thunder SSLi](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#configuring-a10-thunder-ssli)
 
 The steps below describe the minimum configuration required for MetaDefender ICAP Server integration with A10 Thunder SSLi and was created based on ACOS 4.1.4_GR1-P2.
 
@@ -72,6 +72,6 @@ The steps below describe the minimum configuration required for MetaDefender ICA
 
 24. Configurations will take a few seconds and a popup will indicate if the configuration was successful.
 
-## Testing the configuration
+## [Testing the configuration](/docs/mdicap/v5.16.2/integrations/a10-ssl-insight--ssli-#testing-the-configuration)
 
 To check that you configuration is working as expected try to download an Eicar test file over HTTPS [here](https://secure.eicar.org/eicar.com). If everything was set up properly you should see a blocking page similar to this:

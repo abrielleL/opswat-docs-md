@@ -3,6 +3,93 @@
 # Metascan release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+### [V 4.3.2](/docs/mdcore/release-notes/metascan-release-notes#v-432)
+
+Release date: 12/3/2026
+
+- Upgrade Xcitium Linux SDK to 6.2.385560.205
+
+- Upgrade ClamAV Linux SDK to 1.4.7
+
+  - Multiple CVE related vulnerabilities fixed
+  - Fixed `clamd` shutdown cleanup
+
+- Upgrade ClamAV Linux updater
+- Upgrade ClamAV Windows SDK to 1.4.7
+
+  - Multiple CVE related vulnerabilities fixed
+  - Fixed `clamd` shutdown cleanup
+
+- Upgrade ClamAV Windows updater
+- Upgrade Varist Linux SDK to 6.6.3
+
+  - New file format analysis support
+  - Improved PE file analysis
+  - Improved Inno Setup parsing
+  - Improved BMP and DICOM scanning
+
+- Upgrade Varist Windows SDK to 6.6.3
+
+  - New file format analysis support
+  - Improved PE file analysis
+  - Improved Inno Setup parsing
+  - Improved BMP and DICOM scanning
+
+### [V 4.3.1](/docs/mdcore/release-notes/metascan-release-notes#v-431)
+
+Release date: 12/2/2026
+
+- Upgrade Gridinsoft Windows SDK to 1.0.262
+- Upgrade Gridinsoft Windows updater
+- Engine update for Systweak - Windows
+- Upgrade Aurora Linux updater
+- Upgrade Aurora Windows updater
+- Upgrade BKAV Windows updater
+- Upgrade BKAV Linux updater
+- Upgrade CMC Linux updater
+- Upgrade CMC Windows updater
+- Upgrade Emsisoft Windows updater
+- Upgrade ESET Windows updater
+- Upgrade NETGATE Windows updater
+- Upgrade OPSWAT Predictive Alin AI Linux updater
+- Upgrade OPSWAT Predictive Alin AI Windows updater
+- Upgrade Scrutiny Windows updater
+- Upgrade Systweak Windows updater
+- Upgrade Webroot Linux updater
+- Upgrade Webroot Windows updater
+- Upgrade Xvirus Anti-Malware Linux updater
+- Upgrade Xvirus Anti-Malware Windows updater
+- Engine update for Microsoft Defender - Windows
+
+  - Advanced error reporting
+- Engine update for Bitdefender - Windows
+- Upgrade ESET Linux SDK to 1.6.0.0
+
+  - Simplified master boot record (MBR) scanning
+  - Improved handling of allocation failures throughout the C API
+
+- Upgrade ESET Linux updater
+
+- Upgrade ESET Windows SDK to 1.6.0.0
+
+  - Simplified master boot record (MBR) scanning
+  - Improved handling of allocation failures throughout the C API
+
+- Upgrade ESET Windows updater
+- Engine update for Xvirus Anti-Malware - Linux
+
+- Xvirus integration migrated to Rust
+
+- Upgrade Xvirus Anti-Malware Linux updater
+
+  - Migrated to Rust
+- Engine update for Xvirus Anti-Malware - Windows
+
+  - Xvirus integration migrated to Rust
+- Upgrade Xvirus Anti-Malware Windows updater
+
+  - Migrated to Rust
+
 ### [V 4.3.0](/docs/mdcore/release-notes/metascan-release-notes#v-430)
 
 Release date: 11/19/2026

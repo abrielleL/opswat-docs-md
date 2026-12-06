@@ -42,7 +42,7 @@ When Conditional Access is disabled, all user access is allowed.
 
 ## **How to create a policy**
 
-![](https://uploads.developerhub.io/prod/JYvy/ieuzwke2gxfjvfp7zr7emww9w7uus3eo2g73gws48y11b0myee2locm0scyt8hio.png)
+![](https://uploads.developerhub.io/prod/JYvy/1ugjttsbsmhijlmj0knh857pt637zpflmb9mseljvpvsav52e3t024s1vx8hol52.png)
 
 1. In the **Conditional Access** section, select **Create policy**.
 2. Enter a **Name** (unique within your organization) and an optional **Description**.
@@ -62,7 +62,7 @@ A new policy is added to the top of the list. You can then adjust its position b
 
 ## **The built-in default rule**
 
-![](https://uploads.developerhub.io/prod/JYvy/219k3monks2x9090fkvvv7wzziif2cbgtdhuq3d6ke5zvbgov3guj558rw5m8du4.png)
+![](https://uploads.developerhub.io/prod/JYvy/723f5umnamnvnnqeey2x4c1g9awurci7efbxk05gh8cv10ua0lxkmvbizm8rfja1.png)
 
 Every organization has a built-in **Allow All** rule that cannot be deleted. You can update its name, description, and type, but not its network condition. By default it uses:
 
@@ -107,3 +107,7 @@ Each access attempt is recorded with its access status, source IP address, and t
 
 - [Event History](https://www.opswat.com/docs/my/my-organization/event-history) - review the full audit log of organization events
 - [Users and Roles](https://www.opswat.com/docs/my/my-organization/single-organization#role-management-in-a-single-organization) - assign the permissions needed to manage Conditional Access
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

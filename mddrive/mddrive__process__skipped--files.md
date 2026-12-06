@@ -2,7 +2,7 @@
 
 # Skipped Files in Results
 
-[Manually Skipped Files](https://app.developerhub.io/metadefender-drive/v4.4.9/process/processing-your-device-with-metadefender-drive#manually-skip-files-during-scan)
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Files can be skipped during a scan for multiple reasons.
 
@@ -14,8 +14,8 @@ You can find a list of the skipped files under the **Skipped Files** tab:
 
 To determine the reason for skipping files, click any of the skipped items to check the details on why the file was skipped. Here are some examples:
 
-[File Size Exceeded Scan Limit](/docs/mddrive/knowledge-base/exceeded-maximum-size-permitted)
+[File Size Exceeded Scan Limit](/docs/mddrive/knowledge-base/exceeded-maximum-size-permitted): the details include the file's SHA256.
 
-[Manually Skipped Files](https://app.developerhub.io/metadefender-drive/v4.4.9/process/processing-your-device-with-metadefender-drive#manually-skip-files-during-scan)
+[Manually Skip Files](https://www.opswat.com/docs/mddrive/process/processing-your-device-with-metadefender-drive-bare-metal#manually-skip-files-during-scan)
 
 [Skip By Hash](/docs/mddrive/configuration/preferences-----skip-by-hash)

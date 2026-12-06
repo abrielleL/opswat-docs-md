@@ -32,7 +32,7 @@ Once the profile is enrolled, **Centralized Profile Settings** shows the assigne
 | **Assigned Approver** | The approver's name. It cannot be changed. |
 | **Show QR Code** | Shows the QR code and the key for the authenticator app. |
 | **Show 6-Digit Code** | Shows the current 6-digit code. |
-| **Unenroll** | Removes the profile. See [Unenrolling from OPSWAT Central Management](/docs/mddrive/configuration/centralized-scanning-profile-unenroll-from-central-management). |
+| **Unenroll** | Removes the profile. See [Centralized Scanning Profile - Unenrolling from OPSWAT Central Management](/docs/mddrive/configuration/centralized-scanning-profile-unenroll-from-ocm) |
 | **Close** | Closes the dialog. |
 
 ## [Add the drive to an authenticator app](/docs/mddrive/configuration/centralized-scanning-profile-provision-from-ocm#add-the-drive-to-an-authenticator-app)

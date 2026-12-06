@@ -2,7 +2,7 @@
 
 # Processing History
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The **Processing History** page, located under the **Events And History** submenu, contains the scanning history of all MetaDefender Core instances under the management of OPSWAT Central Management.
 

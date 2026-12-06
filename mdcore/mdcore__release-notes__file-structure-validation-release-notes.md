@@ -3,6 +3,15 @@
 # File Structure Validation release notes
 
 View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+## [v2.1.4](/docs/mdcore/release-notes/file-structure-validation-release-notes#v214)
+
+Release date: 12/2/2026
+
+- Supported syntactic validation for CFF, CFG, and INF formats.
+- Supported returning external videos and macro sheets as analyzed objects in Office OOXML files.
+- Improved performance of Office CFB (DOC, XLS, PPT) analysis by removing duplicate object copies and unnecessary temp-directory writes.
+- Fixed embedded objects extracted from RTF being wrapped in an OLE Compound File structure instead of returned as raw data.
+
 ## [v2.1.3](/docs/mdcore/release-notes/file-structure-validation-release-notes#v213)
 
 Release date: 11/18/2026
@@ -16,7 +25,6 @@ Release date: 11/18/2026
 
   - ActiveX controls and VSTO macro objects in Office Open XML and legacy Office files.
   - DDE objects in legacy Office files.
-
 - Extracted analyzed objects from RTF files, including images, hyperlinks, DDE, embedded objects, embedded fonts, and metadata.
 - Supported detection of stacked polyglot files for the DICOM format.
 

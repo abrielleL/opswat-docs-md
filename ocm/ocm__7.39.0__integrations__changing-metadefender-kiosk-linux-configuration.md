@@ -2,7 +2,7 @@
 
 # Changing MetaDefender Kiosk Linux Configuration
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The following guideline describes how to change the configuration of a MetaDefender Kiosk Linux instance remotely.
 

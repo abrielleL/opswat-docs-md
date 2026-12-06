@@ -2,7 +2,7 @@
 
 # OPSWAT Central Management cannot start due to port conflict issues
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 | Term | Detail |
 | --- | --- |
@@ -60,7 +60,7 @@ Find the configuration entry containing the current port used by Mongodb and edi
 net:
 port: 27017
 
-**Nginx port (9000)** Port 9000 is already supported to be configurable prior to version 7.10. [Please follow the guide here.](/docs/ocm/configuration/port-configuration)
+**Nginx port (9000)** Port 9000 is already supported to be configurable prior to version 7.10. [Please follow the guide here.](/configuration/port-configuration)
 
 **Up port (9026 by default):**
 

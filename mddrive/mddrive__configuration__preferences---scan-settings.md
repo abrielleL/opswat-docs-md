@@ -2,40 +2,45 @@
 
 # Preferences → Scan Settings
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-MetaDefender Drive enables users to adjust general scan settings, including the **file size** and **scan timeout**. To adjust these settings, navigate to **Settings** → **Preferences** → **Scan Settings** page, and click **Edit Settings.**
-
-The available settings in the **Scan Settings** window are:
+General scan settings, such as **file size** and **scan timeout**: go to **Settings** → **Preferences** → **Scan Settings** and click **Edit Settings.**
 
 - **Max File Size to scan** [in megabytes]:
 
-  - The default maximum size of a single file per scan is set to 200MB.
-  - The maximum file size per scan depends on the available space of the MetaDefender Drive.
+  - Default: 200 MB per file.
+  - The upper limit depends on the Drive's free space.
 - **Max Minutes to Scan a File** [in minutes]
 - **Max Minutes per Engine to Scan a File** [in minutes]
 - **Enable Differential Scan**
 
-  - **Unchecked** [Disabled ]:
-
-    - **Differential Scan** is not activated.
-    - No hash database is recorded after each scan.
-    - If **Differential Scan** was enabled before, after disabling, all of the scan history (and the stored hashes will be wiped.
-    - The File Integrity Check works as usual when a baseline for a scan is set.
-  - **Checked** [Enabled]:
-  - - **Differential Scan** is activated.
-    - Hashes database will be recorded and accumulated after each scan so that in the next scans any existing hash that are valid within the set "Baseline Hash Valid Period" will be skipped, resulting in a faster scan.
+  - **Unchecked**: no hash database is recorded. Turning it off wipes the scan history and stored hashes. File Integrity Check still works when a baseline is set.
+  - **Checked**: hashes are recorded after each scan; later scans skip files whose hash is still valid within **Baseline Hash Valid Period**, so they run faster.
 
 Baseline Hash Valid Period (in days)
 
-- This value only allow 3 days on the MetaDefender Drive 64 GB and 365 days for MetaDefender Drive 2 (1TB)
-- Baseline hashes are not backed up when upgrading or re-flashing
+- Max 3 days on MetaDefender Drive 64 GB, 365 days on MetaDefender Drive 2 (1 TB).
 
-For more details about how to use **Differential Scan**, please refer to the [Speeding Up Scans with Differential Scan](/knowledge-base/speeding-up-scans-with-differential-scan) page.
+  Baseline Hash Valid Period
+- Baseline hashes are not kept when upgrading or re-flashing.
+
+How to use it: [Speeding Up Scans with Differential Scan](/docs/mddrive/knowledge-base/speeding-up-scans-with-differential-scan) .
 
 - **Enable Operator Skip Files**
 
-  - **Unchecked** [Disabled]: Operators WILL NOTbe able to skip files during scan
-  - **Checked** [Enabled]: Operators WILL be able to skip files during scan
+  - **Checked**: Operators can skip files during a scan (off by default).
 
-For more details on using the **Skip Files** option, please refer to the [Configure MetaDefender Drive and Perform Pre-Boot Scans](/process/processing-your-device-with-metadefender-drive) page.
+    Operator skip reasons
+
+Using **Skip Files**: [Configure MetaDefender Drive and Perform Pre-Boot Scans](/docs/mddrive/process/processing-your-device-with-metadefender-drive-bare-metal) .
+
+- **Restart Engines That Exhaust Memory During a Scan** (checked by default)
+
+  - **Checked**: on low memory, the scan pauses, the engine restarts, the scan resumes. See [Engines During a Scan](/docs/mddrive/getting-started/engines-technologies-statuses).
+  - **Unchecked**: engines are not watched during a scan; **Stop Unstable Engines During a Scan** is cleared and disabled too.
+- **Stop Unstable Engines During a Scan** (unchecked by default)
+
+  - **Checked**: an engine that crashes or runs out of memory three times in the same scan is stopped for the rest of the scan; the remaining files are scanned without it. The last remaining engine is never stopped.
+- Both settings are locked when Central Management manages the drive's settings.
+
+Scan Settings

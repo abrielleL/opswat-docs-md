@@ -2,13 +2,25 @@
 
 # Installation
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool Upgrade
+
 To upgrade the product from a previous -supported- product *release* to the current release (e.g. from 6.0.0 to 6.1.0), simply run the installer of the current release. The installation process will take care of upgrading the product and migrating all data.
 
 To upgrade from an earlier product *version* to the current release (e.g. form 5.7.6 to 6.1.0), a migration process may need to be performed. For details see [Migration](/docs/mdemail/installation/migration).
 
+Upgrade: database version notification
+
+From release 6.4.4, Email Gateway Security uses PostgreSQL 18. If the database runs on an earlier PostgreSQL version, the installer shows a notification. The installation continues, and Email Gateway Security continues to operate on the existing database.
+
+- **Embedded database:** the notification is on the *Ready to Install* dialog: *Your EGS instance is running PostgreSQL 14, which is no longer supported. The product will keep working, but you should upgrade to PostgreSQL 18 using Upgrade-EmbeddedDatabase.ps1. See the release notes for details.* For details see [Upgrade the embedded database to PostgreSQL 18](/docs/mdemail/installation/upgrade-the-embedded-database-to-postgresql-18)
+- **External database:** for example: *The database server uses PostgreSQL 14.22, which is not supported. EGS continues to operate. Ask your database administrator to upgrade the server to PostgreSQL 18. See the upgrade guide.* For details see [Upgrade an external database to PostgreSQL 18](/docs/mdemail/installation/upgrade-an-external-database-to-postgresql-18)
+
+  - On a new installation, the notification is on the database dialog after *Test Connection*, and on the *Ready to Install* dialog
+  - On an upgrade from a 6.x release, the installer does not show the database dialog. After you click *Install*, it checks the database server and shows the notification in a message box. Click *OK* to continue. If the upgrade stops with *Access is denied*, see [Troubleshooting](/docs/mdemail/installation/upgrade-an-external-database-to-postgresql-18#troubleshooting)
+- **Installation without dialogs (silent or basic user interface):** the installer writes the notification to its log file, and as a warning to the Windows *Application* event log, with the source *Metadefender Email Security*
 Migration from version 5
 
-Migration of data from the old embedded databases of version 5 is supported from release 6.1.0.
+Migration of data from the old embedded databases of version 5 is supported with releases 6.1.0 to 6.4.3. From release 6.4.4, the installer does not upgrade a version 5 system. Upgrade to release 6.4.3 first, and run the migration tool there.
 
 For details see [Migration From MetaDefender Email Gateway Security v5](/docs/mdemail/installation/migration#from-metadefender-email-gateway-security-v5).
 
@@ -45,8 +57,8 @@ Following are the detailed installation steps for MetaDefender Email Gateway Sec
 
 6. Database type.
 
-   1. Standalone: this option creates a new, local PostgreSQL database for standalone deployments. This database may be reused later in other Email Gateway Security instances to share database. Details of the new local PostgreSQL installation need to be provided in the dialog.
-   2. External database: this option will connect to an other, already existing PostgreSQL database for scalable or highly available deployments (that may be a dedicated database to share database among Email Gateway Security instances or that might have been already created with the Standalone option for an other Email Gateway Security instance to share database). Details of the existing PostgreSQL installation need to be provided in the dialog. To verify that the database server is accessible and that the process will be able to create the necessary database tables, the connection test must pass before the installation process can continue.
+   1. Standalone: this option creates a new, local PostgreSQL database for standalone deployments. This database may be reused later in other Email Gateway Security instances to share database. Details of the new local PostgreSQL installation need to be provided in the dialog. From release 6.4.4, the new database is a PostgreSQL 18 database with data checksums turned on. With data checksums, PostgreSQL can find damaged data pages.
+   2. External database: this option will connect to an other, already existing PostgreSQL database for scalable or highly available deployments (that may be a dedicated database to share database among Email Gateway Security instances or that might have been already created with the Standalone option for an other Email Gateway Security instance to share database). Details of the existing PostgreSQL installation need to be provided in the dialog. To verify that the database server is accessible and that the process will be able to create the necessary database tables, the connection test must pass before the installation process can continue. *Test Connection* also checks the version of the database server, the *pg_trgm* extension and the privileges that the database user needs. If something is missing, the installer shows the problem and the SQL command that the database administrator must run. If the server runs a PostgreSQL version earlier than 18, the dialog shows the database version notification (see *Upgrade: database version notification* above). For the supported PostgreSQL versions, see [Prerequisites](/docs/mdemail/installation/prerequisites#3rd-party-frameworks-or-components).
 
 Port may already be taken
 
@@ -62,7 +74,13 @@ Password policy
 
 No policy is enforced on database password complexity and length. Following industrial best practices is recommended.
 
-7. Installation progress. This is the merge point of *Standalone* and *External database* database setup types.
+7. Ready to Install. This is the merge point of *Standalone* and *External database* database setup types. Click *Install* to start the installation. During an upgrade, this dialog can show the database version notification (see *Upgrade: database version notification* above). The example below shows it for an embedded database on PostgreSQL 14.
+
+Files in Use dialog during an upgrade
+
+During an upgrade, after you click *Install*, the installer can show the *Files in Use* dialog for the PostgreSQL (`postgres.exe`) and Nginx (`nginx.exe`) processes of Email Gateway Security. Click *Ignore*. Before the installer replaces any file, it stops the Email Gateway Security services, and the services stop these processes.
+
+8. Installation progress.
 
 9. Finish installation. After finishing the installation MetaDefender Email Gateway Security is up and running. You may access the Web Management Console for further configuration with pointing your browser to <http://localhost:8058/> or click the MetaDefender Email Gateway Security shortcut on the desktop.
 

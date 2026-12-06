@@ -2,6 +2,8 @@
 
 # Updates
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
 When a new version of MetaDefender Drive Toolkit or a new MetaDefender Drive software image becomes available, a clickable yellow notification bar will be displayed, which directs you the **Updates** page.
 
 Then, you can check for MetaDefender Drive Toolkit updates by at the **Advanced Options** → **Updates** page.

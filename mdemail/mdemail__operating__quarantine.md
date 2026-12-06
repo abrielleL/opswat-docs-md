@@ -2,6 +2,7 @@
 
 # Quarantine
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Overview](/docs/mdemail/operating/quarantine#overview)
 
 Quarantine is the safe storage for emails which were blocked or sanitized by MetaDefender Email Gateway Security.
@@ -19,6 +20,8 @@ Care must be taken when granting access to the quarantine as releasing or forwar
 ## [Search, Filtering, List verbosity and Email details](/docs/mdemail/operating/quarantine#search-filtering-list-verbosity-and-email-details)
 
 For details see [Operating/Email History](/docs/mdemail/operating/email-history).
+
+The filter panel of the quarantine has the same fields as the filter panel of Email History, but without *Status* and *Rule priority*. It also has the *SMTP server IP address* and *Instances* fields. When you save a filter as a quarantine area, these fields are saved with it. In the *Detailed view*, each entry shows the name of the instance that processed the email last.
 
 ## [Quarantine areas](/docs/mdemail/operating/quarantine#quarantine-areas)
 
@@ -188,6 +191,12 @@ Duplicate history entries
 Quarantining puts the original email into the quarantine and sends a notification or a disinfected/sanitized copy to the original recipient. As a result, releasing from the quarantine virtually duplicates the history entry for the quarantined email.
 
 These duplicates are marked with a *paper plane* icon in **Audit > Email history**. For details see [Operating/Email History](/docs/mdemail/operating/email-history).
+
+Message-ID of emails that leave the quarantine
+
+When an email is released, forwarded or rescanned, Email Gateway Security adds a random number and a hyphen in front of the value of its Message-ID email header, for example `<1234567890-abc123@mail.example.com>`. This way, receiving mail systems do not drop the email as a duplicate. To keep the original value, turn on *Keep original Message-ID*. For details see [Settings](/docs/mdemail/configuration/settings#keep-original-message-id).
+
+In the email details, *Original Message ID* shows the value that the email had when it arrived, and *Delivered Message ID* shows the value that was delivered. Each is shown only when it is different from *Message ID*.
 
 ## [Disarm, reconstruct and release](/docs/mdemail/operating/quarantine#disarm-reconstruct-and-release)
 

@@ -15,7 +15,7 @@ The **Partner Information** tab provides OPSWAT partners with key details about 
 1. Go to **My Organization** from the left navigation menu, then select **Partner Information**.
 2. From the **Partner Portal > Overview** page, click the **View Partner Details** hyperlink.
 
-![](https://uploads.developerhub.io/prod/JYvy/sdxxjxclv3omkbmjs22ndb15y300xhn5b3lgei753g72kt6xjvj3im3kv2zhg01n.png)
+![](https://uploads.developerhub.io/prod/JYvy/vxgamzlro276tba7jmmlnmwpt63luczxw8cetmtfwgxvrrfgxrgwgvbjsp9xv1tt.png)
 
 The **Partner Information** tab shows the following details related to your partnership with OPSWAT:
 
@@ -31,3 +31,7 @@ The **Partner Information** tab shows the following details related to your part
 > If any of your partner information is incorrect or incomplete, contact your OPSWAT Partner Manager or contact us via [OPSWAT Support](https://my.opswat.com/portal/support).
 
 **Related capabilities:** [Partner Portal](https://www.opswat.com/docs/my/partner-guide/partner-portal) | [Roles & Permissions](https://www.opswat.com/docs/my/partner-guide/partner-role-management)
+
+---
+
+[All pages in this documentation](https://www.opswat.com/docs/my/llms.txt)

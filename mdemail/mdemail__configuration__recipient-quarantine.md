@@ -2,6 +2,7 @@
 
 # Recipient Quarantine
 
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Overview](/docs/mdemail/configuration/recipient-quarantine#overview)
 
 Email recipients at the organization can be authorized to manage their own quarantined emails. This way the quarantine operation load can be lowered on administrators.
@@ -23,8 +24,16 @@ The following potentially sensitive information is disclosed to email recipients
 The following options need to be set
 
 - **Name**: The distinctive and descriptive name of this recipient quarantine configuration.
-- **Recipient email address filter**: a plain domain name or a regular expression to match recipient email addresses to who this configuration will apply.
+- **Recipient email address filter**: a regular expression that matches the email addresses of the recipients to whom this configuration applies. See *Filter format* below.
 - **Allowed recipient actions**: actions that the recipients of this recipient quarantine configuration will be authorized to perform. Mutiple actions can be selected.
+
+Filter format
+
+The filter must match the whole email address, not only a part of it. Upper and lower case do not matter. For example, to match every address of a domain, use `.*@example\.com`. A plain domain name, for example `example.com`, matches no address.
+
+The same filter decides which recipients can sign in with a one-time password and which quarantined emails they can manage.
+
+If the filter is not a valid regular expression, Email Gateway Security does not save the configuration. Use simple regular expressions. Advanced constructs, for example lookarounds, `\b` or named groups, may not work as expected.
 
 ### [Available actions](/docs/mdemail/configuration/recipient-quarantine#available-actions)
 

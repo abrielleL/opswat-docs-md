@@ -2,7 +2,7 @@
 
 # Common Used Applications
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Typical port and protocols for integrating applications with Software Defined Perimeter(SDP):
 

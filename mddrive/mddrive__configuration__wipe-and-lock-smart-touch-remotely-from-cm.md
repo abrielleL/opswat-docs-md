@@ -11,7 +11,7 @@ From Smart Touch v2.4.0 (MetaDefender Drive v4.4.11), administrators can wipe Se
 - The Drive is enrolled to Central Management (status **Managed**). See [Manage MetaDefender Drives with OPSWAT Management](https://www.opswat.com/docs/mddrive/configuration/managing-drives-with-central-management) and [Enroll MetaDefender Drive to Central Management Server from MetaDefender Drive with Smart Touch](https://www.opswat.com/docs/mddrive/configuration/enroll-cm-from-smart-touch).
 - The Drive is connected to the network. It carries out the action the next time it connects to Central Management (about every 15 seconds while online).
 
-|  | Wipe Data | Lock Lost Device |
+|  | Wipe Data | Lock Device |
 | --- | --- | --- |
 | Files in Secure File Storage | Permanently deleted | Kept, but cannot be accessed |
 | Smart Touch screen | Shows **Wiping data...**, then works normally | Shows only the lock screen |
@@ -28,6 +28,8 @@ From Smart Touch v2.4.0 (MetaDefender Drive v4.4.11), administrators can wipe Se
 
 The **Remote Control** dialog shows the last requested action and when it was requested.
 
+Remote Control: the last action and when it was requested
+
 The Drive carries out only the newest action. A new action replaces any action the Drive has not carried out yet.
 
 ## [Wipe Data](/docs/mddrive/configuration/wipe-and-lock-smart-touch-remotely-from-cm#wipe-data)
@@ -39,17 +41,19 @@ Wipe Data deletes every file in Secure File Storage: unscanned, clean and unsafe
 3. In **Action requested**, select **OK**.
 4. When the Drive connects, Smart Touch shows **Wiping data...** until the wipe finishes. Do not unplug or power off the Drive.
 
-## [Lock Lost Device](/docs/mddrive/configuration/wipe-and-lock-smart-touch-remotely-from-cm#lock-lost-device)
+## [Lock Device](/docs/mddrive/configuration/wipe-and-lock-smart-touch-remotely-from-cm#lock-device)
 
-Lock Lost Device makes the whole Drive unusable until the correct One-Time Password is entered. While the Drive is locked:
+Lock Device makes the whole Drive unusable until the correct One-Time Password is entered. While the Drive is locked:
 
 - Smart Touch shows only the lock screen.
 - A connected computer cannot see the MetaDefender Drive image or Secure File Storage, and cannot boot from the Drive.
 - The lock stays after a restart.
 
-1. In **Remote Control**, select **Lock Lost Device**.
-2. Optional: select **Wipe Data** to also permanently delete all files in Secure File Storage. It is not selected by default.
-3. Select **Lock Lost Device**.
+1. In **Remote Control**, select **Lock Device**.
+2. Optional: select **Wipe Data: Permanently delete all files in Secure File Storage**. It is not selected by default.
+
+   Lock the MetaDefender Drive with Smart Touch?
+3. Select **Lock Device**.
 
 If the Drive is not enrolled in a Centralized Scanning Profile yet, the confirmation says so. The Drive is enrolled when you lock it, with **MDD-<serial number>** as the approver.
 
@@ -69,7 +73,7 @@ The Drive stays enrolled to its Centralized Scanning Profile after it is unlocke
 
 **Notes**
 
-- The **Status** in **Remote Control** shows the action that was requested. It does not confirm that the Drive has carried it out.
+- The **Status** in **Remote Control** shows the action requested: **"Lock" action sent**, **"Wipe Data" action sent** or **"Lock/Wipe Data" action sent**. It does not confirm that the Drive has carried it out.
 - Unenrolling the Centralized Scanning Profile does **not** unlock a locked Drive.
 - If no one can reach the Drive, delete the Drive in Central Management. This lifts the lock, and the Drive must be enrolled again.
 - After 3 wrong One-Time Passwords, Smart Touch makes you wait before the next try. The wait starts at 1 minute and doubles after every 3 more wrong tries, up to 24 hours. Restarting the Drive does not reset it.

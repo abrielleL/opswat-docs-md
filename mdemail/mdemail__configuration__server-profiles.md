@@ -2,7 +2,7 @@
 
 # Server profiles
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page
+View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 ## [Overview](/docs/mdemail/configuration/server-profiles#overview)
 
 Email Gateway Security is surrounded by different services that together can provide the email processing capabilities.
@@ -47,44 +47,55 @@ To configure MetaDefender Cloud for scanning, follow these steps:
 
 ## [Microsoft 365 via Graph API](/docs/mdemail/configuration/server-profiles#microsoft-365-via-graph-api)
 
-Starting with release 6.3.1 Email Gateway Security supports Microsoft 365 as outbound email service through Graph API.
+Starting with release 6.3.1 Email Gateway Security supports Microsoft 365 as an outbound email service through the Microsoft Graph API.
 
-Graph API integration requres an Azure application. For details see [Registering Azure applications](/docs/mdemail/configuration/azure-application).
+License required
 
-SMTP or connector integraion keeps working
+Microsoft 365 integration is a licensed feature. Without the license option, the *Integration type* list still shows *Microsoft 365 integration*, but when you select it the form shows the message *Microsoft 365 integration is not available in this license plan*, and the profile cannot be configured. If you need this feature, contact your OPSWAT sales representative.
 
-SMTP integration through `smtp.office365.com`—even using OAuth or Exchange Online connector based integration through the tenant's SMTP services keeps working.
+Not needed for the connector based integration
 
-This feature is for customers who are allowed to integrate to Microsoft 365 through *Graph API only*.
+The connector based integration described on [Integrations/Microsoft 365](/docs/mdemail/integrations/microsoft-office-365), and the SMTP integration through `smtp.office365.com` (also with OAuth), use the *SMTP connection* integration type and keep working without this feature.
 
-Due to the limitations (see below) of the Graph API integration the recommended ways to integrate to Microsoft 365 are SMTP or connector based integrations.
+This feature is for customers who are allowed to connect to Microsoft 365 **only** through the Graph API. Because of the limitations below, the recommended ways to integrate to Microsoft 365 are the SMTP or the connector based integrations.
+
+The Graph API integration requires an Azure application with the application permissions `Group.Read.All`, `GroupMember.Read.All`, `Mail.ReadWrite` and `User.Read.All`. For details see [Registering Azure applications](/docs/mdemail/configuration/azure-application).
 
 How it works
 
-Email Gateway Security's Graph API integration use the [create message function](https://learn.microsoft.com/en-us/graph/api/user-post-messages?view=graph-rest-1.0&tabs=http) to create emails directly in the recipient's inbox rather then delivering the messages through Microsoft's SMTP services.
+Email Gateway Security still receives emails through its SMTP server. Only the delivery changes:
 
+1. Every recipient is looked up in your tenant through the Graph API: a user by mail address or user principal name, or a mail-enabled group. Groups are expanded to their member users.
+2. The email is created directly in the Inbox of every resolved user with the Graph [create message function](https://learn.microsoft.com/en-us/graph/api/user-post-messages?view=graph-rest-1.0&tabs=http). It is not sent through Microsoft's SMTP services.
+3. If a recipient is not found in your tenant as a user or a group, the email cannot be delivered to that recipient.
 SMTP server profile type changed
 
 To simplify handling of outbound email servers, the `SMTP server` profile type has been extended to `Outbound server` type.
 
 This new type covers both SMTP and Microsoft 365 as outbound email services.
 
-SMTP type server profile pre releasee 6.3.1:
+SMTP type server profile pre release 6.3.1:
 
 The same with the new configuration:
 
-To integrate to Microsoft 365 as outbound service, create an `Outbound server` type server profile and set `Microsoft 365 integration` as the *Integration type*.
+To integrate to Microsoft 365 as outbound service, create an *Outbound server* type server profile, set *Microsoft 365 integration* as the *Integration type*, and fill in the *Tenant ID*, the *Client ID* and the *Client secret* of the Azure application.
 
 Limitations
 
 As the message is created through the API instead of being sent through the SMTP services, the following limitations apply:
 
-1. Some headers will be missing (Graph has limitations what headers can be created)
-2. Mailbox rules won't apply (the email is not received normally, it is created in the inbox)
-3. M365 transport rules won't apply (the email does not go through the email pipeline)
-4. Such emails won't be in M365 message trace (the email is not received, it is created)
-5. Can't send to lists, only to individuals (unless EGS expands group email addresses)
-6. Throttling limits from Microsoft apply
+1. Only mailboxes of your own tenant can receive emails. The email cannot be delivered to recipients that are not found in the tenant, so this integration type cannot deliver outbound emails to the internet.
+2. Some headers will be missing (the Graph API limits which headers can be created).
+3. Mailbox rules do not apply (the email is not received normally, it is created in the Inbox).
+4. Microsoft 365 transport rules do not apply (the email does not go through the email pipeline).
+5. Such emails are not in the Microsoft 365 message trace (the email is not received, it is created).
+6. Groups are expanded by Email Gateway Security: each member gets the email in their own Inbox. Members that cannot be resolved are rejected.
+7. Attachments above 150 MB cannot be uploaded.
+8. Emails are not signed with DKIM or ARC.
+9. Throttling limits from Microsoft apply.
+
+For recipients that are not found in the tenant, and for emails with an attachment larger than 150 MB, the delivery is retried according to the [retry settings](/docs/mdemail/configuration/settings#retry) and the security rule's [Override SMTP results](/docs/mdemail/configuration/policy#advanced) settings, and the email ends in the *Failed* status when all retries fail. The other recipients of the email still receive it. If enabled, an [Email refused by SMTP relay](/docs/mdemail/configuration/alert--notification-and-quarantine-report-emails) alert is sent for each failed attempt.
+
 ## [Sensitive data](/docs/mdemail/configuration/server-profiles#sensitive-data)
 
 Certain server profiles require sensitive information to be configured for the server profile to work correctly.
@@ -218,7 +229,7 @@ For Outbound/SMTP server connections it is possible to configure a client certif
 
 For Outbound/SMTP server connections it is possible to configure Email Gateway Security to use OAuth when connecting to the SMTP relay. For details see [Authenticate an IMAP, POP or SMTP connection using OAuth](https://learn.microsoft.com/en-us/exchange/client-developer/legacy-protocols/how-to-authenticate-an-imap-pop-smtp-application-by-using-oauth).
 
-The oAuth authentication requres an Azure application. For details see [Registering Azure applications](/docs/mdemail/configuration/azure-application).
+The oAuth authentication requires an Azure application. For details see [Registering Azure applications](/docs/mdemail/configuration/azure-application).
 
 ## [SMTP server connection pooling](/docs/mdemail/configuration/server-profiles#smtp-server-connection-pooling)
 
