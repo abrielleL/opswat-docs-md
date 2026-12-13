@@ -2,7 +2,7 @@
 
 # Connecting to the Fend Data Diode via Web Browser (Windows, MacOS and Linux)
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/configuring-a-data-diode/connecting-to-the-fend-data-diode-via-web-browser.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 To configure the diode, you must open a connection with the diode. This section describes how to open a configuration session over ethernet and provides some tips on things to confirm before trying to connect.
 

@@ -2,7 +2,7 @@
 
 # Release Notes
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool Info
+[View as Markdown](https://www.opswat.com/docs/mdcloud/release-notes/release-notes.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool Info
 
 In order to enhance our customers' experience, we will be introducing the software release in a phased approach, gradually extending it to different regions as follows:
 
@@ -15,7 +15,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | US | 4th Wednesday of each month | 03:00AM - 05:00AM (EDT) |
 | AUS | 4th Wednesday of each month | 11:00PM - 01:00AM (AEST) |
 
-### December 2026
+### [December 2026](/docs/mdcloud/release-notes/release-notes#december-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -26,7 +26,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 | OPSWAT File Security for Browser   - Release date - December 3 - Version - 5.0.2 | New Features and Enhancements   - **Verdict of every scan technology in Scan history.** Scan history now has a column for each MetaDefender technology: Malware, AI content, Advanced Threats, Vulnerabilities, Data Loss, Sanitization and File Type. You can see why a file was flagged without opening the report. Malware shows how many engines flagged the file, for example “13/16 Detected”. Cells read “Pending” while a file is scanning, and every column can be sorted. - **Share scan results.** Each Scan history row with a public MetaDefender Cloud report has a Share button. It offers a link to the report for X, LinkedIn and Facebook, and a Copy link button. The shared summary never includes the file name. The button is not shown for MetaDefender Core scans or private-processing scans. - **File names in the popup open Scan history.** - **File sizes in decimal units.** File sizes now match the MetaDefender Cloud results page, so a 2 MB file no longer shows as 1.9 MB. - **Clearer reason for blocked downloads.** When a download cannot be scanned because “Allow access to file URLs” is off, the extension now says so and tells you that you can retry once the setting is on.   Fixed   - **Retry scan no longer saves a sign-in page instead of the file.** On sites that only serve files to a signed-in session, such as SharePoint Online, retrying a download could scan and save the site's sign-in page. The retry is now blocked with the reason “the link returned a web page instead of the file”, and nothing is saved. - **MetaDefender Core engine count.** An engine that did not scan the file was counted as a detection. Only engines that flag the file now count. |
 
-### November 2026
+### [November 2026](/docs/mdcloud/release-notes/release-notes#november-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -37,7 +37,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 | OPSWAT File Security for Browser   - Release date - November 12 - Version - 5.0.0 | New Features and Enhancements   - **Downloads are scanned before they are saved.** Each download is paused when it starts. Smaller files are held in memory and saved only after a clean verdict, so a malicious file is never written to disk. Larger files are saved and then scanned, or skipped, depending on your size setting. - **Scan downloads is on by default.** Every download is scanned after install, with no setting to change. - **Password-protected files.** When a password is needed to scan an archive or document, the popup asks for it. The password is used once and never stored. The file is blocked after three wrong passwords or when no password is given in time. - **New Settings with a choice of scan service.** Settings has four tabs: Scanning, Size & Performance, Allowlist, and Notifications & Browsing. You can scan with MetaDefender Cloud using your account, MetaDefender Cloud with a custom API key, or an on-premises MetaDefender Core server. Private processing is available on paid MetaDefender Cloud plans. - **Managed policy and required browser settings.** Administrators push all settings as one policy value. Managed settings show “Managed by your organization” and cannot be changed by users. Optionally, downloads are held until the user turns on “Allow in Incognito” and “Allow access to file URLs”, with a checklist to guide them. - **Popup, Scan history and Blocked downloads page.** The popup shows the current scan and recent results. Scan history lists up to the last 1,000 scans with search and filters. The Blocked downloads page lists every blocked download with its reason and a rescan option. - **About page.** Shows your API key, its limits, the maximum file size and license type, or the MetaDefender Core URL and rule. - **Safe URL and AI content detection.** Safe URL warns before opening a website flagged as harmful, and is off by default. When your workflow checks for AI-generated content, Scan history shows the result. - **Usage tracking.** Off by default. When turned on, a user ID is sent to MetaDefender Cloud with uploads, and per-profile scan counts stay on the device. - **Deployment templates.** Templates and guides for Group Policy, Microsoft Intune and the Google Admin console, plus a macOS setup script. - **One size limit for every download.** The scan size limit now also applies to files from single-use links. - **Allowlisted and skipped downloads appear in Scan history.** |
 
-### October 2026
+### [October 2026](/docs/mdcloud/release-notes/release-notes#october-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -47,7 +47,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### **September 2026**
+### [**September 2026**](/docs/mdcloud/release-notes/release-notes#september-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -59,7 +59,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 
 ---
 
-### **August 2026**
+### [**August 2026**](/docs/mdcloud/release-notes/release-notes#august-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -69,7 +69,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### **July 2026**
+### [**July 2026**](/docs/mdcloud/release-notes/release-notes#july-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -79,7 +79,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### June 2026
+### [June 2026](/docs/mdcloud/release-notes/release-notes#june-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -89,7 +89,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### May 2026
+### [May 2026](/docs/mdcloud/release-notes/release-notes#may-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -99,7 +99,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### April 2026
+### [April 2026](/docs/mdcloud/release-notes/release-notes#april-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -109,7 +109,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### March 2026
+### [March 2026](/docs/mdcloud/release-notes/release-notes#march-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -119,7 +119,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### February 2026
+### [February 2026](/docs/mdcloud/release-notes/release-notes#february-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -129,7 +129,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - - Version - | New Features and Enhancements  Fixed |
 | MetaDefender Storage Security Cloud   - Release date - - Version - | New Features and Enhancements  Fixed |
 
-### January 2026
+### [January 2026](/docs/mdcloud/release-notes/release-notes#january-2026)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -139,7 +139,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin | TO BE ADDED |
 | MetaDefender Storage Security Cloud | TO BE ADDED |
 
-### December 2025
+### [December 2025](/docs/mdcloud/release-notes/release-notes#december-2025)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -149,7 +149,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin | TO BE ADDED |
 | MetaDefender Storage Security Cloud | TO BE ADDED |
 
-### November 2025
+### [November 2025](/docs/mdcloud/release-notes/release-notes#november-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -159,7 +159,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | TO BE ADDED |
 | MetaDefender Storage Security Cloud |  | TO BE ADDED |
 
-### October 2025
+### [October 2025](/docs/mdcloud/release-notes/release-notes#october-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -169,7 +169,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | TO BE ADDED |
 | MetaDefender Storage Security Cloud |  | TO BE ADDED |
 
-### September 2025
+### [September 2025](/docs/mdcloud/release-notes/release-notes#september-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -179,7 +179,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | TO BE ADDED |
 | MetaDefender Storage Security Cloud |  | TO BE ADDED |
 
-### August 2025
+### [August 2025](/docs/mdcloud/release-notes/release-notes#august-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-### July 2025
+### [July 2025](/docs/mdcloud/release-notes/release-notes#july-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -207,7 +207,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-### June 2025
+### [June 2025](/docs/mdcloud/release-notes/release-notes#june-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -217,7 +217,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-### May 2025
+### [May 2025](/docs/mdcloud/release-notes/release-notes#may-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -227,7 +227,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## April 2025
+## [April 2025](/docs/mdcloud/release-notes/release-notes#april-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -237,7 +237,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## March 2025
+## [March 2025](/docs/mdcloud/release-notes/release-notes#march-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -247,7 +247,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## February 2025
+## [February 2025](/docs/mdcloud/release-notes/release-notes#february-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -257,7 +257,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin  Version 1.6.4 Release date - February 13, 2025 |  | New Features and Enhancements   - `downloadFrom` header has been added, as well as `sanitizedLink` added on GET Result endpoint - File name will be suffixed with `_sanitized` in case sanitization was used |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## January 2025
+## [January 2025](/docs/mdcloud/release-notes/release-notes#january-2025)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -267,7 +267,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## December 2024
+## [December 2024](/docs/mdcloud/release-notes/release-notes#december-2024)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -277,7 +277,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin   - Release date - December 11th - Version 1.6.2 |  | Fixed   - Resolved issue on the file name to be sent as header to MetaDefender Cloud |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## November 2024
+## [November 2024](/docs/mdcloud/release-notes/release-notes#november-2024)
 
 | Product Area |  | Release Type |
 | --- | --- | --- |
@@ -287,7 +287,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin |  | Nothing this month |
 | MetaDefender Storage Security Cloud |  | Nothing this month |
 
-## October 2024
+## [October 2024](/docs/mdcloud/release-notes/release-notes#october-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -297,7 +297,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | Menlo Plugin | Nothing this month |
 | MetaDefender Storage Security Cloud | New Features and Enhancements   - **MetaDefender Storage Security Cloud** bring the power of our trusted storage security platform to the cloud, enabling seamless data protection for business transitioning to cloud-based and SaaS environments. MetaDefender Storage Security Cloud delivers centralized security for cloud storage systems, ensuring that all your data is protected in real time, wherever your data is. Starting with this month, OPSWAT also offers a SaaS-native solution which is the perfect fit for organizations looking to leverage the advantages of the cloud while maintaining strong security protocols, hosted alongside our MetaDefender Cloud. |
 
-## September 2024
+## [September 2024](/docs/mdcloud/release-notes/release-notes#september-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -306,7 +306,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | ICAP Cloud | Nothing this month |
 | Menlo Plugin | Nothing this month |
 
-## August 2024
+## [August 2024](/docs/mdcloud/release-notes/release-notes#august-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -315,7 +315,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | ICAP Cloud | New Features and Enhancements   - **MetaDefender ICAP Cloud** is OPSWAT's advanced cloud-based security solution that offers comprehensive threat detection and prevention for network traffic. Started with this month OPSWAT also offers a SaaS-based ICAP service, hosted alongside our MetaDefender Cloud. |
 | Menlo Plugin | Nothing this month |
 
-## July 2024
+## [July 2024](/docs/mdcloud/release-notes/release-notes#july-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -323,7 +323,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | API   - Version 4.55.4 - Released as described in the table above | New Features and Enhancements   - Security enhancements - Updated scan history endpoint structure - Enhance the structure of the sanitization response   Fixed   - Fixed issue on the worker timeout - Fixed issue on vulnerability lookup - Fixed issue on exceeded archive file depth, in case the limit is exceeded the result returned will be code 9 |
 | Menlo Plugin | Nothing this month |
 
-## June 2024
+## [June 2024](/docs/mdcloud/release-notes/release-notes#june-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -331,7 +331,7 @@ In order to enhance our customers' experience, we will be introducing the softwa
 | API   - Version 4.54.1 - Released as described in the table above | New Features and Enhancements   - New API endpoint was created for url-sandbox - Security enhancements - The Free and unregistered users can now scan up to 3 scans per hour and up to 15 scans per day. - The Free and registered users can now scan up to 9 scans per hour and up to 45 scans per day.   Fixed   - Fixed issue on the worker timeout - Fixed issue on `files_in_archive.progress_percentage`calculation - Fixed issue on vulnerability lookup - Fixed issue on exceeded archive file depth, in case the limit is exceeded the result returned will be code 9 |
 | Menlo Plugin | Nothing this month |
 
-## May 2024
+## [May 2024](/docs/mdcloud/release-notes/release-notes#may-2024)
 
 | Product Area |  |
 | --- | --- |
@@ -347,7 +347,7 @@ April 2024
 | API   - Version 4.52.1 - Released as described in the table above | New Features   - API Documentation update for CDR    - missing headers and description added for the main workflows (`multiscan_sanitize`, `multiscan_sanitize_unarchive`)   - `x-file-metadata` header was removed from documentation and code since this header was deprecated. - Infrastructure enhancements - New Investigation on the AV engines on different license tiers and different workflows. - Security enhancements   Fixed   - Fixed issue to return positive values for `total_detected_avs` - Fixed issue on scan history endpoint timeout - Fixed 404 errors on GET /v4/file calls - Fixed issue on download link in child `data_id` to have the same value as for `process_info.post_processing.converted_to` - Fixed issue on `sanitized`.`file_path` to have `sanitized`.`result: "Allowed"` when scanning with `downloadfrom_sanitize` rule |
 | Menlo Plugin | Nothing this month |
 
-## March 2024
+## [March 2024](/docs/mdcloud/release-notes/release-notes#march-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -355,7 +355,7 @@ April 2024
 | API   - Version 4.51.0 - Released as described in the table above | New Features  Fixed   - Fixed issue to ensure the seamless processing of file scans - Fixed issues on filetype detection for .tiff files. - Fixed issues on CDR only for encrypted documents with password included - Fixed issues on `extracted_files` for Free and Standard users. - Fixed issues on unarchiving on eml/msg files for Free and Standard users, for `multiscan_unarchive` profile. - Fixed issues on the scans to have `file_info.file_type_category` field for Free and Standard users. - Fixed issues on `failure_reason` to not be present in the result which is sent to webhook - Fixed issues on password protected files for Free and Standard users |
 | Menlo Plugin | Nothing this month |
 
-## February 2024
+## [February 2024](/docs/mdcloud/release-notes/release-notes#february-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -363,7 +363,7 @@ April 2024
 | API   - Version 4.50.0 - Released as described in the table above | New Features  Fixed   - Fixed issue regarding call back URL when a password-protected file is uploaded with `multiscan_sanitize`rule. - Fixed issue to have the Max Size error in return when trying to submit a file bigger than the expected limit. - Resolved issue on `detected_by` for Extracted Files. - Resolved issue to return the expected result in case of an Archive when Maximum depth of extracted files was reached. - Resolved issue to have “file_type_extension” field displayed in the result for different file types - otf, ttf, woff, cdr, cr2, webp, flac, mkv, mped, ogg, opus, webm. - Resolved issue on quotation mark in the URL for the “filename”. - Fixed issue on downloader error log size. - Resolved issue to not have any null value returned in verdicts. - Fixed issue on the `total_detected_avs` to return the correct value when the file is unknown. |
 | Menlo Plugin | Nothing this month |
 
-## January 2024
+## [January 2024](/docs/mdcloud/release-notes/release-notes#january-2024)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -371,7 +371,7 @@ April 2024
 | API   - Version 4.49.0 - Released as described in the table above | New Features  Fixed   - Fixed issues on Bulk hash lookup to return the total_detected_avs - CDR is now returning an error when it is not available for a specific API Key/account - Dynamic Analysis public documentation is now up to date - Fixed issues on license limits count for sandbox and prevention consumption - Sanitization for TXT File type on MetaDefender Cloud is now disabled - Resolved issues when getting the results for multiscan_unarchive workflow |
 | Menlo Plugin | Nothing this month |
 
-## December 2023
+## [December 2023](/docs/mdcloud/release-notes/release-notes#december-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -379,7 +379,7 @@ April 2024
 | API   - Version 4.48.1 - Released as described in the table above | New Features   - DLP Information added in the MD Cloud API docs <https://docs.opswat.com/mdcloud/metadefender-cloud-api-v4#file-lookupbydataid>   Fixed   - Fixed issues on Sanitized progress of a Child file to return 100% when all scan results are completed - Fixed issue on `progress_percentage` stuck at 99% for an encrypted archive file. - Fixed issue on bulk hash lookup - Fixed issues on binary octet-stream request when uploading PDF. |
 | Menlo Plugin | Nothing this month |
 
-## November 2023
+## [November 2023](/docs/mdcloud/release-notes/release-notes#november-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -387,7 +387,7 @@ April 2024
 | API   - Version 4.47.1 - Released as described in the table above | New Features   - Infrastructure enhancements - Enhancements for **Proactive Data Loss Prevention Engine (DLP)**   Fixed   - Fixed issues on Sandbox license limit reached to not get 429 when send the header together with Multiscanning - Fixed issues on counter for threats detection - Fixed issues on some lookup calls - Fixed issues on Archive verdict aggregation |
 | Menlo Plugin | Nothing this month |
 
-## October 2023
+## [October 2023](/docs/mdcloud/release-notes/release-notes#october-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -395,7 +395,7 @@ April 2024
 | API   - Version 4.46.4 - Released as described in the table above | New Features   - A new AV Engine was added on our list for : **Cylance** - Infrastructure enhancements - Security enhancements   Fixed   - Resolved issues on backend and Deep CDR module |
 | Menlo Plugin | Nothing this month |
 
-## September 2023
+## [September 2023](/docs/mdcloud/release-notes/release-notes#september-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -403,7 +403,7 @@ April 2024
 | API   - Version 4.46.0 - Released as described in the table above | New Features   - You can now utilize the ability to see how many requests/minute you have left - You can now sanitize OneNote file using MD Cloud - Infrastructure Enhancements   Fixed   - Resolved issues on PE information - Resolved issues on *scan_result_i* and detected engines to display the correct values - Resolved issue to be able to download a sanitized file if it contains "*,*" in the name - Resolved issue on field *file_type_skipped_scan* to be displayed in hash lookup response - Resolved issues on scanning a repository, and archive files - Added required fields for CRD scan only as per spec definition: *stat_time, total_time, total_avs, total_detected_avs* - Resolved issue to have large files successfully scanned - Resolved issues on EXIF and APK hash lookups to return the right values - Resolved issue when the file exceeded the file depth to return the right value - Exceeded Archive File Depth when the *progress_percentage*: 100 - Resolved issue with the *process_percentage* calculation - Fixed issue to have /v4/hash/{hash}/exif returns ExIf information - Fixed timeout to be triggered in case after 60s any result is not received - Resolved issue with Max archive file number to count the overall total file number of all levels |
 | Menlo Plugin | Nothing this month |
 
-## August 2023
+## [August 2023](/docs/mdcloud/release-notes/release-notes#august-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -411,7 +411,7 @@ April 2024
 | API   - Next Release date September 27, 2023 - Version 4.45.0 | New Features  Fixed |
 | Menlo Plugin | Nothing this month |
 
-## July 2023
+## [July 2023](/docs/mdcloud/release-notes/release-notes#july-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -419,7 +419,7 @@ April 2024
 | API   - Release date July 26, 2023 - Version 4.44.0 | New Features   - MetaDefender Cloud Prevention API can be purchased from AWS Marketplace - Enhance of Platform infrastructure upgrades and deployments for all environments and regions - Security enhancements   Fixed   - Resolved issues on the scan result to be consistent before and after refreshing the result page - Resolved issues on `file_info.file_type_extension` to be included in the result - Resolved issue on `responseTime` of upload function - Resolved issue to have `total_detected_avs` and `detected_by`synchronized, showing the same value for child file - Resolved issue to have the exceeded archive triggered when the file depth exceeds `max_archive_file_depth` - Resolved issue to have mapping of non-existent file extensions removed and Platform API treats encrypted files extensions accordingly. |
 | Menlo Plugin | Nothing this month |
 
-## June 2023
+## [June 2023](/docs/mdcloud/release-notes/release-notes#june-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -427,7 +427,7 @@ April 2024
 | API   - Release date June 28, 2023 - Version 4.43.3 | New Features   - Support new MetaDefender Cloud attributes - Infrastructure enhancements - Documentation enhancement - Enable two additional file types for CDR - SPF and WEBM - Enhance of Scan Server file limit by increasing the size   Fixed   - Resolved issues on notification mechanism for Daily Limit for Prevention and Reputation - Resolved issues on the Infrastructure component - Resolved issues on Sanitized flow - Resolved issues on file name to not be affected when the extension is missing |
 | Menlo Plugin | Nothing this month |
 
-## May 2023
+## [May 2023](/docs/mdcloud/release-notes/release-notes#may-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -435,7 +435,7 @@ April 2024
 | API   - Release date May 24, 2023 - Version 4.42.3 | New Features   - Enhance for the AV engines by changing the name form Cyren to Varist.   Fixed   - Resolved issue on filetype response |
 | Menlo Plugin | Nothing this month |
 
-## April 2023
+## [April 2023](/docs/mdcloud/release-notes/release-notes#april-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -443,7 +443,7 @@ April 2024
 | API   - Release date April 26, 2023 - Version 4.42.0 | New Features   - New file type has been enabled for sanitization on MDCloud - webm - Enhance for Enterprise and Professional Customers in terms of exceeding their limit.   Fixed   - Resolved issue on Suborganization to be able to exceed limit - Resolved issue on S3 files to be deleted when the scan is completed 100% |
 | Menlo Plugin   - Release date April 26, 2023 - Version 1.5.0 | New Features   - Infrastructure updates have been made - Enhance of the POST error notification to contain all the expected information - Enhance of the custom error notification   Fixed   - Resolved issues on sanitized result to show the right information |
 
-## March 2023
+## [March 2023](/docs/mdcloud/release-notes/release-notes#march-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -451,7 +451,7 @@ April 2024
 | API   - Release date March 22, 2023 - Version 4.41.3 | New Features   - Routing mechanism for failover - Infrastructure updates to improve performance   Fixed   - Resolved issues on code 500 error when scanning with rule sandbox only - Resolved issue on 403004 error when submitting files for scanning in some cases |
 | Menlo Plugin   - Release date March 8, 2023 - Version 1.4.1 | New Features  Fixed   - Resolved issues on the main flow |
 
-## February 2023
+## [February 2023](/docs/mdcloud/release-notes/release-notes#february-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -459,7 +459,7 @@ April 2024
 | API   - Release date February 28, 2023 - Version 4.41.0 | New Features   - Security Enhancements   Fixed   - Resolved potential bugs |
 | Menlo Plugin | Nothing this month |
 
-## January 2023
+## [January 2023](/docs/mdcloud/release-notes/release-notes#january-2023)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -467,7 +467,7 @@ April 2024
 | API   - Release date: January 11, 2023 - Version: 4.40.8 | New Features   - Improved routing for failover regions for paying customers   Fixed   - Resolved issue with missing sanitize result for child files in the archive - Resolved issue where Progress_percentage tag was appearing as decimals in some scans - Resolved issue where users could not use "privateprocessing" header when using OAUTH - Resolved issue where total_detected_avs was showing an incorrect number for child file(s) in an archive |
 | Menlo Plugin | Nothing this month |
 
-## December 2022
+## [December 2022](/docs/mdcloud/release-notes/release-notes#december-2022)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -475,7 +475,7 @@ April 2024
 | API   - Release date: December 14, 2022 - Version: 4.40.6 | New Features   - Updated engines for free users   Fixed   - Improved engine timeout - Resolved issue where sanitize did not return result for a child file in a nested archive - Fixed scan result code when scanning a password protected archive without an input password |
 | Menlo Plugin | Nothing this month |
 
-## November 2022
+## [November 2022](/docs/mdcloud/release-notes/release-notes#november-2022)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -483,7 +483,7 @@ April 2024
 | API   - Release date: November 17, 2022 - Version: 4.40.3 | New Features   - Backend architecture improvements to increase performance   Fixed   - Resolved issue with missing file scan results for children files in a nested archive |
 | Menlo Plugin   - Release date November 16, 2022 - Version 1.3.7 | Fixed   - Resolved issue with the uncaught exception error |
 
-## October 2022
+## [October 2022](/docs/mdcloud/release-notes/release-notes#october-2022)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -497,7 +497,7 @@ April 2024
 | API   - Release date: October 5, 2022 - Version: 4.39.1 | New Features   - File type mismatch detection   Fixed   - File type mismatch detection caused issues with some customers, rolled it back shortly after release |
 | Menlo Plugin   - Release date October 24, 2022 - Version 1.3.5 | New Features   - Improved logging for easier detection of issues   Fixed   - Resolved issue with file name getting messed up when it contained non-English characters |
 
-## September 2022
+## [September 2022](/docs/mdcloud/release-notes/release-notes#september-2022)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -505,63 +505,63 @@ April 2024
 | API   - Release date: - Version: | Nothing |
 | Menlo Plugin   - Release date: September 28, 2022 - Version: 1.3.2 | New Features   - Updated logic to show status as "unknown" for file types not supported by CDR - Implemented a CDR only workflow (CDR with no multiscanning) - Support for larger file sizes   Fixed   - Resolved issue with hash lookups done via Menlo UI |
 
-## August 2022
+## [August 2022](/docs/mdcloud/release-notes/release-notes#august-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: August 10, 2022 - Version: 1.59.2 | New Features   - Multi-level organizations view in the UI   Fixed   - Resolved bug with hash lookups - Resolved bug with message in UI for file type mis-match |
 | API   - Release date: - Version: | Nothing |
 
-## July 2022
+## [July 2022](/docs/mdcloud/release-notes/release-notes#july-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: July 13, 2022 and July 27, 2022 - Version: 1.59.0 | New Features   - Introduced hash lookup first (before file scanning) for those using unpaid licenses of MD Cloud - New [licensing page](https://metadefender.opswat.com/licensing) to highlight new tiers of MD Cloud   Fixed   - Updated connection with [Online Store](https://metadefender.opswat.com/store) - Fixed incorrect message when user exceeded archive file number |
 | API   - Release date: July 27, 2022 - Version: 4.38.0 | New Features   - Backend changes to accommodate the new tiers of MD Cloud |
 
-## June 2022
+## [June 2022](/docs/mdcloud/release-notes/release-notes#june-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: June 8, 2022 and June 22, 2022 - Version: 1.58.0 | Fixed   - Resolved bug on notifications page preventing users from selecting certain options - Resolved error when users tried to access security page in MD Cloud UI |
 | API   - Release date: June 8, 2022 - Version: 4.37.0 | Fixed   - Security enhancements - Updated with new geolocation service - Resolved TLS socket error - Resolved bug with sanitized file not opening properly   New Features   - Include total detected AVs in scan results |
 
-## May 2022
+## [May 2022](/docs/mdcloud/release-notes/release-notes#may-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: May 11, 2022 and May 25, 2022 - Version: 1.57.0 | New Features   - Merged security related pages on UI - Mitre Att&ck UI for Sandbox scans - Improved geolocation service   Fixed   - Security enhancements - Database enhancements - Resolved false positive issue with allowlist |
 | API   - Release date: May 11, 2022 and May 25, 2022 - Version: 4.36.0 | Fixed   - Security enhancements |
 
-## April 2022
+## [April 2022](/docs/mdcloud/release-notes/release-notes#april-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: Apr 27, 2022 - Version: 1.54.3 | New Features   - Fixed grammatical error on "Thank you for registering" page |
 | API   - Release date: Apr 27, 2022 - Version: 4.35.6 | Fixed   - Security enhancements - Backend performance improvements |
 
-## March 2022
+## [March 2022](/docs/mdcloud/release-notes/release-notes#march-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: Mar 9, 2022 - Version: 1.54.2 | New Features   - More inclusive language used throughout the product - Updated statistics on metadefender.opswat.com to reflect growth of OPSWAT   Fixed   - Fixed grammatical error on Settings page |
 | API   - Release date: Mar 9, 2022 - Version: 4.34.0 | Fixed   - Updated Sandbox documentation - Improved integration with CrowdStrike store |
 
-## February 2022
+## [February 2022](/docs/mdcloud/release-notes/release-notes#february-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: Feb 7, 2022 - Version: 1.53.4 | New Features   - Patents have been updated on metadefender.opswat.com   Fixed   - Deep CDR score now displays on overview page after scanning zip file - "No Threats Detected" text displays properly on overview page - Fixed broken links on licensing page that go to docs.opswat.com - Fixed market share page - Fixed incorrect curl command provided for Sandbox |
 | API   - Release date: Feb 23, 2022 - Version: 4.33.1 | Fixed   - Resolved issue with details section of Sandbox JSON response not showing properly - Resolved issue with progress percentage displaying properly |
 
-## January 2022
+## [January 2022](/docs/mdcloud/release-notes/release-notes#january-2022)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - Release date: Jan 20, 2022 - Version: 1.53.1 | New Features   - Admins of an organization can now manage their own notifications independent of the other organization admins   Fixed   - Only admins of an organization will receive notifications |
 | API | No release notes this month |
 
-## December 2021
+## [December 2021](/docs/mdcloud/release-notes/release-notes#december-2021)
 
 | Product Area | Release Type |
 | --- | --- |
@@ -573,18 +573,18 @@ April 2024
 | metadefender.opswat.com   - Release date: Dec 1, 2021 - Version: 1.52.0 | New Features   - Feedback mechanism for users to let us know what improvements they would like to see to the dashboard and statistics pages - Updated UI for RSA Key management - Organization users can now view both their and their organizations submission information on the dashboard and statistics pages - Updated AV engine names on scan reports - Updated average data breach cost to reflect 2021 numbers   Fixed   - Fixed buttons on Safari browser to match OPSWAT blue - Fixed error with webhook |
 | API   - Release date Dec 3, 2021 - Version 4.29.2 | New Features   - Enhanced secure webhook calls for sanitized file   Fixed   - Updated AV engine names to current names |
 
-## November 2021
+## [November 2021](/docs/mdcloud/release-notes/release-notes#november-2021)
 
 | Product Area | Release Type |
 | --- | --- |
 | metadefender.opswat.com   - **Release date:** Nov 10, 2021 - **Version:** 1.51.0 | New Features   - Notifications and Alerts: allows admins of organizations to get notified via email or in app for.    - users removed from the organization   - user role changes   - Access attempts outside the IP allowlist   - when certain % thresholds of daily API limits are reached   - Users added to the organization   Fixed   - Updates to our [licensing table](https://metadefender.opswat.com/licensing) - Fixed scan history pages (before only would show one page even if there were multiple) - Fixed username dropdown menu on metadefender.opswat.com |
 | API   - **Release date:** Nov 10, 2021 - **Version:** 4.28.3 | Fixed   - The rescan API has been disabled - The limits/status endpoint now returns organization level limits (instead of account level limits) for those who are part of an organization |
 
-## October 2021
+## [October 2021](/docs/mdcloud/release-notes/release-notes#october-2021)
 
 ***No releases***
 
-## September 2021
+## [September 2021](/docs/mdcloud/release-notes/release-notes#september-2021)
 
 | Product Area | Release Type |
 | --- | --- |

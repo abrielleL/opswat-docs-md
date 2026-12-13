@@ -2,7 +2,9 @@
 
 # Application Details
 
-Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/developer-guidelines/application-details.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/developer-guidelines/application-details.md).
 
 | API version | 3.0 |
 | --- | --- |
@@ -16,10 +18,10 @@ Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Cl
 
 Use to get application details which installed on endpoints on an account.
 
-## API URL
+## [API URL](/docs/cm/developer-guidelines/application-details#api-url)
 
 https://gears.opswat.com/o/api/v3/apps/details
-## Request Parameters
+## [Request Parameters](/docs/cm/developer-guidelines/application-details#request-parameters)
 
 | Key | Datatype | Parameter Type | Required | Description | Default |
 | --- | --- | --- | --- | --- | --- |
@@ -28,11 +30,11 @@ https://gears.opswat.com/o/api/v3/apps/details
 | version | string | body | Yes | Product version |  |
 | verbose.cves | interger | body | No | Specify if CVEs information is included on the response  Values can be:   - 0: not include - 1: include | 0 |
 
-## Response HTTP Code
+## [Response HTTP Code](/docs/cm/developer-guidelines/application-details#response-http-code)
 
-See details in the Response HTTP Code section in [this page](/developer-guidelines/apis)
+See details in the Response HTTP Code section in [this page](/docs/cm/developer-guidelines/apis)
 
-## Response Parameters
+## [Response Parameters](/docs/cm/developer-guidelines/application-details#response-parameters)
 
 | Key | DataType | Description |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ See details in the Response HTTP Code section in [this page](/developer-guidelin
 | cves.cvss2_score | double | Common vulnerability scoring system v2.0 |
 | cves.cvss3_score | double | Common vulnerability scoring system v3.0 |
 
-## Example
+## [Example](/docs/cm/developer-guidelines/application-details#example)
 
 **Example Request with verbose as 0**
 

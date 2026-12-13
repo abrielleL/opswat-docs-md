@@ -2,7 +2,7 @@
 
 # Appendix VI: Secondary Communication Indicator Light Patterns
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/appendices/appendix-vi-secondary-communication-indicator-light-patterns.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 This section contains tables for cross-referencing patterns from the Red/Green Secondary Communication Indicator LED bank. Bank B is the secondary communication indicator bank for the input side of the diode. Bank D is the secondary communication indicator bank for the output side of the diode.
 

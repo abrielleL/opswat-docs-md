@@ -2,7 +2,9 @@
 
 # KVStore Checkpoints
 
-Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/integrations/kvstore-checkpoints.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/integrations/kvstore-checkpoints.md).
 
 The application saves important data like script execution timestamps and API authentication tokens to Splunk’s KVStore as “checkpoints”. The checkpoints should not require any maintenance, but if needed, can be found at the following location within Splunk on data collection node(HF).
 

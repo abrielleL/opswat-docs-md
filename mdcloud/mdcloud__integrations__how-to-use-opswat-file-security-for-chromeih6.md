@@ -2,7 +2,7 @@
 
 # Deploy and Configure
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/mdcloud/integrations/how-to-use-opswat-file-security-for-chromeih6.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Administrators can install the extension on managed Chrome and Edge browsers and push its settings centrally.
 

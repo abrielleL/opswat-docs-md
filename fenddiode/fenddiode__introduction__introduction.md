@@ -2,7 +2,7 @@
 
 # Introduction
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/introduction/introduction.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Welcome to the User’s Manual for the Fend Data Diode XE5, SE5, CE5, XE15, SE15, and CE15 Models.
 

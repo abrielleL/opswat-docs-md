@@ -2,7 +2,7 @@
 
 # Fend Optical Diode v2.1.0
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/release-notes/fend-optical-diode-v2-1-0.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 Released: 11/15/2022
 

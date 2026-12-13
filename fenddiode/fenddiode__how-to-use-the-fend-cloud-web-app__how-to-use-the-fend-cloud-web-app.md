@@ -2,7 +2,7 @@
 
 # How to Use the Fend Cloud Web App
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/how-to-use-the-fend-cloud-web-app/how-to-use-the-fend-cloud-web-app.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 You can log into you Fend account at <https://app.fend.tech/login>. In the Fend web app you can submit support requests, download the latest software and users’ manuals, and, if you are subscribed to the Fend Cloud service, you can monitor and access your diode’s cloud data. There are four main sections, Dashboard, Devices, Credentials, and Support.
 

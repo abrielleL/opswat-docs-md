@@ -1,5 +1,7 @@
 <!-- source: https://www.opswat.com/docs/cm -->
 
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown.
+
 ### METADEFENDER
 
 # My OPSWAT Central Management

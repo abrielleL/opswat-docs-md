@@ -2,7 +2,7 @@
 
 # Appendix V: Status Indicator Light Patterns
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/appendices/appendix-v-status-indicator-light-patterns.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 This section contains tables for cross-referencing status indicator patterns from the Red/Yellow/Green Status Indicator LED bank. Bank A is the status indicator bank for the input side of the diode. Bank C is the status indicator bank for the output side of the diode.
 

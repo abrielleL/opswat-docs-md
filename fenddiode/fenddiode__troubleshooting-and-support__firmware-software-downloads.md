@@ -2,7 +2,7 @@
 
 # Firmware & Software Downloads
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/troubleshooting-and-support/firmware-software-downloads.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The latest firmware releases, software tools, and code examples can be found on MyOPSWAT (<https://my.opswat.com/>).
 

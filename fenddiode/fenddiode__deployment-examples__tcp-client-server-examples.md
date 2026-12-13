@@ -2,7 +2,7 @@
 
 # TCP Client/Server Examples
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/deployment-examples/tcp-client-server-examples.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 The TCP feature allows for the transfer of protocol-independent data over a traditional TCP client/server connection. This feature accepts any and all data that can be sent over TCP. All data sent through the diode using this protocol will appear to the target TCP server as though it originated from the diode. All information from layers 1-4 will be stripped when ingested by the diodes TCP server.
 

@@ -2,7 +2,9 @@
 
 # Device Details v2.6
 
-Copy pageView as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/developer-guidelines/device-details-v2-6.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/developer-guidelines/device-details-v2-6.md).
 
 | API version | 2.6 |
 | --- | --- |

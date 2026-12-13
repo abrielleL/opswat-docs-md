@@ -2,7 +2,7 @@
 
 # Configuring a Fend Data Diode
 
-View as Markdown Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+[View as Markdown](https://www.opswat.com/docs/fenddiode/configuring-a-data-diode/configuring-a-fend-data-diode.md) Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
 This section describes how to use a web browser to log into and configure a diode.
 
