@@ -9,7 +9,7 @@ For AI agents: every page of this documentation is listed in [llms.txt](https://
 | **Version** | **v10.8.26121** |
 | --- | --- |
 | **Release date** | Dec 1, 2026 |
-| **Release Summary** | This release adds the capability to review and approve patch support requests and custom email subjects for notification groups, giving administrators more control over end-user patch requests and alert routing, and ring-based deployments for updating Kiosk instances. |
+| **Release Summary** | This release adds the capability to review and approve patch support requests and custom email subjects for notification groups, giving administrators more control over end-user patch requests and alert routing. |
 
 ## [Endpoint Security Solution](/docs/cm/release-notes/latest-release-notes#endpoint-security-solution)
 

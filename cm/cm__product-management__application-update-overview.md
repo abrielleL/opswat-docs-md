@@ -2,7 +2,9 @@
 
 # Remote Application Update
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/product-management/application-update-overview.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/product-management/application-update-overview.md).
 
 **Remote Application Update** is a scalable solution that keeps your OPSWAT instances running the latest, most secure software versions.
 
@@ -20,7 +22,11 @@ Remote Application Update supports the following products:
   - OPSWAT Industrial OS (x86_64): version 3.4.1.xxxx or later
   - OPSWAT Industrial OS (ARM64): version 3.5.0.xxxx or later
   - MetaDefender Industrial Firewall Toolkit: extended options supported
-- MetaDefender ICAP Server:
+- **MetaDefender ICAP Server**: Version 5.16.0 or later. Supported platforms include:
+
+  - Microsoft Windows
+  - Debian / Ubuntu
+  - Red Hat Enterprise / Rocky Linux
 
 ## [Key Capabilities](/docs/cm/product-management/application-update-overview#key-capabilities)
 

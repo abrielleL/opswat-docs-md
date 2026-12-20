@@ -8,19 +8,19 @@ For AI agents: every page of this documentation is listed in [llms.txt](https://
 
 Back up every MetaDefender Kiosk's configuration from one console, and roll a Kiosk back to a known-good state when something goes wrong.
 
-- [Backup Workflows](/product-management/backup-restore-for-metadefender-kiosk#backup-workflows)
+- [Backup Workflows](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#backup-workflows)
 
-  - [Create Backup Job](/product-management/backup-restore-for-metadefender-kiosk#create-backup-job)
-  - [Manage Backup Job](/product-management/backup-restore-for-metadefender-kiosk#manage-backup-job)
-  - [Monitor Backup Progress and Results](/product-management/backup-restore-for-metadefender-kiosk#monitor-backup-progress-and-results)
-- [Restore Workflows](/product-management/backup-restore-for-metadefender-kiosk#restore-workflows)
+  - [Create Backup Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#create-backup-job)
+  - [Manage Backup Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#manage-backup-job)
+  - [Monitor Backup Progress and Results](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#monitor-backup-progress-and-results)
+- [Restore Workflows](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#restore-workflows)
 
-  - [Create Restore Job](/product-management/backup-restore-for-metadefender-kiosk#create-restore-job)
-  - [Manage Restore Jobs](/product-management/backup-restore-for-metadefender-kiosk#manage-restore-jobs)
-  - [Monitor Restore Progress and History](/product-management/backup-restore-for-metadefender-kiosk#monitor-restore-progress-and-history)
-- [Troubleshooting](/product-management/backup-restore-for-metadefender-kiosk#troubleshooting)
+  - [Create Restore Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#create-restore-job)
+  - [Manage Restore Jobs](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#manage-restore-jobs)
+  - [Monitor Restore Progress and History](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#monitor-restore-progress-and-history)
+- [Troubleshooting](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#troubleshooting)
 
-## Before You Begin
+## [Before You Begin](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#before-you-begin)
 
 Keep the following in mind before you create a backup or restore job:
 
@@ -31,11 +31,11 @@ Keep the following in mind before you create a backup or restore job:
 | Permissions | To create, edit, stop, delete backup and restore jobs, start a restore, or delete a stored backup, your role needs **Write** permission. Without it you can still view the pages and download backups; the other buttons are disabled. |
 | Backup password | A password of at least 8 characters that you can keep safe. My OPSWAT Central Management cannot recover it. |
 
-## Backup Workflows
+## [Backup Workflows](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#backup-workflows)
 
 You create backup jobs, choose which Kiosk to protect, set a backup password, decide how many backups to keep, and set a schedule for them to run automatically. My OPSWAT Central Management sends the command to each Kiosk, tracks the upload, and reports results in the console.
 
-### Create Backup Job
+### [Create Backup Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#create-backup-job)
 
 Navigate to **Backup Restore → Backup → MetaDefender Kiosk**, select **Create Backup Job**.
 
@@ -48,7 +48,7 @@ Navigate to **Backup Restore → Backup → MetaDefender Kiosk**, select **Creat
 | **Step 5: Set the schedule when backups run on target devices** | 1. **Run immediately after the job is created**: Runs the backup once, as soon as the job is saved    - **Run on schedule**: runs the backup on a recurring schedule, or once on a specific date    - **Frequency** can be One Time, Daily, Weekly, or Monthly. Weekly and Monthly run on the days you pick. If a selected day does not exist in a month (e.g., 31st), the run is skipped - **Timezone**, choose Local device time to run by each device’s own local time, or pick a specific timezone (such as UTC+7) so all devices run at the same moment. For a one-time schedule, the system rejects a start time that is already in the past; with Local device time, a Kiosk whose start time has already passed on its own clock backs up right away - **Max Backup Duration**: from 1 to 24 hours (default 24). measured from the scheduled start time, including offline time. Backups that exceed this limit are marked Timed Out |
 | **Step** 6**: Create job** | Click **Create** to save the job, or **Discard** to cancel. The job becomes active immediately and appears in Active Jobs |
 
-### Manage Backup Job
+### [Manage Backup Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#manage-backup-job)
 
 Navigate to **Backup Restore → Backup → MetaDefender Kiosk**, open **Active Jobs** tab.
 
@@ -67,7 +67,7 @@ Use the **Action** menu at the top right of the detail page, or ⋯ at the end o
 
 Note To edit or delete a job that has already run, stop it first
 
-### Monitor Backup Progress and Results
+### [Monitor Backup Progress and Results](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#monitor-backup-progress-and-results)
 
 While a backup runs, the job detail page lists every targeted Kiosk with details such as version, group, upload progress, backup size, start time, end time, etc.
 
@@ -92,7 +92,7 @@ On a run’s details page, click ⋯ for a Kiosk in Success status:
 - Select **Restore** to Create Restore Job with the Kiosk and backup preselected
 - Select **Delete** removes the backup unless it is being used by a restore
 
-## Restore Workflows
+## [Restore Workflows](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#restore-workflows)
 
 Restore a Kiosk to an earlier, known-good configuration, for example after a misconfiguration or a failed change. A restore takes **one backup from one Kiosk** and writes it back to **that same Kiosk**.
 
@@ -104,7 +104,7 @@ Three differences from backup affect most of the restore rules:
 
 Note Restore is available on **MetaDefender Kiosk 4.8.7 or later**. A Kiosk runs one backup or restore at a time, and can have only one restore waiting or running.
 
-### Create Restore Job
+### [Create Restore Job](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#create-restore-job)
 
 Navigate to **Backup Restore → Restore → MetaDefender Kiosk** and select **Create Restore Job**.
 
@@ -116,7 +116,7 @@ Navigate to **Backup Restore → Restore → MetaDefender Kiosk** and select **C
 | **Schedule** | - **Run immediately after the job is created** starts the restore as soon as the job is saved. It is unavailable while the Kiosk is running a backup    - **Run on schedule** runs the restore once, at a date, time, and timezone you pick. Local device time uses the Kiosk's own clock and needs the time zone the Kiosk reports; if it has none, pick a fixed timezone. If a backup is running, the restore waits for it to finish    - **Max Restore Duration** from 1 to 24 hours (default 24), the same range as backup, counted from the scheduled start, including time spent waiting for a busy Kiosk. If the Kiosk has not finished by then, the restore is marked **Timed out** and counts as Failed |
 | **Complete** | Tick "I understand the current configuration will be replaced" and select Create to restore. or Discard to cancel |
 
-### Manage Restore Jobs
+### [Manage Restore Jobs](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#manage-restore-jobs)
 
 Navigate to **Backup Restore → Restore → MetaDefender Kiosk**, open Active Jobs tab. Restores are shown as Scheduled, Running, or Stopped. Use Filter to narrow the list, and click a restore to view its details.
 
@@ -131,7 +131,7 @@ Use the **Action** menu on the detail page, or ⋯ on the row, to manage the job
 | **Edit** | Changes the job's settings. Available only while the job is Scheduled or Stopped |
 | **Delete** | Removes the job from **Active Jobs**. Available only while the job is Scheduled or Stopped. The restored backup is kept |
 
-### Monitor Restore Progress and History
+### [Monitor Restore Progress and History](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#monitor-restore-progress-and-history)
 
 The job detail page shows the Kiosk being restored with its status, version, group and, when it did not succeed, the reason under Details.
 
@@ -151,7 +151,7 @@ Go to **Backup Restore > Restore > MetaDefender Kiosk > History** to review fini
 
 Each restore job runs once, so History shows one row per finished restore. Use **Search by name** to find a run and **Clone** to re-create its job.
 
-## Troubleshooting
+## [Troubleshooting](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#troubleshooting)
 
 | Issue | Cause | Resolution |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ Each restore job runs once, so History shows one row per finished restore. Use *
 | A stopped restore is still on Active Jobs | Stopped restores stay there until you edit or delete them | Edit it and save to run it again, or delete it |
 | Settings come back after a restore | The Kiosk follows its group policy, which My OPSWAT Central Management applies again after the restore | Change these settings in the policy instead |
 
-## Important Notes
+## [Important Notes](/docs/cm/product-management/backup-restore-for-metadefender-kiosk#important-notes)
 
 - Backup and Restore require MetaDefender Kiosk **4.8.7 or later**.
 - Each backup is one password-protected ZIP file containing the whole Kiosk configuration, stored in Central Management storage.

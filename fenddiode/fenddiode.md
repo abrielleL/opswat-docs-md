@@ -28,6 +28,8 @@ Getting Started[##### Introduction
 
 ######](/docs/fenddiode/appendices)[##### Download this Manual (PDF)
 
-######](/docs/fenddiode/download-this-manual--pdf-)
+######](/docs/fenddiode/download-this-manual--pdf-)[##### Notices
+
+######](/docs/fenddiode/notices)
 
 ## References

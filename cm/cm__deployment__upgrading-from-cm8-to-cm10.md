@@ -2,9 +2,13 @@
 
 # Migration Plan: Upgrading from CM8 to CM10
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/deployment/upgrading-from-cm8-to-cm10.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/deployment/upgrading-from-cm8-to-cm10.md).
 
 The document provides an overview plan for all customers who are using My OPSWAT On-premise version 202x (also known as Central Management v8) to upgrade to My OPSWAT Central Management v10.
+
+For customers using **My OPSWAT Cloud version** (also known as Central Management v8), please reach out to [OPSWAT Support](https://www.opswat.com/support/contact-support) for direct guidance on migration.
 
 Depending on your data and current infrastructure, the migration time can be a day or several weeks.
 

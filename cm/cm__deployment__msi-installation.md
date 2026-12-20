@@ -6,11 +6,11 @@ Copy page[View as Markdown](https://www.opswat.com/docs/cm/deployment/msi-instal
 
 For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/deployment/msi-installation.md).
 
-Before starting My OPSWAT Central Management On-premises installation, please make sure your server meets the [system requirements](/deployment/system-requirements)
+Before starting My OPSWAT Central Management On-premises installation, please make sure your server meets the [system requirements](/docs/cm/deployment/system-requirements)
 
 Please follow the guidelines below:
 
-1. Install the Software Requirement in the [system requirements](/deployment/system-requirements)
+1. Install the Software Requirement in the [system requirements](/docs/cm/deployment/system-requirements)
 2. Download the package My OPSWAT Central Management from the My OPSWAT Portal
 3. Unzip the downloaded package, then run the file .msi.
 

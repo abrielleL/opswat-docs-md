@@ -2,11 +2,11 @@
 
 # Third Party Applications
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/patch-management/patch-centric-third-party-applications.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/patch-management/patch-centric-third-party-applications.md).
 
 The **Third Party Application** list gives you one clear view of every version of every application in your environment: the versions your devices run today, and the supported versions they do not have yet. See what is out of date, understand the risk of each version, and act on it from a single page.
-
-Note Available on MetaDefender Endpoint Windows persistent agent **version 7.6.2612 or later.**
 
 Navigate to **Patch Management > Patches > Third Party Application**.
 

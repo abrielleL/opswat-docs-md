@@ -18,20 +18,20 @@ For AI agents: every page of this documentation is listed in [llms.txt](https://
 
 Use this API to fetch your account details
 
-## [API URL](/docs/cm/developer-guidelines/account-details-v2-0#api-url)
+## API URL
 
 https://gears.opswat.com/o/api/v2/account
-## [Request Parameters](/docs/cm/developer-guidelines/account-details-v2-0#request-parameters)
+## Request Parameters
 
 | Key | Datatype | Parameter Type | Required | Description | Default |
 | --- | --- | --- | --- | --- | --- |
 | access_token | string | Header | Yes | access token which archived from OAuth authentication step |  |
 
-## [Response HTTP Code](/docs/cm/developer-guidelines/account-details-v2-0#response-http-code)
+## Response HTTP Code
 
 See [APIs guidelines.](https://www.opswat.com/docs/macloud-sdp/3.54.0/developer-guide/apis)
 
-## [Response Parameters](/docs/cm/developer-guidelines/account-details-v2-0#response-parameters)
+## Response Parameters
 
 | Key | Datatype | Description |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ See [APIs guidelines.](https://www.opswat.com/docs/macloud-sdp/3.54.0/developer-
 | devices_critical | int | Number of devices with critical issues |
 | devices_issues | int | Number of devices with issues |
 
-## [Example](/docs/cm/developer-guidelines/account-details-v2-0#example)
+## Example
 
 **Request Example**
 
