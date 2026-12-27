@@ -85,107 +85,11 @@ https://gears.opswat.com/o/api/v2.3/devices?limit=10&groupBy=hwid&order=asc&&acc
 
 **Example Response**
 
-[{
-"hwid": "6WXJURV8QAM0I7KC",
-"agent_type": "managed",
-"hostname": "Win_7ENTx64_English",
-"nickname": "Win_7ENTx64_English",
-"agent_version": "6.1.51.0",
-"critical_status": 0,
-"total_critical_issue": 0,
-"last_seen": "2013-12-04T08:00:00Z",
-"machine_type": "laptop",
-"country": "Unknown",
-"active": 1,
-"total_issue": 10,
-"exempt": 0,
-"user_info": {
-"username": "test",
-"domain": "WIN_7ENTX64_ENG"
-},
-"user": "",
-"os_info": {
-"family": "Windows",
-"name": "Windows 7 Enterprise",
-"vendor": "Microsoft Corp.",
-"version": "6.1.7600",
-"service_pack_version": "0.0",
-"architecture": "64-Bit",
-"os_language": "",
-"user_password_set": "1"
-},
-"network_info": [{
-"mac_addr": "00:0c:29:f2:7a:29",
-"ipv4_addr": "10.0.50.106",
-"ipv6_addr": "fe80::3c64:7e44:4e78:677"
-}],
-"status": 1,
-"remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/6WXJURV8QAM0I7KC/009nOa7nMaInXaDnMaZ1J/remediation.html"
-}, {
-"hwid": "BCDJDHT6JLFIOXIA",
-"agent_type": "managed",
-"hostname": "tomas-0c8fb945d",
-"nickname": "Windows XP VM",
-"agent_version": "4.4.5.0",
-"critical_status": 1,
-"total_critical_issue": 1,
-"last_seen": "2013-12-04T08:00:00Z",
-"machine_type": "vm",
-"country": "United States",
-"active": 1,
-"total_issue": 5,
-"exempt": 1,
-"user_info": {
-"username": "Administrator",
-"domain": "TOMAS-0C8FB945D"
-},
-"user": "gear",
-"os_info": {
-"family": "Windows",
-"name": "Windows XP Professional",
-"vendor": "Microsoft Corp.",
-"version": "5.1.2600",
-"service_pack_version": "3.0",
-"architecture": "32-Bit",
-"os_language": "20",
-"user_password_set": "1"
-},
-"network_info": [{
-"mac_addr": "00:0C:29:0A:83:0C",
-"ipv4_addr": "192.168.159.138",
-"ipv6_addr": ""
-}],
-"status": 1,
-"remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/BCDJDHT6JLFIOXIA/004APD1FU42/remediation.html"
-}]
+[{ "hwid": "6WXJURV8QAM0I7KC", "agent_type": "managed", "hostname": "Win_7ENTx64_English", "nickname": "Win_7ENTx64_English", "agent_version": "6.1.51.0", "critical_status": 0, "total_critical_issue": 0, "last_seen": "2013-12-04T08:00:00Z", "machine_type": "laptop", "country": "Unknown", "active": 1, "total_issue": 10, "exempt": 0, "user_info": { "username": "test", "domain": "WIN_7ENTX64_ENG" }, "user": "", "os_info": { "family": "Windows", "name": "Windows 7 Enterprise", "vendor": "Microsoft Corp.", "version": "6.1.7600", "service_pack_version": "0.0", "architecture": "64-Bit", "os_language": "", "user_password_set": "1" }, "network_info": [{
 
 **Example Response for Mobile devices**
 
-[{
-"hwid": "W7ibNr5eVxv3wHlmsAWKo9MazUpkdWQG",
-"hostname": "Thang's Phone",
-"agent_version": "7.0.250.0",
-"machine_type": "phone",
-"active": 1,
-"critical_status": 0,
-"total_critical_issue": 0,
-"total_issue": 10,
-"status": 1,
-"last_seen": "2013-12-04T08:00:00Z",
-"remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/6WXJURV8QAM0I7KC/009nOa7nMaInXaDnMaZ1J/remediation.html?od=2",
-"os_info": {
-"family": "android",
-"name": "Android",
-"vendor": "Google Inc.",
-"version": "4.4.2",
-"os_language": "English"
-},
-"network_info": [{
-"mac_addr": "00:0c:29:f2:7a:29",
-"ipv4_addr": "10.0.50.106",
-"ipv6_addr": "fe80::3c64:7e44:4e78:677"
-}]
-}]
+[{ "hwid": "W7ibNr5eVxv3wHlmsAWKo9MazUpkdWQG", "hostname": "Thang's Phone", "agent_version": "7.0.250.0", "machine_type": "phone", "active": 1, "critical_status": 0, "total_critical_issue": 0, "total_issue": 10, "status": 1, "last_seen": "2013-12-04T08:00:00Z", "remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/6WXJURV8QAM0I7KC/009nOa7nMaInXaDnMaZ1J/remediation.html?od=2", "os_info": { "family": "android", "name": "Android", "vendor": "Google Inc.", "version": "4.4.2", "os_language": "English" }, "network_info": [{ "mac_addr": "00:0c:29:f2:7a:29", "ipv4_addr": "10.0.50.106", "ipv6_addr": "fe80::3c64:7e44:4e78:677" }]
 ## [History](/docs/cm/developer-guidelines/get-devices-v2-3#history)
 
 | Version | URL |

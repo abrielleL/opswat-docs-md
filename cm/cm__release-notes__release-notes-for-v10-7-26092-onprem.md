@@ -11,13 +11,13 @@ For AI agents: every page of this documentation is listed in [llms.txt](https://
 | **Release date** | October 6, 2026 |
 | **Release Summary** | This release strengthens **file security** with the new **File Audit Trail**, which traces a file's full journey in a single view. **Endpoint & Patch Management** expands patch control with **Dell and Lenovo driver & firmware updates**, **pre- and post-deployment automation scripts**, and **real-time performance monitoring & alerting**. Remote product management and visibility extend with quarantined file retrieval for MetaDefender Core, reboot and shutdown for MetaDefender Industrial Firewall devices, and installed applications visibility for MetaDefender Drive scanned-host records. |
 
-## [Peripheral Media Protection Solution](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#peripheral-media-protection-solution)
+## Peripheral Media Protection Solution
 
 New Features **Auto-Enrollment for MetaDefender Kiosk in On-Premises Deployments**
 
 MetaDefender Kiosk devices can now discover My OPSWAT Central Management On-premises server on the local network and send enrollment request automatically. Administrators can centrally review and approve requests, replacing manual one-by-one configuration.
 
-See [Enroll MetaDefender Kiosk](/docs/cm/product-management/metadefender-kiosk) for detailed instructions.
+See [Enroll MetaDefender Kiosk](/product-management/metadefender-kiosk) for detailed instructions.
 
 New Features **Support Automatic Direction-Based Workflow for Peripheral Media Protection**
 
@@ -35,33 +35,33 @@ Enhancements **Added "Allowed and Blocked Media by Group" Widgets to Peripheral 
 
 The Peripheral Media Protection dashboard now includes dedicated widgets showing allowed and blocked removable media activity grouped by device groups.
 
-Refer to [Peripheral Media Protection](/docs/cm/product-management/peripheral-media-protection) for more details.
+Refer to [Peripheral Media Protection](/product-management/peripheral-media-protection) for more details.
 
-## [Endpoint Security Solution](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#endpoint-security-solution)
+## Endpoint Security Solution
 
 New Features **Patch Management Now Supports Driver and Firmware Updates**
 
 Administrators can now detect outdated drivers, firmware, and BIOS on Dell and Lenovo Windows devices and deploy OEM vendor updates directly through on-demand, policy, and ring deployments.
 
-Refer to [Driver & Firmware Updates](/docs/cm/patch-management/driver---firmware-settings-on-endpoint) for more details.
+Refer to [Driver & Firmware Updates](/patch-management/driver---firmware-settings-on-endpoint) for more details.
 
 New Features **Automation Scripts Now Available for On-Demand Patch Deployments**
 
 Administrators can execute custom pre- and post-deployment scripts during on-demand updates (e.g., stopping services, taking backups, or verifying application health post-install).
 
-Refer to [Deployment Scripts](/docs/cm/patch-management/deployment-scripts) guidelines.
+Refer to [Deployment Scripts](/patch-management/deployment-scripts) guidelines.
 
 New Features **Real-Time Endpoint Performance Monitoring and Incident Alerts**
 
 Administrators can monitor critical endpoint metrics from a single view, including CPU, memory, disk, and network usage, with configurable thresholds and automated alerts for high resource usage.
 
-Refer to [Endpoint Performance Monitoring](/docs/cm/endpoint-security-solution/endpoint-performance-monitoring) guidelines for more details.
+Refer to [Endpoint Performance Monitoring](/endpoint-security-solution/endpoint-performance-monitoring) guidelines for more details.
 
 Enhancements **End-to-End Backup & Restore Workflow**
 
 Backup & Restore now supports end-to-end recovery process, with integrated restore capabilities, real-time dashboard to monitor backup status and system health, plus automated reports and configurable notifications to stay informed and respond faster.
 
-Refer to [Backup & Restore](/docs/cm/endpoint-security-solution/backup---restore) guidelines for more details
+Refer to [Backup & Restore](/endpoint-security-solution/backup---restore) guidelines for more details
 
 Note This feature is available only through on-demand configuration. Please contact [OPSWAT Support](https://www.opswat.com/support/contact-support) for assistance.
 
@@ -83,7 +83,7 @@ Enhancement**Handle Ubuntu Phased Updates in Patch Compliance**
 
 Patch compliance reporting now accounts for Ubuntu phased updates, eliminating false-positive non-compliance alerts for devices not yet eligible for phased rollouts.
 
-## [Portable Malware Scanning](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#portable-malware-scanning-)
+## Portable Malware Scanning
 
 New Features **Installed Applications Visibility on MetaDefender Drive Scanned Hosts**
 
@@ -97,7 +97,7 @@ Enhancements **Display System Information for MetaDefender Drive Scanned Hosts**
 
 Administrators can now view detailed system information for scanned hosts, including BIOS details, CPU architecture, storage capacity, operating system specifications, and more.
 
-## [OT and Cyber-Physical Systems Solution](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#ot-and-cyber-physical-systems-solution)
+## OT and Cyber-Physical Systems Solution
 
 New Features **Remote Reboot and Shut Down for MetaDefender Industrial Firewall**
 
@@ -109,39 +109,39 @@ New Features **Support Syslog Forwarder for MetaDefender Industrial Firewall**
 
 Added Syslog Profile support for MetaDefender Industrial Firewall, enabling administrators to centrally configure and apply syslog forwarding settings across multiple firewall devices.
 
-Refer to [Syslog Profile](/docs/cm/integrations/syslog-profile) guidelines for detailed instruction.
+Refer to [Syslog Profile](/integrations/syslog-profile) guidelines for detailed instruction.
 
 **Enhancements Support Toolkit Upgrade for MetaDefender Industrial Firewall**
 
-Support OPSWAT Industrial OS platform and Toolkit upgrade for MetaDefender Industrial Firewall. Refer to [Update Application](/docs/cm/product-management/update-application) guideline for more details.
+Support OPSWAT Industrial OS platform and Toolkit upgrade for MetaDefender Industrial Firewall. Refer to [Update Application](/product-management/update-application) guideline for more details.
 
-## [File Security Solution](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#file-security-solution)
+## File Security Solution
 
 New Features **End-to-End File Audit Trail**
 
 File Audit Trail gives administrators one centralized view of a file's full journey, displaying each product that handled it, detailing scan outcome, processing timestamps, and file alterations.
 
-Refer to [File Audit Trail](/docs/cm/file-security-solution/File-Audit-Trail) guidelines for more details.
+Refer to [File Audit Trail](/file-security-solution/File-Audit-Trail) guidelines for more details.
 
 New Features **Retrieve Quarantine Files from MetaDefender Core**
 
 Administrators can now view and remotely retrieve quarantined files from MetaDefender Core from centralized console. Administrators can also mark files as protected to prevent automatic cleanup.
 
-See [Quarantined Files](/docs/cm/file-security-solution/quarantined-files) guidelines for detailed instructions.
+See [Quarantined Files](/file-security-solution/quarantined-files) guidelines for detailed instructions.
 
 New Features **Centralized Password Storage Management for MetaDefender Core**
 
 Password Storage entries can now be created, edited, and deleted in one central place and synced out to every managed MetaDefender Core instance.
 
-Refer to [Password Storage](/docs/cm/file-security-solution/password-storage) for detailed instruction.
+Refer to [Password Storage](/file-security-solution/password-storage) for detailed instruction.
 
-## [Additional Features](/docs/cm/release-notes/release-notes-for-v10-7-26092-onprem#additional-features)
+## Additional Features
 
 New Features **Centralized System Usage Monitoring and Alerting**
 
 Monitor My OPSWAT Central Management On-Premises system usage in one place, including CPU, memory, and disk utilization, with custom thresholds configuration and automated email alerts for resource issues.
 
-Refer to [System Usage](/docs/cm/configurations/system-usage) guidelines for more details.
+Refer to [System Usage](/configurations/system-usage) guidelines for more details.
 
 New Features **Configure File Storage Limits**
 

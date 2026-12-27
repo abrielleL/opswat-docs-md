@@ -2,9 +2,11 @@
 
 # Backup & Restore for MetaDefender Endpoint
 
-View as Markdown Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/endpoint-security-solution/backup---restore.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-Backup & Restore lets you back up configuration of every MetaDefender Endpoint. If a Endpoint is misconfigured or needs to be rolled back, you restore it to a known-good configuration from the same console.
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/endpoint-security-solution/backup---restore.md).
+
+Backup & Restore lets you back up configuration of every MetaDefender Endpoint. If an endpoint is misconfigured or needs to be rolled back, you restore it to a known-good configuration from the same console.
 
 - [Backup Workflows](/docs/cm/endpoint-security-solution/backup---restore#backup-workflows)
 

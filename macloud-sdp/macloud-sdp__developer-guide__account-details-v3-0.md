@@ -55,19 +55,7 @@ https://gears.opswat.com/o/api/v3/account?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPM
 
 **Example Response**
 
-{
-"name": "OPSWAT IT",
-"email": "opswat_it@opswat.com",
-"last_login": "2017-03-09T08:00:00Z",
-"date_created": "2013-10-04T08:00:00Z",
-"devices_allowed": 500,
-"devices_used": 120,
-"devices_uncompliant": 5,
-"devices_critical": 0,
-"devices_issues": 10,
-"devices_unknown": 0,
-"license_key": "testcccd3e7201ee83e2c4b9f6dfc96c"
-}
+{ "name": "OPSWAT IT", "email": "opswat_it@opswat.com", "last_login": "2017-03-09T08:00:00Z", "date_created": "2013-10-04T08:00:00Z", "devices_allowed": 500, "devices_used": 120, "devices_uncompliant": 5, "devices_critical": 0, "devices_issues": 10, "devices_unknown": 0, "license_key": "testcccd3e7201ee83e2c4b9f6dfc96c"}
 ## [History](/docs/cm/developer-guidelines/account-details-v3-0#history)
 
 | Action | Version | URL |

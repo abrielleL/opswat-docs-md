@@ -2,36 +2,47 @@
 
 # Enroll other Products
 
-To enroll other OPSWAT on-premises products' instances to My OPSWAT Central Management, you need the information below.
+Copy page[View as Markdown](https://www.opswat.com/docs/cm/product-management/other-products.md) Summarize this page Ask ChatGPT about this page Ask Claude about this page Connect your AI tool
 
-- a registration code from your account that can be found in the **Account** tab of the **Settings** page.
-- server API URL that you can obtain from My OPSWAT Central Management
+For AI agents: every page of this documentation is listed in [llms.txt](https://www.opswat.com/docs/cm/llms.txt), with a link to its markdown. This page is also available as [markdown](https://www.opswat.com/docs/cm/product-management/other-products.md).
 
-Here are steps to find these information
+Follow this guide to enroll supported OPSWAT products in My OPSWAT Central Management.
 
-- Log into My OPSWAT Central Management
-- Click **+Enroll Product** button on the left navigation
-- Click a product name button
-- A registration code and server URL will be shown on the enrollment dialog
+## [Before you begin](/docs/cm/product-management/other-products#before-you-begin)
 
-![](https://uploads.developerhub.io/prod/97qW/g9zxawbdqmr5vy9xffevd1rfee4nstj6dkkyf5z638eokbzkl1bs30i345ugcvwq.png)
+This enrollment process applies to the following products:
 
-### [Steps to enroll a product instance to My OPSWAT](https://www.opswat.com/docs/product-management/configuration/enroll-instances#steps-to-enroll-a-product-instance-to-my-opswat) Central Management
+- MetaDefender Core
+- MetaDefender Drive
+- MetaDefender Kiosk
+- MetaDefender Kiosk Linux
+- MetaDefender ICAP Server
+- MetaDefender Managed File Transfer
+- MetaDefender Aether
+- MetaDefender Media Firewall
+- MetaDefender Industrial Firewall
+- MetaDefender Storage Security
+- MetaDefender Netwall
 
-You can either enroll a product instance during a product Setup wizard OR after you log into the product console UI.
+## [Step 1: Sign in to the My OPSWAT Central Management console](/docs/cm/product-management/other-products#step-1-sign-in-to-the-my-opswat-central-management-console)
 
-Log into the product instance's console to enroll it to your account with My OPSWAT Central Management. The product instance needs Internet connection or at least a connection to the above Server API URL at port 443.
+1. Click **+ Enroll Product** button in the upper-right corner
+2. Select the product you want to enroll from the Product Type dropdown
+3. The enrollment dialog displays a **Server URL** and **Registration Code**. Keep these details available for the next step.
 
-#### On the Product Console UI
+## [Step 2: Enroll products from its management console](/docs/cm/product-management/other-products#step-2-enroll-products-from-its-management-console)
 
-On a product console UI, you can follow the below steps to enroll an instance to My OPSWAT central management after logging into the console as an administrator user.
+1. Sign in to the management console of the product you want to enroll
+2. Click **Unmanaged** in the upper-right corner
+3. Enter the **Server URL** and **Registration Code** obtained in Step 1
+4. Select **Enroll Now** to complete
 
-- click Unmanaged on the top right if the instance has not managed by My OPSWAT central Management
-- An enrollment dialog will be shown up. Enter the below information and then click Enroll Now
-  - Server API URL
-  - Registration code
-- If the product can enroll itself to My OPSWAT Central Management, the instance's state is now managed and you can check its connection status to My OPSWAT Central Management by clicking Managed on the top right
+Once enrollment is successful, the product status changes to **Product is Managed**.
 
-#### From the Setup wizard
+#### [Alternative: Enroll a product during initial setup](/docs/cm/product-management/other-products#alternative-enroll-a-product-during-initial-setup)
 
-A product's setup wizard may offer you a step to enroll the product instance to My OPSWAT Central Management. Simply enter a registration code on your account and server API URL and click Enroll button.
+You can also enroll a product while completing its Setup Wizard.
+
+1. Open the product's **Setup Wizard**
+2. Enter the **Registration Code** and **Server API URL**
+3. Click **Enroll** to register the product

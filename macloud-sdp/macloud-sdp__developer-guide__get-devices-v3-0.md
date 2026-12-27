@@ -103,61 +103,10 @@ Notes:
 
 Description: retrieve 20 first Windows devices which has antivirus issues or encryption issues and sort devices in ASC order by number of issues
 
-https://gears.opswat.com/o/api/v3/devices?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234
-{
-"filter": {
-"category": ["antivirus", "hard_disk_encryption"],
-"os": ["windows"]
-},
-"sort": {
-order: "asc",
-field: "issues"
-},
-"limit": 20,
-"page": 1
-}
+https://gears.opswat.com/o/api/v3/devices?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234 { "filter": { "category": ["antivirus", "hard_disk_encryption"], "os": ["windows"] }, "sort": { order: "asc", field: "issues" }, "limit": 20, "page": 1}
 ## [Example Response](/docs/cm/developer-guidelines/get-devices-v3-0#example-response)
 
-[{
-"device_id": "6WXJURV8QAM0I7KC",
-"severity": "critical",
-"status": "compliant",
-"device_name": "WSEVN09",
-"nickname": "WSEVN09",
-"device_type": "laptop",
-"last_seen": "2013-12-04T08:00:00Z",
- 
-"agent_version": "6.1.51.0",
-"remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/6WXJURV8QAM0I7KC/009nOa7nMaInXaDnMaZ1J/remediation.html",
-"group_name": "default",
-"issue": {
-"total_issues": 10,
-"total_critical_isues": 3,
-"total_warning_issues": 7
-},
-"geo_info": {
-"country": "VN"
-},
-"network_info": [{
-"mac": "00:aa:cc:Dd:ee:ff",
-"ipv4": "10.0.50.106"
-}],
-"os_info": {
-"family": "Windows",
-"name": "Windows 7 Enterprise",
-"vendor": "Microsoft Corp.",
-"version": "6.1.7600",
-"type": "mac"
-},
-"link_user": {
-"username": "Thang",
-"group": "MEM"
-},
-"user_info": {
-"username": "tle",
-"domain": "intl.opswat.com"
-}
-}]
+[{ "device_id": "6WXJURV8QAM0I7KC", "severity": "critical", "status": "compliant", "device_name": "WSEVN09", "nickname": "WSEVN09", "device_type": "laptop", "last_seen": "2013-12-04T08:00:00Z",  "agent_version": "6.1.51.0", "remediation_link": "https://gears.opswat.com/gears/remediation/2dac92f8fa8dfe02414835d792fb412f/6WXJURV8QAM0I7KC/009nOa7nMaInXaDnMaZ1J/remediation.html", "group_name": "default", "issue": { "total_issues": 10, "total_critical_isues": 3, "total_warning_issues": 7 }, "geo_info": { "country": "VN" }, "network_info": [{ "mac": "00:aa:cc:Dd:ee:ff", "ipv4": "10.0.50.106" }], "os_info": {
 ## [History](/docs/cm/developer-guidelines/get-devices-v3-0#history)
 
 | Version | URL |

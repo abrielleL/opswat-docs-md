@@ -52,7 +52,4 @@ https://gears.opswat.com/o/api/v2/devices/stats?event=not_seen&period=month&in=1
 
 **Example Response**
 
-{
-"total_count": 3,
-"devices": ["01:21:9b:06:4b:96", "02:21:9b:06:4b:96", "03:21:9b:06:4b:96"]
-}
+{ "total_count": 3, "devices": ["01:21:9b:06:4b:96", "02:21:9b:06:4b:96", "03:21:9b:06:4b:96"]}

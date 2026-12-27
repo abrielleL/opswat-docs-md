@@ -50,65 +50,19 @@ See [APIs](https://www.opswat.com/docs/macloud-sdp/3.54.0/developer-guide/apis)
 
 **Example Request: using Device ID**
 
-https://gears.opswat.com/o/api/v3.1/devices/action?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234
-{
-"types" : "exempt",
-"ids" : ["device123","device456", "device789"],
-"params" : {
-"exempt_time": 60
-}
-}
+https://gears.opswat.com/o/api/v3.1/devices/action?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234{ "types" : "exempt", "ids" : ["device123","device456", "device789"], "params" : {  "exempt_time": 60 }}
 
 **Example Response**
 
-[
-{
-"id": "device123",
-"status": 1,
-"command_id": ""
-},
-{
-"id": "device456",
-"status": 0,
-"command_id": ""
-},
-{
-"id": "device789",
-"status": -1,
-"command_id": ""
-}
-]
+[  { "id": "device123", "status": 1, "command_id": "" }, { "id": "device456", "status": 0, "command_id": "" }, { "id": "device789", "status": -1, "command_id": "" }]
 
 **Example Request: using Device MAC address**
 
-https://gears.opswat.com/o/api/v3.1/devices/action?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234
-{
-"types" : "fetch_agent_log",
-"ids" : ["1A:2A:3A:4A:5A:6A","1B:2B:3B:4B:5B:6B", "1C:2C:3C:4C:5C:6C"],
-"params" : {
-"exempt_time": 60
-}
-}
+https://gears.opswat.com/o/api/v3.1/devices/action?access_token=TEST7P9ZMJ2LBF8AMOMJLFNPMMLO953AVQ4C9YFF52R61234{ "types" : "fetch_agent_log", "ids" : ["1A:2A:3A:4A:5A:6A","1B:2B:3B:4B:5B:6B", "1C:2C:3C:4C:5C:6C"], "params" : {  "exempt_time": 60 }}
 
 **Example Response**
 
-[
-{
-"id": "1A:2A:3A:4A:5A:6A",
-"status": 1,
-"command_id": "cdhk12j279h35k214"
-},
-{
-"id": "1B:2B:3B:4B:5B:6B",
-"status": 0,
-"command_id": ""
-},
-{
-"id": "1C:2C:3C:4C:5C:6C",
-"status": -1,
-"command_id": ""
-}
-]
+[  { "id": "1A:2A:3A:4A:5A:6A", "status": 1, "command_id": "cdhk12j279h35k214" }, { "id": "1B:2B:3B:4B:5B:6B", "status": 0, "command_id": "" }, { "id": "1C:2C:3C:4C:5C:6C", "status": -1, "command_id": "" }]
 ## [History](/docs/cm/developer-guidelines/device-action-v3-1#history)
 
 | Action | Version | URL |

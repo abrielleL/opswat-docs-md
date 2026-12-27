@@ -53,7 +53,4 @@ https://gears.opswat.com/o/api/v2/devices/HWID123/action?types=dhcprenew&opt=1&a
 
 **Response** **Example**
 
-{
-"result": 1,
-"msg": "OK"
-}
+{ "result": 1, "msg": "OK"}

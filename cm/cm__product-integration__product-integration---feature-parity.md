@@ -58,6 +58,7 @@ This document provides a consolidated view of product integrations, feature avai
 | Remote Management | [Backup & Restore for MetaDefender Endpoint](/docs/cm/endpoint-security-solution/backup---restore) (version 7.6.2607.xxx or later) |
 | Centralized Configuration (Group & Policy Management) | ✓ |
 | Customizable Summary Report | ✓ |
+| SIEM (Syslog, S3 Log Storage, Webhook, Google Cloud Logging) | ✓ |
 
 ## [**MetaDefender Drive**](/docs/cm/product-integration/product-integration---feature-parity#metadefender-drive)
 
